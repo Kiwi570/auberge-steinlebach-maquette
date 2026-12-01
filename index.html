@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,14 +36,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <script>(function(){var d=document.documentElement,m=new Date().getMonth()+1,h=[11,12,1,2,3],v=h.indexOf(m)>-1?'hiver':'ete',q=null,s=null;try{q=new URLSearchParams(location.search).get('saison');s=sessionStorage.getItem('saison')}catch(e){}if(q==='ete'||q==='hiver'){v=q;try{sessionStorage.setItem('saison',q)}catch(e){}}else if(s==='ete'||s==='hiver'){v=s}d.setAttribute('data-saison',v)})();</script>
 <link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/images/favicon-64.png" type="image/png" sizes="64x64">
@@ -119,16 +119,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/ouverture-ete-1280.webp" srcset="/assets/images/ouverture-ete-640.webp 640w, /assets/images/ouverture-ete-1280.webp 1280w, /assets/images/ouverture-ete-1920.webp 1920w" sizes="100vw" alt="L&#39;auberge vue d&#39;en haut, posée dans les chaumes vertes entre les forêts" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure></div>
+    <canvas class="brume" data-brume data-effet="brume" aria-hidden="true" data-audit-ignorer></canvas>
     <canvas class="neige" data-neige data-effet="neige" aria-hidden="true" data-audit-ignorer></canvas>
   </div>
+  <p class="brume-indice" data-brume-indice aria-hidden="true"><span class="brume-pilule"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12m0-1.5v-2a1.5 1.5 0 0 1 3 0V12m0-1v-.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-6 6h-.6a6 6 0 0 1-4.6-2.2L4.4 15a1.5 1.5 0 0 1 2.3-1.9L8 14.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brume-souris">Passez la souris : la brume s&#39;écarte</span><span class="brume-doigt">Touchez la photo : la brume s&#39;écarte</span></span></p>
   <div class="nuages" data-nuages data-effet="mer-de-nuages" aria-hidden="true" data-audit-ignorer data-visuel>
     <div class="banc-couche banc-couche--fond"><img class="banc banc--fond" src="/assets/images/nuages/banc-2.webp" srcset="/assets/images/nuages/banc-2-1000.webp 1000w, /assets/images/nuages/banc-2.webp 2000w" sizes="140vw" alt="" width="2000" height="760" decoding="async"></div>
     <div class="banc-couche banc-couche--milieu"><img class="banc banc--milieu" src="/assets/images/nuages/banc-3.webp" srcset="/assets/images/nuages/banc-3-1000.webp 1000w, /assets/images/nuages/banc-3.webp 2000w" sizes="140vw" alt="" width="2000" height="760" decoding="async"></div>
     <div class="banc-couche banc-couche--avant"><img class="banc banc--avant" src="/assets/images/nuages/banc-2.webp" srcset="/assets/images/nuages/banc-2-1000.webp 1000w, /assets/images/nuages/banc-2.webp 2000w" sizes="140vw" alt="" width="2000" height="760" decoding="async"></div>
   </div>
-  <div class="medaillon medaillon--ouv" data-iris-centre="disque" data-effet="medaillon">
+  <div class="medaillon medaillon--ouv" data-iris-centre="disque" data-effet="medaillon" data-grille="fil">
   <svg class="medaillon-anneau" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anneau-accueil-medaillon--ouv" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#anneau-accueil-medaillon--ouv" textLength="508" lengthAdjust="spacing">Ferme-auberge · Markstein · 1 150 m ·</textPath></text></svg>
-  <span class="medaillon-disque"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span>
+  <button type="button" class="medaillon-disque" data-cloche aria-label="Faire sonner la cloche de la vache"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></button>
 </div>
   <div class="ouv-contenu conteneur">
     <div class="ouv-titre-bloc">
@@ -141,10 +143,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-action-principale data-survol="magnetique">Demander un séjour</a>
         <a class="bouton bouton--contour" href="tel:+33389826187">Réserver une table<span class="masque-etroit"> · 03 89 82 61 87</span></a>
       </p>
-      <p class="ouv-info" data-info-cle><span class="pastille-saison" aria-hidden="true"></span>Ouvert été comme hiver, sur réservation · <button type="button" class="lien-saison" data-bascule-saison><span class="saison-hiver">Voir l&#39;auberge en été</span><span class="saison-ete">Voir l&#39;auberge en hiver</span></button></p>
-      <p class="ouv-fermeture" data-fermeture hidden></p>
+      <p class="ouv-info" data-info-cle><span class="pastille-saison" aria-hidden="true"></span><span data-statut data-ferme-debut="2026-11-02" data-reouverture="2026-11-27" data-fin-hiver="2027-03-31" data-statut-ouvert="Ouvert depuis le 27 novembre, sur réservation" data-statut-ferme="Fermeture annuelle : réouverture le 27 novembre.">Ouvert été comme hiver, sur réservation</span> · <button type="button" class="lien-saison" data-bascule-saison><span class="saison-hiver">Voir l&#39;auberge en été</span><span class="saison-ete">Voir l&#39;auberge en hiver</span></button></p>
     </div>
   </div>
+</section>
+<section class="bande-jour" id="aujourdhui" aria-label="L&#39;auberge aujourd&#39;hui">
+  <ul class="conteneur bande-jour-liste" data-anime="cascade">
+    <li><span class="bande-jour-cle">Ouverture</span><span class="bande-jour-valeur">Sur réservation · fermé le dimanche soir, hors groupes</span></li>
+    <li><span class="bande-jour-cle"><span class="saison-hiver">Accès d&#39;hiver</span><span class="saison-ete">Accès d&#39;été</span></span><span class="bande-jour-valeur"><span class="saison-hiver">Parking déneigé à la station, puis à pied, à ski ou en raquettes</span><span class="saison-ete">Un chemin goudronné et privé, sans circulation, jusqu&#39;à l&#39;auberge</span></span></li>
+    <li data-jour-depart><span class="bande-jour-cle">Prochain départ</span><a href="/sejours#nouvel-an" class="bande-jour-valeur bande-jour-lien" data-libelle="Séjours et sorties" data-jour-lien><span class="bande-jour-ligne" data-jour-titre>Séjour Nouvel An au Markstein</span><span class="bande-jour-ligne bande-jour-quand" data-jour-quand>le 29 décembre</span></a></li>
+  </ul>
 </section>
 <section class="lieu conteneur" id="auberge">
   <div class="lieu-texte">
@@ -235,24 +243,37 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="petit" data-anime>Informations sur les allergènes disponibles sur demande.</p>
   </div>
 </section>
+<section class="saisons-bande" id="saisons">
+  <div class="saison-hiver saisons-photo"><figure class="media saisons-media" data-fx="parallaxe" data-fx-force="14" style="--cadrage:45% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-ete-mobile-640.webp 640w, /assets/images/ouverture-ete-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ouverture-ete-1280.webp" srcset="/assets/images/ouverture-ete-640.webp 640w, /assets/images/ouverture-ete-1280.webp 1280w, /assets/images/ouverture-ete-1920.webp 1920w" sizes="100vw" alt="L&#39;auberge vue d&#39;en haut, posée dans les chaumes vertes entre les forêts" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+  <div class="saison-ete saisons-photo"><figure class="media saisons-media" data-fx="parallaxe" data-fx-force="14" style="--cadrage:41% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-hiver-mobile-640.webp 640w, /assets/images/ouverture-hiver-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ouverture-hiver-1280.webp" srcset="/assets/images/ouverture-hiver-640.webp 640w, /assets/images/ouverture-hiver-1280.webp 1280w, /assets/images/ouverture-hiver-1920.webp 1920w" sizes="100vw" alt="L&#39;auberge sous la neige, au pied des pistes du Markstein, par grand ciel bleu" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+  <div class="saisons-contenu conteneur">
+    <p class="surtitre" data-anime>Été comme hiver</p>
+    <h2 data-anime>Et l&#39;auberge en <em><span class="saison-hiver">été</span><span class="saison-ete">hiver</span></em></h2>
+    <p data-anime><span class="saison-hiver">Quand la neige fond, les chaumes reverdissent : un chemin privé sans voitures, le GR 5 à moins d&#39;un kilomètre, le vol libre et la luge sur rail tout près.</span><span class="saison-ete">Dès novembre, l&#39;auberge se rejoint à pied, à ski ou en raquettes, au pied des pistes du Markstein.</span></p>
+    <p data-anime><button type="button" class="bouton bouton--clair" data-bascule-saison><span class="saison-hiver">Voir l&#39;auberge en été</span><span class="saison-ete">Voir l&#39;auberge en hiver</span></button></p>
+  </div>
+</section>
 <section class="bande-sapin sejours-accueil" id="sejours">
   <div class="conteneur">
     <div class="sejours-tete">
       <div>
         <p class="surtitre" data-anime>Séjours et sorties</p>
-        <h2 data-anime="lignes">L&#39;hiver là-haut, en <em>séjour</em></h2>
+        <h2 data-anime="lignes">L&#39;hiver là‑haut, en <em>séjour</em></h2>
       </div>
       <div>
         <p data-anime>Des dates fixes avec un accompagnateur en montagne, et des sorties à la nuit pour les groupes, tout l&#39;hiver.</p>
-        <p class="compte-rebours" data-compte-rebours data-anime><span class="compte-libelle">Prochain départ</span> <span data-compte-titre>Séjour Nouvel An au Markstein</span> · <span data-compte-quand>le 29 décembre</span></p>
       </div>
     </div>
-    <div class="sejours-grille" data-anime="cascade" data-prochaines><article class="carte-sejour" data-sejour="nouvel-an" data-debut="2026-12-29" data-fin="2027-01-01">
-  <figure class="media carte-sejour-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/coucher-800.webp" srcset="/assets/images/coucher-640.webp 640w, /assets/images/coucher-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Coucher de soleil doré sur la neige des crêtes" width="800" height="600" loading="lazy" decoding="async">
-  </picture>
-</figure>
+    <div class="sejours-grille" data-anime="cascade" data-prochaines><article class="carte-sejour carte-sejour--sans-image" data-sejour="nouvel-an" data-debut="2026-12-29" data-fin="2027-01-01">
+  <div class="carte-sejour-date" aria-hidden="true"><span>29</span><small>décembre</small><svg class="carte-sejour-crete" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 38 C 40 30, 70 18, 110 22 S 170 40, 210 30 S 280 6, 320 14 S 380 30, 400 26 L400 60 Z"/></svg></div>
   <div class="carte-sejour-corps">
     <p class="carte-sejour-quand">Du mardi 29 décembre 2026 au vendredi 1er janvier 2027, 4 jours</p>
     <h3>Séjour Nouvel An au Markstein</h3>
@@ -260,19 +281,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="carte-sejour-lien"><a href="/sejours#nouvel-an" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Séjour Nouvel An au Markstein">Réserver</a></p>
   </div>
 </article><article class="carte-sejour carte-sejour--sans-image" data-sejour="reveillon" data-debut="2026-12-31">
-  <div class="carte-sejour-date" aria-hidden="true"><span>31</span><small>décembre</small></div>
+  <div class="carte-sejour-date" aria-hidden="true"><span>31</span><small>décembre</small><svg class="carte-sejour-crete" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 38 C 40 30, 70 18, 110 22 S 170 40, 210 30 S 280 6, 320 14 S 380 30, 400 26 L400 60 Z"/></svg></div>
   <div class="carte-sejour-corps">
     <p class="carte-sejour-quand">Jeudi 31 décembre 2026</p>
     <h3>Réveillon du Nouvel An</h3>
     <p class="carte-sejour-prix" data-prix><strong>190 €</strong> par personne</p>
     <p class="carte-sejour-lien"><a href="/sejours#reveillon" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Réveillon du Nouvel An">Réserver</a></p>
   </div>
-</article><article class="carte-sejour" data-sejour="raquettes-janvier" data-debut="2027-01-23T16:45" data-fin="2027-01-24T12:00">
-  <figure class="media carte-sejour-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/grok/raquettes-1024.webp" srcset="/assets/images/grok/raquettes-480.webp 480w, /assets/images/grok/raquettes-800.webp 800w, /assets/images/grok/raquettes-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 30vw" alt="Raquettes et bâtons plantés dans la neige à l&#39;heure bleue" width="1024" height="1280" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
+</article><article class="carte-sejour carte-sejour--sans-image" data-sejour="raquettes-janvier" data-debut="2027-01-23T16:45" data-fin="2027-01-24T12:00">
+  <div class="carte-sejour-date" aria-hidden="true"><span>23</span><small>janvier</small><svg class="carte-sejour-crete" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 38 C 40 30, 70 18, 110 22 S 170 40, 210 30 S 280 6, 320 14 S 380 30, 400 26 L400 60 Z"/></svg></div>
   <div class="carte-sejour-corps">
     <p class="carte-sejour-quand">Samedi 23 janvier 2027, 16 h 45, au dimanche 24, 12 h</p>
     <h3>Week-end montagne : balades en raquettes</h3>
@@ -280,7 +297,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="carte-sejour-lien"><a href="/sejours#raquettes-janvier" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Week-end montagne : balades en raquettes">Réserver</a></p>
   </div>
 </article><article class="carte-sejour carte-sejour--sans-image" data-sejour="raquettes-fevrier" data-debut="2027-02-06T16:45" data-fin="2027-02-07T12:00">
-  <div class="carte-sejour-date" aria-hidden="true"><span>6</span><small>février</small></div>
+  <div class="carte-sejour-date" aria-hidden="true"><span>6</span><small>février</small><svg class="carte-sejour-crete" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 38 C 40 30, 70 18, 110 22 S 170 40, 210 30 S 280 6, 320 14 S 380 30, 400 26 L400 60 Z"/></svg></div>
   <div class="carte-sejour-corps">
     <p class="carte-sejour-quand">Samedi 6 février 2027, 16 h 45, au dimanche 7, 12 h</p>
     <h3>Week-end montagne : balades en raquettes</h3>
@@ -288,19 +305,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="carte-sejour-lien"><a href="/sejours#raquettes-fevrier" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Week-end montagne : balades en raquettes">Réserver</a></p>
   </div>
 </article><article class="carte-sejour carte-sejour--sans-image" data-sejour="raquettes-mars" data-debut="2027-03-06T16:45" data-fin="2027-03-07T12:00">
-  <div class="carte-sejour-date" aria-hidden="true"><span>6</span><small>mars</small></div>
+  <div class="carte-sejour-date" aria-hidden="true"><span>6</span><small>mars</small><svg class="carte-sejour-crete" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 38 C 40 30, 70 18, 110 22 S 170 40, 210 30 S 280 6, 320 14 S 380 30, 400 26 L400 60 Z"/></svg></div>
   <div class="carte-sejour-corps">
     <p class="carte-sejour-quand">Samedi 6 mars 2027, 16 h 45, au dimanche 7, 12 h</p>
     <h3>Week-end montagne : balades en raquettes</h3>
     <p class="carte-sejour-prix" data-prix><strong>115 €</strong> le week-end</p>
     <p class="carte-sejour-lien"><a href="/sejours#raquettes-mars" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Week-end montagne : balades en raquettes">Réserver</a></p>
   </div>
-</article><article class="carte-sejour" data-sejour="mini-sejour">
-  <figure class="media carte-sejour-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/grok/raclette-1024.webp" srcset="/assets/images/grok/raclette-480.webp 480w, /assets/images/grok/raclette-800.webp 800w, /assets/images/grok/raclette-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 30vw" alt="Fromage à raclette qui fond, pommes de terre sur la planche" width="1024" height="1280" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
+</article><article class="carte-sejour carte-sejour--sans-image" data-sejour="mini-sejour">
+  <div class="carte-sejour-date" aria-hidden="true"><span>✶</span><small>tout l&#39;hiver</small><svg class="carte-sejour-crete" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 38 C 40 30, 70 18, 110 22 S 170 40, 210 30 S 280 6, 320 14 S 380 30, 400 26 L400 60 Z"/></svg></div>
   <div class="carte-sejour-corps">
     <p class="carte-sejour-quand">Tout l&#39;hiver, sur réservation, de 17 h 30 au lendemain 12 h</p>
     <h3>Mini-séjour raquettes et raclette</h3>
@@ -351,20 +364,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime><a href="/groupes" class="bouton" data-libelle="Groupes et fêtes">Organiser un groupe</a></p>
     </div>
     <div class="groupes-images">
-      <figure class="media groupes-buffet" data-fx="parallaxe" data-fx-force="10" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
-  <picture>
-    <img src="/assets/images/buffet-1024.webp" srcset="/assets/images/buffet-480.webp 480w, /assets/images/buffet-800.webp 800w, /assets/images/buffet-1024.webp 1024w" sizes="(max-width: 760px) 60vw, 26vw" alt="Buffet dressé pour un groupe dans une salle de l&#39;auberge" width="1024" height="1280" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <figure class="media groupes-barbecue" data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
-  <picture>
-    <img src="/assets/images/barbecue-1024.webp" srcset="/assets/images/barbecue-480.webp 480w, /assets/images/barbecue-800.webp 800w, /assets/images/barbecue-1024.webp 1024w" sizes="(max-width: 760px) 50vw, 20vw" alt="L&#39;été, le grand barbecue devant les pistes" width="1024" height="1280" loading="lazy" decoding="async">
-  </picture>
+      <figure class="media groupes-photo" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 62%;aspect-ratio:4 / 5">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/groupes-ouverture-mobile-640.webp 640w, /assets/images/grok/groupes-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 90vw, 44vw">
+    <img src="/assets/images/grok/groupes-ouverture-1280.webp" srcset="/assets/images/grok/groupes-ouverture-640.webp 640w, /assets/images/grok/groupes-ouverture-1280.webp 1280w, /assets/images/grok/groupes-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 90vw, 44vw" alt="Un groupe d&#39;amis marche sur un sentier de crête, vu de dos" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
     </div>
   </div>
 </section>
-<section class="autour" id="autour">
+<section class="autour bande-sapin" id="autour">
   <div class="conteneur autour-tete">
     <div>
       <p class="surtitre" data-anime>Autour de l&#39;auberge</p>
@@ -490,8 +498,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p data-anime class="encart" data-prix>Bagages portés l&#39;hiver : 45 € le trajet, sur réservation.</p>
     <p data-anime><a href="/venir" class="bouton bouton--contour" data-libelle="Venir et réserver">Tout l&#39;accès et la réservation</a></p>
   </div>
-  <div class="venir-plan" data-effet="chemin-acces" data-chemin-acces><figure class="plan" id="plan-accueil" data-visuel>
-  <svg viewBox="0 0 800 520" role="img" aria-labelledby="plan-accueil-titre">
+  <div class="venir-plan" data-effet="chemin-acces" data-chemin-acces data-grille="manipuler"><figure class="plan" id="plan-accueil" data-visuel>
+  <svg viewBox="0 0 800 520" role="group" aria-labelledby="plan-accueil-titre">
     <title id="plan-accueil-titre">Plan de l&#39;accès à l&#39;auberge depuis la station du Markstein</title>
     <g class="plan-courbes" fill="none" stroke-width="1.4">
       <path d="M-20 140 C 120 90, 240 120, 360 96 S 620 40, 820 70"/>
@@ -508,7 +516,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <path class="plan-chemin" data-chemin d="M556 252 C 540 200, 500 168, 450 150 S 360 128, 318 112" fill="none" data-fx-trait/>
     <g class="plan-station" transform="translate(556 252)"><circle r="11"/><text x="18" y="5">Station du Markstein</text><text class="plan-sous" x="18" y="26">Parking déneigé</text></g>
     <g class="plan-auberge" transform="translate(318 112)"><circle r="16"/><circle class="plan-auberge-coeur" r="6"/><text x="-24" y="-30" text-anchor="middle">Auberge du Steinlebach</text><text class="plan-sous" x="-24" y="-10" text-anchor="middle">1 150 m</text></g>
-    <circle class="plan-marcheur" r="7" data-marcheur cx="556" cy="252"/>
+    <g class="plan-marcheur" data-marcheur transform="translate(556 252)" role="slider" tabindex="0" aria-label="Randonneur : faites-le monter de la station à l&#39;auberge" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Parking déneigé" aria-orientation="horizontal"><circle class="plan-marcheur-prise" r="46"/><g class="plan-marcheur-corps"><circle class="plan-marcheur-halo" r="17"/><circle class="plan-marcheur-disque" r="17"/><g class="plan-marcheur-picto"><circle cx="1" cy="-8" r="2.6"/><path d="M0 -4 L-1.5 3 L-5 9 M-1.5 3 L3 9 M0 -3.5 L4 0.5 M0 -3.5 L-4 -0.5"/></g></g></g>
     <text class="plan-etiquette plan-etiquette--chemin" x="372" y="176" transform="rotate(-18 372 176)">à pied, à ski ou en raquettes</text>
     <text class="plan-etiquette plan-etiquette--gr" x="176" y="196">GR 5</text>
     <text class="plan-etiquette" x="18" y="322">← vers Kruth</text>
@@ -517,7 +525,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <text class="plan-etiquette plan-etiquette--route" x="236" y="262">Route des Crêtes</text>
   </svg>
   <figcaption>Plan indicatif, sans échelle</figcaption>
-</figure></div>
+</figure>
+<div class="plan-etapes-bloc">
+  <p class="plan-etapes-titre">L&#39;hiver, pas à pas <span>Faites glisser le randonneur, ou choisissez une étape.</span></p>
+  <ol class="plan-etapes"><li data-etape data-seuil="0" data-titre="Parking déneigé" data-texte="La voiture reste au parking de la station, déneigé l&#39;hiver. La route y monte par Kruth ou par Guebwiller." class="plan-etape--faite plan-etape--ici"><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">1</span><span class="plan-etape-nom">Parking déneigé</span></button></li><li data-etape data-seuil="0.1" data-titre="Speck-Sport" data-texte="À 20 m du parking : location ou achat de raquettes et de skis."><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">2</span><span class="plan-etape-nom">Speck-Sport</span></button></li><li data-etape data-seuil="0.36" data-titre="Le chemin" data-texte="À pied, à ski ou en raquettes depuis la station, ou par les pistes de fond."><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">3</span><span class="plan-etape-nom">Le chemin</span></button></li><li data-etape data-seuil="0.68" data-titre="Vos bagages" data-texte="Portés jusqu&#39;à l&#39;auberge l&#39;hiver : 45 € le trajet, sur réservation."><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">4</span><span class="plan-etape-nom">Vos bagages</span></button></li><li data-etape data-seuil="1" data-titre="L&#39;auberge, 1 150 m" data-texte="Vous y êtes. Le retour à la station se fait ski aux pieds."><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">5</span><span class="plan-etape-nom">L&#39;auberge, 1 150 m</span></button></li></ol>
+  <p class="plan-etape-texte" data-etape-texte aria-live="polite"><strong>Parking déneigé · </strong>La voiture reste au parking de la station, déneigé l&#39;hiver. La route y monte par Kruth ou par Guebwiller.</p>
+</div></div>
 </section>
 <section class="appel" id="appel">
   <figure class="media appel-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
@@ -526,16 +539,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   <div class="appel-contenu conteneur">
-    <div class="medaillon medaillon--appel" data-effet="medaillon">
+    <div class="medaillon medaillon--appel" data-effet="medaillon" data-grille="fil">
   <svg class="medaillon-anneau" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anneau-accueil-medaillon--appel" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#anneau-accueil-medaillon--appel" textLength="508" lengthAdjust="spacing">Ferme-auberge · Markstein · 1 150 m ·</textPath></text></svg>
-  <span class="medaillon-disque"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span>
+  <button type="button" class="medaillon-disque" data-cloche aria-label="Faire sonner la cloche de la vache"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></button>
 </div>
     <h2 data-anime="lignes">Une table ou un lit,<br>au-dessus des <em>nuages</em></h2>
     <p data-anime>La table se réserve par téléphone, l&#39;hébergement par une demande écrite : réponse sous 48 heures.</p>
-    <p class="appel-actions" data-anime>
-      <a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-survol="magnetique">Demander un séjour</a>
-      <a class="bouton bouton--clair" href="tel:+33389826187" data-survol="magnetique">Réserver une table · 03 89 82 61 87</a>
-    </p>
+    <p class="appel-actions" data-anime><a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-survol="magnetique">Demander un séjour</a><a class="bouton bouton--clair" href="tel:+33389826187" data-survol="magnetique">Réserver une table · 03 89 82 61 87</a></p>
   </div>
 </section>
 </main>

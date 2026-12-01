@@ -1,4 +1,4 @@
-# Auberge du Steinlebach : maquette v1
+# Auberge du Steinlebach : maquette v2
 
 Maquette du nouveau site de l'Auberge du Steinlebach, ferme-auberge à 1 150 m sur la route des Crêtes, au Markstein.
 Adresse de présentation : https://auberge-steinlebach-maquette.vercel.app
@@ -7,12 +7,12 @@ Direction « Au-dessus des nuages » : fond neige, bandes vert sapin, rouge des 
 
 ## Pages
 
-- Accueil : ouverture (médaillon, mer de nuages, neige l'hiver), l'auberge, la table, séjours datés avec compte à rebours, dormir, groupes, activités été et hiver, accès avec plan, appel final.
+- Accueil : ouverture (médaillon qui sonne, mer de nuages, brume à écarter, neige l'hiver), bande du jour (ouverture, accès, prochain départ), l'auberge, la table, bande « Été comme hiver », séjours datés, dormir, groupes, activités été et hiver, accès avec plan à manipuler, appel final.
 - La table : cuisine de Sandra, assiettes, repas marcaire, fromages des voisins, salles et groupes.
 - Dormir : chambres, dortoirs, dans le sac, gîte équestre, classes et périscolaires, comment réserver.
 - Séjours et sorties : agenda classé au jour réel (dates passées repliées, ajout à l'agenda, réservation préremplie), sorties sur réservation, partenaires.
 - Groupes et fêtes : fêtes, équipes, chiffres, classes et cavaliers, demande de devis simulée avec récapitulatif.
-- Venir et réserver : accès selon la saison, plan, demande de séjour simulée avec récapitulatif, table par téléphone, coordonnées.
+- Venir et réserver : accès selon la saison, plan à manipuler (randonneur et étapes), demande de séjour simulée avec récapitulatif, table par téléphone, coordonnées.
 - 404 : « Perdu dans la brume ».
 
 Pages du site actuel non reprises en v1 : Activités (résumée sur l'accueil), Notre établissement (reprise dans l'accueil), Livre d'or et Webcams (vides sur le site actuel).
@@ -32,11 +32,21 @@ Retiré ou remplacé par une phrase vraie, faute d'information sur le site actue
 | Prix des nuits, de la demi-pension, du petit-déjeuner | Accueil, Dormir | « Les tarifs vous sont donnés avec la réponse à votre demande. » |
 | Carte, prix des plats, carte des boissons | La table | « La carte change avec la production du jour : on vous la dit au téléphone ou à table. » |
 | Allergènes | Accueil, La table | « Informations sur les allergènes disponibles sur demande. » |
-| Horaires de service | Partout | Règle d'ouverture du site actuel (été comme hiver, sur réservation, fermé le dimanche soir hors groupes) ; aucun statut « ouvert maintenant » |
+| Horaires de service | Partout | Règle d'ouverture du site actuel (été comme hiver, sur réservation, fermé le dimanche soir hors groupes) ; statut de saison « Ouvert depuis le 27 novembre » (de la réouverture à fin mars), jamais « ouvert maintenant » |
 | Nombre exact de chambres et de lits par chambre | Dormir | « Jusqu'à 64 personnes », dortoirs de 3 à 10 lits |
 | Avis clients, note Tripadvisor | — | Aucun avis affiché ; lien vers Tripadvisor dans le pied de page |
 | Photos de l'équipe, de Sandra | La table | Aucune photo de personne |
 | Dates des événements d'été 2027 | Séjours | Stage d'orientation « sur demande » ; la soirée brame du cerf 2026 est affichée comme passée |
+
+## Photos à faire (pour remplacer les images faibles ou générées)
+
+- La salle de restaurant dressée, et un buffet de groupe, en lumière du jour (aujourd'hui : façade du chalet à la place).
+- Les plats servis sur une table en bois, vus de haut (aujourd'hui : assiettes sur un plan inox, recadrées).
+- La terrasse en été, tables occupées, avec les pistes derrière (aujourd'hui : recadrage de la photo du chalet, en vignette).
+- Une chambre et un dortoir en lumière naturelle, lits faits (aujourd'hui : dortoir en petit).
+- Une vraie mer de nuages depuis l'auberge, un matin d'inversion (remplace l'illustration générée de l'appel final).
+- Un groupe en raquettes à la nuit, frontales allumées (remplace l'illustration générée des séjours).
+- Sandra en cuisine, si elle le souhaite (aucune photo de personne pour l'instant).
 
 ## Incohérences relevées sur le site actuel
 
@@ -48,7 +58,7 @@ Retiré ou remplacé par une phrase vraie, faute d'information sur le site actue
 
 ## Illustrations générées (à créditer, mention à garder)
 
-Créées avec Grok pour la maquette et marquées « Illustration générée » à l'écran : ouvertures de Séjours, Dormir, Groupes, Venir et de la 404 (versions ordinateur et téléphone), mer de nuages de l'appel final, raclette, raquettes. La mention « Illustration générée » est à garder sur le site final. Les bancs de nuages de l'ouverture sont dessinés en code. Toutes les autres photos viennent du site actuel de l'auberge.
+Créées avec Grok pour la maquette et marquées « Illustration générée » à l'écran : ouvertures de Séjours, Dormir, Groupes (aussi sur l'accueil), Venir et de la 404 (versions ordinateur et téléphone), mer de nuages de l'appel final, raclette, raquettes. La mention « Illustration générée » est à garder sur le site final. Les bancs de nuages et la brume de l'ouverture sont dessinés en code, comme le son de la cloche. Toutes les autres photos viennent du site actuel de l'auberge.
 
 ## Réglages courants
 

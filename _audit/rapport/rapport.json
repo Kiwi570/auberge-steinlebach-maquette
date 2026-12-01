@@ -23,152 +23,11 @@
     },
     {
       "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/dormir",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#classes « Classes et périscolaires Agrément Jeunesse et spor »",
+      "controle": "numéro de version",
+      "detail": "?v=2 est celui de la dernière livraison : à changer avant de livrer",
+      "etape": "fichiers",
       "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "844×390 normal",
-        "768×1024 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/dormir",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#reserver « Comment réserver Demande par écrit, avec les dates »",
-      "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "844×390 normal",
-        "768×1024 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/groupes",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#chiffres « 35 personnes pour privatiser 108 couverts en trois »",
-      "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "1366×768 sansWebgl",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/groupes",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#devis « Votre devis Dites-nous l'occasion, la date et le n »",
-      "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "1366×768 sansWebgl",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/sejours",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#dates « Les dates Prochaine date : Séjour Nouvel An au Mar »",
-      "lieux": [
-        "390×844 normal",
-        "768×1024 normal",
-        "320×568 normal",
-        "844×390 normal",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/sejours",
-      "taille": "390×844",
-      "mode": "sansJs",
-      "selecteur": "section#dates « Les dates Les dates passées se rangent d'elles-mêm »",
-      "lieux": [
-        "390×844 sansJs",
-        "1366×768 sansJs",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/venir",
-      "taille": "320×568",
-      "mode": "normal",
-      "selecteur": "section#demande « Demander un séjour L'hébergement se réserve par éc »",
-      "lieux": [
-        "320×568 normal",
-        "390×844 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
+        ""
       ]
     }
   ],
@@ -178,13 +37,11 @@
     ".vercelignore": 1,
     "robots.txt": 1,
     "numéro de version": 1,
-    "langues": 1,
-    "mesures": 77,
-    "balayage": 6
+    "langues": 1
   },
   "infos": [
-    "Numéro de version des fichiers : ?v=1",
-    "Journal v1 : 4 étape(s) notée(s), 46 min de travail pour 110 min de budget, 8 min d’attente de l’utilisateur.",
+    "Numéro de version des fichiers : ?v=2",
+    "Journal v2 : 6 étape(s) notée(s), 77 min de travail, 0 min d’attente de l’utilisateur.",
     "Audit standard : étapes lourdes sur /, /dormir, /groupes, /la-table, /sejours, /venir.",
     "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés."
   ],

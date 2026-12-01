@@ -78,7 +78,7 @@ export default (c) => {
       <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.reserverTable')}</a>
     </p>
   </div>
-  ${c.media({ nom: 'barbecue', alt: c.s('table.salles.barbecue'), classe: 'table-salles-media', sizes: '(max-width: 760px) 90vw, 36vw', ratio: '4 / 5', legende: c.s('table.salles.barbecue'), attrs: 'data-fx="parallaxe" data-fx-force="10"' })}
+  ${c.media({ nom: 'terrasse', alt: c.s('table.salles.terrasseAlt'), classe: 'table-salles-media', sizes: '(max-width: 760px) 90vw, 36vw', ratio: '1 / 1', legende: c.s('table.salles.terrasse'), attrs: 'data-anime="rideau"' })}
 </section>
 
 ${appel(c)}

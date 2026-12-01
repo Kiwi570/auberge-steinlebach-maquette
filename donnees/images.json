@@ -2377,5 +2377,75 @@
       "grok/raquettes-1024.webp": 203840
     },
     "media": "c.media({ nom: 'grok/raquettes', alt: \"Raquettes et bâtons plantés dans la neige à l'heure bleue\", cadrage: '52% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "terrasse": {
+    "nom": "terrasse",
+    "source": "recu/chalet-terrasse.jpg",
+    "role": "galerie",
+    "alt": "Les tables en bois devant la façade de l'auberge, aux volets verts",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3a7c1c4a3927a997",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": "50% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "terrasse-640.webp",
+      "terrasse-1000.webp"
+    ],
+    "poids": {
+      "terrasse-640.webp": 87428,
+      "terrasse-1000.webp": 179648
+    },
+    "media": "c.media({ nom: 'terrasse', alt: \"Les tables en bois devant la façade de l'auberge, aux volets verts\", cadrage: '50% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
   }
 }

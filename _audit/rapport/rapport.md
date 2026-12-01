@@ -1,29 +1,27 @@
 # Rapport d’audit
 
-Projet : `auberge-steinlebach-maquette` · 30/11/2026 20:43:34 · 3 min · 7 page(s) · audit standard (étapes : fichiers, mesures)
+Projet : `auberge-steinlebach-maquette` · 01/12/2026 15:05:06 · 0 min · 7 page(s) · audit standard (étapes : fichiers)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261130-194102-standard-partiel` · version ?v=1
+- Passe : `20261201-140505-standard-partiel` · version ?v=2
 - Échecs : **0**
-- À regarder : **9**
+- À regarder : **3**
 - Non lancé : **0**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (77), balayage (6)
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1)
 
-## Passes de cette version (?v=1)
+## Passes de cette version (?v=2)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261130-183937-standard | standard | toutes | toutes | 51 | 40 | 1 | échecs |
-| 20261130-190331-standard-partiel | standard | toutes | fichiers, mesures, films, parcours | 12 | 13 | 1 | échecs |
-| 20261130-191711-standard-partiel | standard | toutes | fichiers, mesures, films, parcours | 1 | 15 | 0 | échecs |
-| 20261130-192634-complet-partiel | complet | toutes | mesures, ecran | 3 | 7 | 0 | échecs |
-| 20261130-193504-complet-cible-partiel | complet | /,/venir | fichiers, mesures | 5 | 3 | 0 | échecs |
-| 20261130-193847-complet-cible-partiel | complet | /,/venir | fichiers, mesures | 0 | 3 | 0 | complet |
-| **20261130-194102-standard-partiel** (celle-ci) | standard | toutes | fichiers, mesures | 0 | 9 | 0 | complet |
+| 20261201-133337-standard | standard | toutes | toutes | 13 | 18 | 1 | échecs |
+| 20261201-135814-standard-cible-partiel | standard | /,/groupes,/la-table,/venir | fichiers, mesures | 1 | 7 | 0 | échecs |
+| 20261201-140001-standard-cible-partiel | standard | /,/la-table | fichiers, mesures | 0 | 4 | 0 | complet |
+| 20261201-140059-standard-partiel | standard | toutes | fichiers, mesures | 0 | 11 | 0 | complet |
+| **20261201-140505-standard-partiel** (celle-ci) | standard | toutes | fichiers | 0 | 3 | 0 | complet |
 
 ## Échecs
 
@@ -36,15 +34,9 @@ Aucun.
 - **« à compléter » visible** — `groupes.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 - **« à compléter » visible** — `venir.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 
-### section sans visuel (7)
+### numéro de version (1)
 
-- **section sans visuel** — `/dormir` — section#classes « Classes et périscolaires Agrément Jeunesse et spor » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/dormir` — section#reserver « Comment réserver Demande par écrit, avec les dates » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/groupes` — section#chiffres « 35 personnes pour privatiser 108 couverts en trois » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/groupes` — section#devis « Votre devis Dites-nous l'occasion, la date et le n » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/sejours` — section#dates « Les dates Prochaine date : Séjour Nouvel An au Mar » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 768×1024 normal, 320×568 normal, 844×390 normal, 1366×768 normal, 1920×1080 normal, +2)_
-- **section sans visuel** — `/sejours` — section#dates « Les dates Les dates passées se rangent d'elles-mêm » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 sansJs, 1366×768 sansJs, 320×568 sansJs)_
-- **section sans visuel** — `/venir` — section#demande « Demander un séjour L'hébergement se réserve par éc » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 390×844 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
+- **numéro de version** — ?v=2 est celui de la dernière livraison : à changer avant de livrer
 
 ## Non lancé
 
@@ -53,8 +45,8 @@ Tout a été lancé.
 
 ## Repères
 
-- Numéro de version des fichiers : ?v=1
-- Journal v1 : 4 étape(s) notée(s), 46 min de travail pour 110 min de budget, 8 min d’attente de l’utilisateur.
+- Numéro de version des fichiers : ?v=2
+- Journal v2 : 6 étape(s) notée(s), 77 min de travail, 0 min d’attente de l’utilisateur.
 - Audit standard : étapes lourdes sur /, /dormir, /groupes, /la-table, /sejours, /venir.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
 

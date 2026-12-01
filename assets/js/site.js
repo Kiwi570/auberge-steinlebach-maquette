@@ -1,8 +1,8 @@
 /* Effets propres à l'Auberge du Steinlebach. Le socle gère l'ouverture, les transitions, l'en-tête, le menu,
    les boucles, les mesures et la bibliothèque d'effets (posés par attributs dans les pages).
    Effets du plan (data-effet) : mer-de-nuages, neige, medaillon, assiettes, chemin-acces, eventail, volets, grande-date. */
-import { demarrer, boucle, versObjet, quand, rafraichir } from './socle/index.js?v=1';
-import { init as initAgenda } from './modules/agenda-des-dates/module.js?v=1';
+import { demarrer, boucle, versObjet, quand, rafraichir } from './socle/index.js?v=2';
+import { init as initAgenda } from './modules/agenda-des-dates/module.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -27,12 +27,14 @@ function saisons() {
 }
 
 /* ——— Fermeture annuelle : affichée seulement pendant la période (donnée réelle du site) ——— */
-function fermeture() {
-  const el = $('[data-fermeture]');
+function statut() {
+  const el = $('[data-statut]');
   if (!el) return;
   const j = new Date(); j.setHours(12, 0, 0, 0);
-  const debut = new Date('2026-11-02T00:00'), fin = new Date('2026-11-26T23:59');
-  if (j >= debut && j <= fin) { el.textContent = 'Fermeture annuelle : réouverture le 27 novembre 2026.'; el.hidden = false; }
+  const jour = (v, fin) => new Date(`${v}T${fin ? '23:59' : '00:00'}`);
+  const { fermeDebut, reouverture, finHiver, statutOuvert, statutFerme } = el.dataset;
+  if (j >= jour(fermeDebut) && j < jour(reouverture)) { el.textContent = statutFerme; el.closest('.ouv-info')?.classList.add('ouv-info--ferme'); }
+  else if (j >= jour(reouverture) && j <= jour(finHiver, true)) el.textContent = statutOuvert;
 }
 
 /* ——— Neige : flocons légers sur la photo d'hiver (boucle arrêtée hors écran et en été) ——— */
@@ -61,6 +63,70 @@ function neige() {
       ctx.globalAlpha = f.a;
       ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832); ctx.fill();
     }
+  });
+}
+
+/* ——— Brume : un voile sur la photo d'ouverture, que la souris ou le doigt écarte.
+   Elle se lève doucement d'elle-même, puis revient là où on l'a écartée (boucle arrêtée hors écran). ——— */
+function brume() {
+  const canvas = $('[data-brume]');
+  if (!canvas) return;
+  const zone = canvas.closest('.ouv') || canvas.parentElement;
+  const indice = $('[data-brume-indice]');
+  const ctx = canvas.getContext('2d');
+  const masque = document.createElement('canvas'), mctx = masque.getContext('2d');
+  const ech = .5;
+  let w = 1, h = 1, nappes = [], debut = 0, dernier = null, vu = false, reste = 0;
+  const mesurer = () => {
+    w = Math.max(1, Math.round(canvas.clientWidth * ech)); h = Math.max(1, Math.round(canvas.clientHeight * ech));
+    canvas.width = masque.width = w; canvas.height = masque.height = h;
+    const etroit = canvas.clientWidth < 700;
+    nappes = Array.from({ length: etroit ? 6 : 9 }, (_, i) => ({ x: Math.random() * w, y: h * (.2 + Math.random() * .8), r: w * (etroit ? .5 : .3) * (.7 + Math.random() * .6), v: (10 + Math.random() * 14) * ech * (i % 2 ? 1 : -1), a: .3 + Math.random() * .3, p: Math.random() * 6.28 }));
+  };
+  mesurer();
+  new ResizeObserver(mesurer).observe(canvas);
+  const ecarter = (x, y, r) => {
+    const g = mctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, 'rgba(0,0,0,.9)'); g.addColorStop(.5, 'rgba(0,0,0,.6)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    mctx.globalCompositeOperation = 'source-over'; mctx.fillStyle = g; mctx.fillRect(x - r, y - r, r * 2, r * 2);
+  };
+  const rayon = () => Math.max(36, Math.min(w, h) * .24);
+  const tracer = (e, r) => {
+    const b = canvas.getBoundingClientRect();
+    if (e.clientY > b.bottom || e.clientY < b.top) { dernier = null; return; }
+    const p = { x: (e.clientX - b.left) * ech, y: (e.clientY - b.top) * ech };
+    if (dernier) {
+      const dx = p.x - dernier.x, dy = p.y - dernier.y, n = Math.min(30, Math.ceil(Math.hypot(dx, dy) / (r / 3)));
+      for (let i = 1; i <= n; i++) ecarter(dernier.x + (dx * i) / n, dernier.y + (dy * i) / n, r);
+    } else ecarter(p.x, p.y, r);
+    dernier = p;
+    if (!vu) { vu = true; indice?.classList.add('brume-indice--vu'); }
+  };
+  zone.addEventListener('pointermove', (e) => tracer(e, rayon()), { passive: true });
+  zone.addEventListener('pointerdown', (e) => { dernier = null; tracer(e, rayon() * 1.5); dernier = null; }, { passive: true });
+  zone.addEventListener('pointerleave', () => { dernier = null; });
+  zone.addEventListener('pointercancel', () => { dernier = null; });
+  boucle(canvas, (dt, t) => {
+    if (!debut) debut = t;
+    const force = .5 + .5 * Math.exp(-(t - debut) / 7);
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.clearRect(0, 0, w, h);
+    const fond = ctx.createLinearGradient(0, 0, 0, h);
+    fond.addColorStop(0, 'rgba(246,243,236,0)'); fond.addColorStop(.5, `rgba(246,243,236,${.16 * force})`); fond.addColorStop(1, `rgba(246,243,236,${.55 * force})`);
+    ctx.fillStyle = fond; ctx.fillRect(0, 0, w, h);
+    for (const n of nappes) {
+      n.x += n.v * dt;
+      if (n.x - n.r > w) n.x = -n.r; else if (n.x + n.r < 0) n.x = w + n.r;
+      const y = n.y + Math.sin(t * .25 + n.p) * 8 * ech, a = n.a * force * (.8 + .2 * Math.sin(t * .4 + n.p));
+      const g = ctx.createRadialGradient(n.x, y, 0, n.x, y, n.r);
+      g.addColorStop(0, `rgba(251,250,247,${a})`); g.addColorStop(.6, `rgba(248,246,241,${a * .45})`); g.addColorStop(1, 'rgba(246,243,236,0)');
+      ctx.fillStyle = g; ctx.fillRect(n.x - n.r, y - n.r, n.r * 2, n.r * 2);
+    }
+    /* La brume revient : le masque s'efface par petits pas (assez grands pour ne pas bloquer sur 8 bits). */
+    reste += dt;
+    if (reste > .1) { mctx.globalCompositeOperation = 'destination-out'; mctx.fillStyle = `rgba(0,0,0,${Math.min(.5, reste * .5)})`; mctx.fillRect(0, 0, w, h); reste = 0; }
+    ctx.globalCompositeOperation = 'destination-out'; ctx.drawImage(masque, 0, 0);
+    ctx.globalCompositeOperation = 'source-over';
   });
 }
 
@@ -126,14 +192,45 @@ function medaillons() {
   $$('.medaillon').forEach((m) => {
     const anneau = $('.medaillon-anneau', m);
     if (!anneau) return;
-    let angle = 0, vitesse = 0, dernier = window.scrollY;
+    let angle = 0, vitesse = 0, elan = 0, dernier = window.scrollY;
+    const cloche = $('[data-cloche]', m);
+    cloche?.addEventListener('click', () => {
+      elan = 720; sonner();
+      m.classList.remove('medaillon--sonne'); void m.offsetWidth; m.classList.add('medaillon--sonne');
+    });
     boucle(m, (dt) => {
       const y = window.scrollY; const v = Math.min(400, Math.abs(y - dernier) / Math.max(dt, .001) / 10); dernier = y;
       vitesse += (v - vitesse) * Math.min(1, dt * 4);
-      angle = (angle + dt * (8 + vitesse)) % 360;
+      elan *= Math.exp(-dt * 1.8);
+      angle = (angle + dt * (8 + vitesse + elan)) % 360;
       anneau.style.transform = `rotate(${angle.toFixed(2)}deg)`;
     });
   });
+}
+
+/* ——— Cloche de la vache : son synthétisé au clic (quelques partiels de cloche de pâturage et le coup du battant, aucun fichier) ——— */
+let audio = null;
+function sonner() {
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    if (audio.state === 'suspended') audio.resume();
+    const sortie = audio.createGain(); sortie.gain.value = .28; sortie.connect(audio.destination);
+    const coup = (t, force) => {
+      [[1, 1, 1.7], [1.51, .55, 1.2], [2.13, .38, .85], [2.76, .24, .6], [3.92, .14, .35]].forEach(([r, a, d]) => {
+        const o = audio.createOscillator(), g = audio.createGain();
+        o.type = 'sine'; o.frequency.value = 392 * r * (1 + (Math.random() - .5) * .006);
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(a * force, t + .005); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+        o.connect(g).connect(sortie); o.start(t); o.stop(t + d + .05);
+      });
+      const n = audio.createBuffer(1, Math.round(audio.sampleRate * .03), audio.sampleRate), donnees = n.getChannelData(0);
+      for (let i = 0; i < donnees.length; i++) donnees[i] = (Math.random() * 2 - 1) * (1 - i / donnees.length) ** 3;
+      const src = audio.createBufferSource(), f = audio.createBiquadFilter(), g = audio.createGain();
+      src.buffer = n; f.type = 'bandpass'; f.frequency.value = 2400; f.Q.value = 1.2; g.gain.value = .45 * force;
+      src.connect(f).connect(g).connect(sortie); src.start(t);
+    };
+    const t0 = audio.currentTime + .01;
+    coup(t0, 1); coup(t0 + .19, .55); coup(t0 + .37, .3);
+  } catch (e) { /* pas de son possible : le geste reste visuel */ }
 }
 
 /* ——— Assiettes : la rangée glisse à l'horizontale pendant que la section traverse l'écran ——— */
@@ -153,25 +250,87 @@ function assiettes() {
 
 /* ——— Chemin d'accès : le chemin se trace de la station à l'auberge, le marcheur avance dessus ——— */
 function cheminAcces() {
-  if (!gsap || !ST) return;
+  const NS = 'http://www.w3.org/2000/svg';
   $$('[data-chemin-acces]').forEach((zone) => {
-    const chemin = $('[data-chemin]', zone), marcheur = $('[data-marcheur]', zone);
-    if (!chemin || !marcheur) return;
-    const longueur = chemin.getTotalLength();
-    /* Points du chemin calculés une fois (pas de getPointAtLength pendant le défilement). */
-    const points = Array.from({ length: 61 }, (_, i) => chemin.getPointAtLength((longueur * i) / 60));
-    const trace = chemin.cloneNode(); trace.removeAttribute('data-chemin'); trace.classList.add('plan-trace');
-    trace.style.cssText = `stroke:var(--accent);stroke-width:5;stroke-dasharray:${longueur};stroke-dashoffset:${longueur};stroke-linecap:round`;
+    const svg = $('svg', zone), chemin = $('[data-chemin]', zone), marcheur = $('[data-marcheur]', zone);
+    if (!svg || !chemin || !marcheur) return;
+    const L = chemin.getTotalLength(), N = 120;
+    /* Points du chemin calculés une fois (pas de getPointAtLength pendant le geste ou le défilement). */
+    const points = Array.from({ length: N + 1 }, (_, i) => chemin.getPointAtLength((L * i) / N));
+    const trace = chemin.cloneNode(); trace.removeAttribute('data-chemin'); trace.removeAttribute('data-fx-trait'); trace.classList.add('plan-trace');
+    trace.style.cssText = `stroke-dasharray:${L};stroke-dashoffset:${L}`;
     chemin.after(trace);
-    const o = { p: 0 };
-    const poser = () => {
-      const f = o.p * 60, i = Math.min(59, Math.floor(f)), r = f - i, a = points[i], b = points[i + 1];
-      marcheur.setAttribute('cx', (a.x + (b.x - a.x) * r).toFixed(1));
-      marcheur.setAttribute('cy', (a.y + (b.y - a.y) * r).toFixed(1));
-      trace.style.strokeDashoffset = String(longueur * (1 - o.p));
+    const etapes = $$('[data-etape]', zone), seuils = etapes.map((e) => +e.dataset.seuil);
+    const texte = $('[data-etape-texte]', zone);
+    const reperes = seuils.map((s) => {
+      if (s <= 0 || s >= 1) return null;
+      const q = points[Math.round(s * N)], c = document.createElementNS(NS, 'circle');
+      c.setAttribute('class', 'plan-repere'); c.setAttribute('r', '8'); c.setAttribute('cx', q.x.toFixed(1)); c.setAttribute('cy', q.y.toFixed(1));
+      marcheur.before(c); return c;
+    });
+    let p = 0, ici = -1, libre = true, glisse = false, tween = null, aller = null;
+    const poser = (v) => {
+      p = Math.max(0, Math.min(1, v));
+      const f = p * N, i = Math.min(N - 1, Math.floor(f)), r = f - i, a = points[i], b = points[i + 1];
+      marcheur.setAttribute('transform', `translate(${(a.x + (b.x - a.x) * r).toFixed(1)} ${(a.y + (b.y - a.y) * r).toFixed(1)})`);
+      trace.style.strokeDashoffset = String(L * (1 - p));
+      let k = 0;
+      seuils.forEach((s, j) => { if (p >= s - 0.004) k = j; });
+      etapes.forEach((e, j) => e.classList.toggle('plan-etape--faite', j <= k));
+      reperes.forEach((c, j) => c && c.classList.toggle('plan-repere--allume', j <= k));
+      marcheur.setAttribute('aria-valuenow', String(Math.round(p * 100)));
+      if (k !== ici) {
+        ici = k;
+        etapes.forEach((e, j) => e.classList.toggle('plan-etape--ici', j === k));
+        if (texte) texte.replaceChildren(Object.assign(document.createElement('strong'), { textContent: `${etapes[k].dataset.titre} · ` }), etapes[k].dataset.texte);
+        marcheur.setAttribute('aria-valuetext', etapes[k].dataset.titre);
+        zone.classList.toggle('plan--arrive', k === etapes.length - 1);
+      }
     };
-    gsap.to(o, { p: 1, ease: 'none', onUpdate: poser, scrollTrigger: { trigger: zone, start: 'top 85%', end: 'bottom 40%', scrub: .6 } });
-    poser();
+    /* Le défilement fait monter le randonneur, jusqu'au premier geste : ensuite, c'est la main qui décide. */
+    if (gsap && ST) {
+      const o = { p: 0 };
+      tween = gsap.to(o, { p: 1, ease: 'none', onUpdate: () => { if (libre) poser(o.p); }, scrollTrigger: { trigger: zone, start: 'top 85%', end: 'bottom 45%', scrub: 0.6 } });
+    }
+    const prendre = () => {
+      aller?.kill?.();
+      if (!libre) return;
+      libre = false; zone.classList.add('plan--manipule');
+      if (tween) { tween.scrollTrigger?.kill(); tween.kill(); tween = null; }
+    };
+    const glisserVers = (v) => {
+      if (!gsap) { poser(v); return; }
+      const o = { p };
+      aller = gsap.to(o, { p: v, duration: 0.5 + Math.abs(v - p) * 1.2, ease: 'power2.inOut', onUpdate: () => poser(o.p) });
+    };
+    const versSvg = (e) => { const m = svg.getScreenCTM(); if (!m) return null; const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; return pt.matrixTransform(m.inverse()); };
+    const proche = (q) => {
+      let best = 0, d = Infinity;
+      for (let i = 0; i <= N; i++) { const dd = (points[i].x - q.x) ** 2 + (points[i].y - q.y) ** 2; if (dd < d) { d = dd; best = i; } }
+      return { v: best / N, d: Math.sqrt(d) };
+    };
+    marcheur.addEventListener('pointerdown', (e) => { prendre(); glisse = true; zone.classList.add('plan--glisse'); try { marcheur.setPointerCapture(e.pointerId); } catch (x) { /* capture refusée : le geste continue sans */ } e.preventDefault(); });
+    marcheur.addEventListener('pointermove', (e) => { if (!glisse) return; const q = versSvg(e); if (q) poser(proche(q).v); });
+    const lacher = () => { glisse = false; zone.classList.remove('plan--glisse'); };
+    marcheur.addEventListener('pointerup', lacher);
+    marcheur.addEventListener('pointercancel', lacher);
+    svg.addEventListener('click', (e) => {
+      if (e.target.closest('[data-marcheur]')) return;
+      const q = versSvg(e); if (!q) return;
+      const r = proche(q);
+      if (r.d < 70) { prendre(); glisserVers(r.v); }
+    });
+    marcheur.addEventListener('keydown', (e) => {
+      const pas = { ArrowRight: 0.05, ArrowUp: 0.05, ArrowLeft: -0.05, ArrowDown: -0.05, PageUp: 0.2, PageDown: -0.2 };
+      let v = null;
+      if (e.key in pas) v = p + pas[e.key]; else if (e.key === 'Home') v = 0; else if (e.key === 'End') v = 1;
+      if (v === null) return;
+      e.preventDefault(); prendre(); poser(v);
+    });
+    etapes.forEach((e) => $('button', e)?.addEventListener('click', () => { prendre(); glisserVers(+e.dataset.seuil); }));
+    poser(0);
+    /* Le halo n'invite au geste qu'une fois le plan à l'écran (trois pulsations, pas de boucle). */
+    new IntersectionObserver((es, io) => es.forEach((en) => { if (en.isIntersecting) { zone.classList.add('plan--visible'); io.disconnect(); } }), { threshold: 0.5 }).observe(zone);
   });
 }
 
@@ -189,14 +348,18 @@ function prochainesDates() {
       c.hidden = !garder; if (garder) visibles++;
     });
   });
-  const compte = $('[data-compte-rebours]');
-  if (compte) {
+  /* Bande du jour : le prochain départ daté et le délai en jours. */
+  const depart = $('[data-jour-depart]');
+  if (depart) {
     const prochaine = $$('[data-prochaines] .carte-sejour').find((c) => !c.hidden && c.dataset.debut);
-    if (!prochaine) { compte.hidden = true; return; }
+    if (!prochaine) { depart.hidden = true; return; }
     const d = lire(prochaine.dataset.debut); d.setHours(0, 0, 0, 0);
     const n = Math.round((d - auj) / 86400000);
-    $('[data-compte-titre]', compte).textContent = $('h3', prochaine).textContent;
-    $('[data-compte-quand]', compte).textContent = n <= 0 ? 'en cours' : n === 1 ? 'demain' : `dans ${n} jours`;
+    const date = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long' }).format(d).replace(/^1 /, '1er ');
+    $('[data-jour-titre]', depart).textContent = $('h3', prochaine).textContent;
+    $('[data-jour-quand]', depart).textContent = n <= 0 ? 'en cours' : `le ${date}, ${n === 1 ? 'demain' : `dans ${n}\u00a0jours`}`;
+    const lien = $('[data-jour-lien]', depart), a = $('.carte-sejour-lien a', prochaine);
+    if (lien && a) lien.href = a.getAttribute('href');
   }
 }
 
@@ -325,9 +488,10 @@ demarrer({
   preparer() {
     saisons();
     placerMedaillon();
-    fermeture();
+    statut();
     prochainesDates();
     neige();
+    brume();
     medaillons();
     nuages();
     deriveNuages();

@@ -31,7 +31,7 @@ h1, h2, h3 { font-family: var(--police-titres); font-weight: 620; letter-spacing
 h1 em, h2 em, h3 em { font-style: italic; font-weight: 480; color: var(--accent); }
 h2 { font-size: clamp(2.1rem, 1.5rem + 3vw, 4.2rem); line-height: 1.04; }
 h3 { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.6rem); line-height: 1.15; }
-.surtitre { margin: 0 0 .9rem; font-weight: 700; font-size: .95rem; color: var(--accent); }
+.surtitre { margin: 0 0 .9rem; font-weight: 700; font-size: 1rem; letter-spacing: .01em; color: var(--accent); }
 .petit { font-size: .95rem; color: var(--texte-doux); }
 .actions, .ouv-actions, .table-actions, .appel-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .bouton { box-shadow: 0 10px 24px -14px rgba(176, 42, 47, .9); }
@@ -90,7 +90,7 @@ html:not([data-saison]) .ouv-photo .saison-ete { display: none; }
 .ouv-media img { object-position: var(--cadrage); }
 .neige { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 html[data-saison="ete"] .neige { display: none; }
-.nuages { position: absolute; left: -20%; right: -20%; top: 38%; height: 52%; pointer-events: none; }
+.nuages { position: absolute; left: -20%; right: -20%; top: 33%; height: 56%; pointer-events: none; }
 .nuages::after { content: ''; position: absolute; inset: 52% 0 -2px; background: linear-gradient(180deg, rgba(246, 243, 236, 0), var(--neige) 55%); }
 .banc-couche { position: absolute; left: 0; width: 100%; will-change: transform; }
 .banc { display: block; width: 100%; height: auto; max-width: none; will-change: transform; }
@@ -117,7 +117,7 @@ html.js:not(.secours)[data-arrivee="intro"] .banc--avant { transform: translate3
 @media (max-width: 760px) {
   .ouv { justify-content: flex-start; }
   .ouv-photo { position: relative; flex: none; height: 40svh; }
-  .nuages { top: calc(40svh * .48); height: 26svh; left: -70%; right: -70%; }
+  .nuages { top: calc(40svh * .4); height: 28svh; left: -70%; right: -70%; }
   .ouv-contenu { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: -6svh; padding-top: 0; }
   .medaillon--ouv { top: calc(40svh - 150px); right: 14px; --m: 100px; }
   .ouv-titre { font-size: clamp(2.5rem, 12vw, 3.6rem); }
@@ -164,6 +164,8 @@ html:not(.js) .ouv { min-height: calc(100svh - 120px); }
 .assiettes-rang { display: flex; gap: clamp(14px, 2vw, 28px); list-style: none; margin: 0; padding: 0 var(--gouttiere); width: max-content; will-change: transform; }
 .assiette { position: relative; flex: none; width: clamp(180px, 22vw, 320px); }
 .assiette-media { border-radius: 50%; aspect-ratio: 1; box-shadow: 0 26px 40px -28px rgba(24, 51, 41, .8), 0 0 0 8px #fff; }
+/* Les assiettes sont photographiées sur un plan inox : on resserre le cadre sur la porcelaine. */
+.assiette-media img, .eventail-assiette img, .table-galerie .media img { transform: scale(1.2); }
 .assiette-nom { display: block; margin-top: 14px; text-align: center; font-weight: 700; font-size: .98rem; }
 .table-pied { display: grid; gap: 4px; margin-top: clamp(20px, 3vw, 40px); }
 .table-voisins { font-size: 1.05rem; }
@@ -181,8 +183,6 @@ html:not(.js) .ouv { min-height: calc(100svh - 120px); }
 /* ——— Séjours de l'accueil ——— */
 .sejours-accueil { padding-block: var(--espace); }
 .sejours-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 6vw, 96px); align-items: end; margin-bottom: clamp(28px, 4vw, 56px); }
-.compte-rebours { display: inline-flex; flex-wrap: wrap; gap: 4px 8px; padding: 10px 16px; border-radius: 999px; background: rgba(246, 243, 236, .1); font-weight: 600; }
-.compte-libelle { color: var(--accent-sur-sapin); font-weight: 700; }
 .sejours-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
 .sejours-lien { margin-top: clamp(28px, 4vw, 48px); }
 @media (max-width: 960px) { .sejours-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -192,9 +192,11 @@ html:not(.js) .ouv { min-height: calc(100svh - 120px); }
 .carte-sejour { position: relative; display: flex; flex-direction: column; border-radius: var(--rayon); background: var(--carte); color: var(--encre); box-shadow: var(--ombre); overflow: hidden; --texte: #1B2420; --texte-doux: #4A5450; }
 .carte-sejour[hidden] { display: none !important; }
 .carte-sejour-media { border-radius: 0; }
-.carte-sejour-date { display: grid; place-content: center; justify-items: center; aspect-ratio: 4 / 3; background: linear-gradient(160deg, #E9EEF0, #F6F3EC); color: var(--sapin); }
-.carte-sejour-date span { font-family: var(--police-titres); font-size: clamp(3.6rem, 6vw, 5.6rem); font-weight: 560; line-height: 1.15; }
-.carte-sejour-date small { display: block; margin-top: .5em; font-weight: 700; font-size: 1.05rem; line-height: 1.3; color: var(--accent); }
+.carte-sejour-date { position: relative; display: grid; place-content: center; justify-items: center; aspect-ratio: 16 / 10; padding-bottom: 6%; background: radial-gradient(120% 90% at 50% 0%, #2B5747 0%, #1E3F33 55%, #183329 100%); color: var(--neige); overflow: hidden; }
+.carte-sejour-date span { position: relative; z-index: 1; font-family: var(--police-titres); font-size: clamp(3.6rem, 6vw, 5.4rem); font-weight: 540; line-height: 1.05; font-variant-numeric: lining-nums; }
+.carte-sejour-date small { position: relative; z-index: 1; display: block; margin-top: .35em; font-weight: 700; font-size: 1.02rem; line-height: 1.3; letter-spacing: .02em; color: #F2A9A1; }
+.carte-sejour-crete { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 34%; fill: var(--carte); }
+.bande-sapin .carte-sejour { box-shadow: 0 0 0 1px rgba(246, 243, 236, .14), 0 26px 50px -30px rgba(0, 0, 0, .7); }
 .carte-sejour-corps { display: grid; gap: 6px; padding: 20px 22px 18px; flex: 1; align-content: start; }
 .carte-sejour-quand { margin: 0; font-weight: 600; font-size: .95rem; color: var(--texte-doux); }
 .carte-sejour h3 { margin: 0; }
@@ -215,12 +217,16 @@ html:not(.js) .ouv { min-height: calc(100svh - 120px); }
 .groupes-chiffres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 8px 0 26px; }
 .groupes-chiffres .chiffre { color: var(--accent); }
 .groupes-occasions { font-weight: 600; color: var(--texte-doux); }
-.groupes-images { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px; align-items: end; }
-.groupes-barbecue { margin-bottom: 18%; }
+.groupes-images { position: relative; }
+.groupes-photo { width: min(100%, 520px); margin-left: auto; box-shadow: var(--ombre); }
 @media (max-width: 760px) { .groupes-grille { grid-template-columns: minmax(0, 1fr); } .groupes-chiffres { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; } .groupes-chiffres span { font-size: .9rem; } }
 
 /* ——— Autour de l'auberge : rangée qui défile au doigt, onglets de saison. ——— */
-.autour { padding-block: var(--espace); background: #EDE9DF; }
+.autour { padding-block: var(--espace); }
+.autour .onglets-saison { background: rgba(246, 243, 236, .1); box-shadow: inset 0 0 0 1px rgba(246, 243, 236, .22); }
+.autour .onglet-saison { color: var(--neige); }
+html[data-saison] .autour [data-choisir-saison][aria-pressed="true"], html[data-saison="hiver"] .autour [data-choisir-saison="hiver"], html[data-saison="ete"] .autour [data-choisir-saison="ete"] { background: var(--neige); color: var(--sapin); }
+.autour .activite { color: var(--encre); --texte-doux: #4A5450; box-shadow: 0 26px 50px -30px rgba(0, 0, 0, .7); }
 .autour-tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: clamp(24px, 3vw, 40px); }
 .autour-tete h2 { margin: 0; }
 .onglets-saison { display: inline-flex; padding: 5px; border-radius: 999px; background: var(--carte); box-shadow: var(--ombre); }
@@ -232,7 +238,8 @@ html[data-saison="hiver"] [data-choisir-saison="hiver"], html[data-saison="ete"]
 .activite-media { aspect-ratio: 4 / 5; margin-bottom: 8px; }
 .activite-chiffre { display: grid; place-items: center; aspect-ratio: 4 / 5; margin-bottom: 8px; border-radius: var(--rayon); background: var(--sapin); color: var(--neige); text-align: center; padding: 16px; }
 .activite-chiffre span { font-family: var(--police-titres); font-weight: 560; font-size: clamp(1.9rem, 2.6vw, 2.6rem); line-height: 1.02; }
-.activite:nth-child(3n) .activite-chiffre { background: var(--accent); }
+.activite-chiffre { background: radial-gradient(120% 80% at 50% 110%, #2C5A4A, var(--sapin) 70%); }
+.activite:nth-child(even) .activite-chiffre { background: radial-gradient(120% 80% at 50% -10%, #2C5A4A, var(--sapin) 70%); }
 .activite h3, .activite p { margin: 0; padding-inline: 8px; }
 .activite-cle { font-weight: 700; color: var(--accent); }
 .activite p:last-child { color: var(--texte-doux); font-size: .97rem; }
@@ -260,7 +267,6 @@ html[data-saison="hiver"] [data-choisir-saison="hiver"], html[data-saison="ete"]
 .plan-etiquette { font-size: 16px !important; font-weight: 600 !important; fill: #4A5450 !important; }
 .plan-etiquette--gr { fill: var(--accent) !important; font-weight: 800 !important; }
 .plan-etiquette--chemin { fill: var(--sapin) !important; font-style: italic; }
-.plan-marcheur { fill: var(--accent); stroke: #fff; stroke-width: 3; }
 .plan figcaption { margin-top: 6px; font-size: .9rem; color: var(--texte-doux); text-align: right; }
 
 /* ——— Appel final : la mer de nuages au lever du soleil. ——— */
@@ -329,7 +335,7 @@ html[data-saison="hiver"] [data-choisir-saison="hiver"], html[data-saison="ete"]
 .table-voisins-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 32px; }
 .voisins { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
 .voisin { padding: 26px 24px; border-radius: var(--rayon); background: var(--carte); box-shadow: var(--ombre); }
-.voisin-icone { display: block; width: 120px; margin-bottom: 14px; color: var(--accent); }
+.voisin-icone { display: block; width: 156px; margin-bottom: 14px; color: var(--accent); }
 .voisin-icone svg { width: 100%; height: auto; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .voisin h3 { margin-bottom: .3em; }
 .voisin p { margin: 0; color: var(--texte-doux); }
@@ -508,7 +514,7 @@ html:not(.js) .volet, html.secours .volet, html[data-arrivee="retour"] .volet { 
 .sejours-partenaires { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: center; padding-block: var(--espace); }
 .partenaires { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
 .partenaires li { display: grid; place-items: center; padding: 16px 20px; border-radius: 14px; background: #fff; box-shadow: var(--ombre); }
-.partenaires img { height: 64px; width: auto; }
+.partenaires img { height: 80px; width: auto; }
 @media (max-width: 1100px) { .sejours-grille--quatre { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .sejours-demande-tete, .sejours-partenaires { grid-template-columns: minmax(0, 1fr); } .sejours-grille--quatre { grid-template-columns: minmax(0, 1fr); } }
 
@@ -572,7 +578,7 @@ html:not(.js) .volet, html.secours .volet, html[data-arrivee="retour"] .volet { 
 html[data-saison="hiver"] .carte-saison--hiver, html[data-saison="ete"] .carte-saison--ete { border-left-color: var(--accent); }
 html[data-saison="hiver"] .carte-saison--hiver h3::after, html[data-saison="ete"] .carte-saison--ete h3::after { content: 'En ce moment'; margin-left: 10px; padding: 3px 10px; border-radius: 999px; background: var(--accent); color: #fff; font: 700 .8rem/1.4 var(--police-texte); vertical-align: middle; }
 .venir-acces .saison-hiver, .venir-acces .saison-ete { display: block !important; }
-.venir-demande { background: #EDE9DF; }
+.venir-demande { border-top: 1px solid var(--ligne); }
 .venir-table { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 32px); align-items: stretch; padding-block: var(--espace); }
 .carte-info--grande { background: var(--sapin); color: var(--neige); --texte-doux: #C9D3CE; }
 .carte-info--grande h2 em { color: #F2A9A1; }
@@ -612,7 +618,7 @@ html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .eventa
 .mention-ia { font-size: 13px; }
 .agd__compte, .agd__groupe-titre, .agd__mois, .agd__statut { font-size: max(13px, .82rem); }
 .coordonnees a, .pied a[href^="tel"] { display: inline-flex; align-items: center; min-height: 44px; }
-.dormir-dortoir-media { max-width: 560px; justify-self: end; width: 100%; }
+.dormir-dortoir-media { max-width: 460px; justify-self: end; width: 100%; }
 @media (max-width: 760px) { .table-salles-media, .dormir-equestre-media, .groupes-fetes-media { max-width: 78%; justify-self: center; } }
 /* Sans JavaScript : la saison d'hiver dans les ouvertures, pas de bouton de saison (il ne peut pas servir). */
 html:not([data-saison]) :is(.ouv, .ouv-venir) .saison-ete { display: none; }
@@ -648,3 +654,95 @@ html:not(.js) :is(.ouv-sejours, .ouv-page--plein) { min-height: calc(100svh - 12
 html:not(.js) .medaillon--ouv { display: none; }
 @media (min-width: 761px) { html:not(.js) .ouv-venir, html:not(.js) .ouv-venir-media { min-height: calc(100svh - 120px); } }
 @media (max-height: 600px) and (min-width: 761px) { .ouv-venir .ouv-texte { display: none; } .ouv-venir-texte { padding-top: calc(var(--entete-h) + 16px); padding-bottom: calc(var(--barres-h) + 16px); } }
+
+/* ——— v2 · Bande du jour : trois informations utiles juste sous l'ouverture. ——— */
+.bande-jour { position: relative; z-index: 3; background: var(--neige); border-bottom: 1px solid var(--ligne); }
+.bande-jour-liste { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block: clamp(20px, 2.6vw, 32px); }
+.bande-jour-liste li { display: grid; align-content: start; gap: 6px; padding-inline: clamp(16px, 2.6vw, 36px); border-left: 1px solid var(--ligne); }
+.bande-jour-liste li:first-child { padding-left: 0; border-left: 0; }
+.bande-jour-liste li[hidden] { display: none; }
+.bande-jour-cle { font-weight: 700; font-size: .84rem; letter-spacing: .07em; text-transform: uppercase; color: var(--accent); }
+.bande-jour-valeur { font-family: var(--police-titres); font-size: clamp(1.08rem, 1rem + .35vw, 1.3rem); font-weight: 520; line-height: 1.28; color: var(--sapin); }
+a.bande-jour-lien { display: inline-block; min-height: 44px; text-decoration: none; }
+a.bande-jour-lien .bande-jour-quand::after { content: ' →'; color: var(--accent); }
+a.bande-jour-lien:hover .bande-jour-titre, a.bande-jour-lien:hover [data-jour-titre] { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 760px) {
+  .bande-jour-liste { grid-template-columns: minmax(0, 1fr); padding-block: 8px; }
+  .bande-jour-liste li { padding: 14px 0; border-left: 0; border-top: 1px solid var(--ligne); }
+  .bande-jour-liste li:first-child { border-top: 0; }
+}
+.ouv-info--ferme .pastille-saison { background: #C27A1A; box-shadow: 0 0 0 4px rgba(194, 122, 26, .2); }
+
+/* ——— v2 · Brume de l'ouverture : la souris ou le doigt l'écarte, elle se lève seule puis revient. ——— */
+.brume { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ouv-photo { touch-action: pan-y; }
+.brume-indice { position: absolute; z-index: 3; margin: 0; left: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); top: calc(var(--entete-h) + 18px); pointer-events: none; animation: brume-indice-entree .8s 2.8s both var(--courbe); }
+.brume-pilule { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px; border-radius: 999px; background: rgba(246, 243, 236, .86); color: var(--sapin); font-weight: 600; font-size: .9rem; box-shadow: 0 10px 24px -16px rgba(24, 51, 41, .6); transition: opacity .7s, transform .7s var(--courbe); }
+.brume-indice--vu .brume-pilule { opacity: 0; transform: translateY(-8px); }
+.brume-doigt { display: none; }
+@media (hover: none), (pointer: coarse) { .brume-souris { display: none; } .brume-doigt { display: inline; } }
+@keyframes brume-indice-entree { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+html:not(.js) .brume-indice, html.secours .brume-indice { display: none; }
+@media (max-width: 760px) { .brume-indice { top: calc(var(--entete-h) + 10px); left: 14px; } .brume-pilule { font-size: .84rem; padding: 6px 12px 6px 8px; } }
+@media (max-height: 500px) and (min-width: 561px) { .brume-indice { display: none; } }
+
+/* ——— v2 · Plan d'accès : randonneur à faire monter (souris, doigt, clavier), étapes réelles qui s'allument. ——— */
+.plan svg { touch-action: pan-y; }
+.plan-trace { fill: none; stroke: var(--accent); stroke-width: 5; stroke-linecap: round; }
+.plan-marcheur { cursor: grab; outline: none; touch-action: none; }
+.plan--glisse .plan-marcheur { cursor: grabbing; }
+.plan-marcheur-prise { fill: transparent; }
+.plan-marcheur-disque { fill: var(--accent); stroke: #fff; stroke-width: 3.5; transition: stroke .2s, stroke-width .2s; }
+.plan-marcheur-halo { fill: var(--accent); opacity: 0; transform-box: fill-box; transform-origin: center; }
+.plan--visible:not(.plan--manipule) .plan-marcheur-halo { animation: plan-halo 1.6s .4s 3 ease-out; }
+@keyframes plan-halo { from { opacity: .5; transform: scale(1); } to { opacity: 0; transform: scale(2.6); } }
+.plan-marcheur-picto circle { fill: #fff; }
+.plan-marcheur-picto path { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.plan-marcheur:focus-visible .plan-marcheur-disque, .plan-marcheur:hover .plan-marcheur-disque { stroke: var(--sapin); stroke-width: 5; }
+.plan-repere { fill: #fff; stroke: #9AA6A0; stroke-width: 3; transition: fill .3s, stroke .3s; }
+.plan-repere--allume { fill: var(--accent); stroke: #fff; }
+.plan--arrive .plan-auberge circle:first-child { animation: plan-arrive .7s var(--courbe); transform-box: fill-box; transform-origin: center; }
+@keyframes plan-arrive { 40% { transform: scale(1.35); } }
+.plan-etapes-bloc { margin-top: 18px; }
+.plan-etapes-titre { margin: 0 0 10px; font-weight: 700; color: var(--sapin); }
+.plan-etapes-titre span { margin-left: .35em; font-weight: 600; color: var(--texte-doux); }
+.plan-etapes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.plan-etape-bouton { width: 100%; height: 100%; min-height: 44px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 10px 12px; border: 0; border-radius: 12px; background: var(--carte); box-shadow: inset 0 0 0 1px var(--ligne); font: inherit; font-weight: 600; font-size: .88rem; line-height: 1.2; text-align: left; color: var(--texte-doux); cursor: pointer; transition: box-shadow .25s, color .25s; }
+.plan-etape-bouton:hover { color: var(--encre); }
+.plan-etape-num { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #E4E8E5; color: var(--sapin); font-weight: 700; font-size: .85rem; }
+.plan-etape--faite .plan-etape-num { background: var(--accent); color: #fff; }
+.plan-etape--ici .plan-etape-bouton { box-shadow: inset 0 0 0 2px var(--accent); color: var(--encre); }
+.plan-etape-texte { margin: 12px 0 0; min-height: 3.2em; }
+.plan-etape-texte strong { color: var(--sapin); }
+@media (max-width: 560px) {
+  .plan-marcheur-corps { transform: scale(1.6); transform-box: fill-box; transform-origin: center; }
+  .plan-etapes { gap: 4px; }
+  .plan-etape-bouton { align-items: center; padding: 8px 4px; }
+  .plan-etape-nom { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .plan-etapes-titre span { display: block; margin: 2px 0 0; }
+}
+
+/* ——— v2 · Bande « Été comme hiver » : la photo de l'autre saison, pleine largeur, qui glisse au défilement. ——— */
+.saisons-bande { position: relative; display: grid; align-items: end; min-height: clamp(520px, 86svh, 860px); overflow: clip; color: var(--neige); background-color: var(--sapin); }
+.saisons-photo, .saisons-media { position: absolute; inset: 0; border-radius: 0; }
+.saisons-bande::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(200deg, rgba(24, 51, 41, 0) 35%, rgba(24, 51, 41, .55) 62%, rgba(24, 51, 41, .9) 100%); }
+.saisons-contenu { position: relative; z-index: 2; padding-block: var(--espace) clamp(48px, 7vw, 96px); }
+.saisons-contenu h2 { margin: 0 0 .3em; color: #fff; }
+.saisons-contenu h2 em { color: var(--accent-sur-sapin); }
+.saisons-contenu .surtitre { color: var(--accent-sur-sapin); }
+.saisons-contenu p:not(.surtitre) { max-width: 34em; font-size: clamp(1.02rem, 1rem + .25vw, 1.2rem); }
+html:not([data-saison]) .saisons-bande .saison-ete { display: none; }
+
+/* ——— v2 · Cloche : un clic sur la vache du médaillon. ——— */
+button.medaillon-disque { border: 0; padding: 0; margin: 0; font: inherit; cursor: pointer; }
+button.medaillon-disque img { transition: transform .4s var(--courbe); transform-origin: 50% 15%; }
+button.medaillon-disque:hover img { transform: rotate(-5deg); }
+button.medaillon-disque:focus-visible { outline: none; box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--accent); }
+.medaillon--sonne button.medaillon-disque img { animation: cloche 1.2s cubic-bezier(.25, .7, .35, 1); }
+@keyframes cloche { 0% { transform: rotate(0); } 9% { transform: rotate(16deg); } 24% { transform: rotate(-12deg); } 40% { transform: rotate(8deg); } 56% { transform: rotate(-5deg); } 72% { transform: rotate(3deg); } 86% { transform: rotate(-1.2deg); } 100% { transform: rotate(0); } }
+.bande-jour-ligne { display: block; }
+.bande-jour-quand { font-family: var(--police-texte); font-size: .95rem; font-weight: 600; color: var(--texte-doux); }
+.bande-jour-valeur > .saison-hiver, .bande-jour-valeur > .saison-ete, .bande-jour-cle > .saison-hiver, .bande-jour-cle > .saison-ete { display: block; }
+/* La photo de la terrasse reste une vignette : la photo d'origine ne tient pas en grand. */
+.table-salles-media { max-width: 340px; }
+@media (max-width: 760px) { .table-salles-media { max-width: 300px; justify-self: center; } }

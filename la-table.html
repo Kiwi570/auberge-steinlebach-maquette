@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,14 +36,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <script>(function(){var d=document.documentElement,m=new Date().getMonth()+1,h=[11,12,1,2,3],v=h.indexOf(m)>-1?'hiver':'ete',q=null,s=null;try{q=new URLSearchParams(location.search).get('saison');s=sessionStorage.getItem('saison')}catch(e){}if(q==='ete'||q==='hiver'){v=q;try{sessionStorage.setItem('saison',q)}catch(e){}}else if(s==='ete'||s==='hiver'){v=s}d.setAttribute('data-saison',v)})();</script>
 <link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/images/favicon-64.png" type="image/png" sizes="64x64">
@@ -203,10 +203,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <a class="bouton bouton--contour" href="tel:+33389826187">Réserver une table</a>
     </p>
   </div>
-  <figure class="media table-salles-media" data-fx="parallaxe" data-fx-force="10" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <figure class="media table-salles-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
   <picture>
-    <img src="/assets/images/barbecue-1024.webp" srcset="/assets/images/barbecue-480.webp 480w, /assets/images/barbecue-800.webp 800w, /assets/images/barbecue-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 36vw" alt="L&#39;été, le grand barbecue devant les pistes" width="1024" height="1280" loading="lazy" decoding="async">
-  </picture><figcaption class="media-legende">L&#39;été, le grand barbecue devant les pistes</figcaption>
+    <img src="/assets/images/terrasse-1000.webp" srcset="/assets/images/terrasse-640.webp 640w, /assets/images/terrasse-1000.webp 1000w" sizes="(max-width: 760px) 90vw, 36vw" alt="Les tables en bois devant la façade de l&#39;auberge, aux volets verts" width="1000" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Les tables dehors, devant l&#39;auberge</figcaption>
 </figure>
 </section>
 <section class="appel" id="appel">
@@ -216,16 +216,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   <div class="appel-contenu conteneur">
-    <div class="medaillon medaillon--appel" data-effet="medaillon">
+    <div class="medaillon medaillon--appel" data-effet="medaillon" data-grille="fil">
   <svg class="medaillon-anneau" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anneau-la-table-medaillon--appel" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#anneau-la-table-medaillon--appel" textLength="508" lengthAdjust="spacing">Ferme-auberge · Markstein · 1 150 m ·</textPath></text></svg>
-  <span class="medaillon-disque"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span>
+  <button type="button" class="medaillon-disque" data-cloche aria-label="Faire sonner la cloche de la vache"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></button>
 </div>
-    <h2 data-anime="lignes">Une table ou un lit,<br>au-dessus des <em>nuages</em></h2>
-    <p data-anime>La table se réserve par téléphone, l&#39;hébergement par une demande écrite : réponse sous 48 heures.</p>
-    <p class="appel-actions" data-anime>
-      <a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-survol="magnetique">Demander un séjour</a>
-      <a class="bouton bouton--clair" href="tel:+33389826187" data-survol="magnetique">Réserver une table · 03 89 82 61 87</a>
-    </p>
+    <h2 data-anime="lignes">Une table de saison,<br>au-dessus des <em>nuages</em></h2>
+    <p data-anime>La table se réserve par téléphone, tous les jours sauf le dimanche soir, hors groupes.</p>
+    <p class="appel-actions" data-anime><a class="bouton" href="tel:+33389826187" data-survol="magnetique">Réserver une table · 03 89 82 61 87</a><a href="/venir#demande" class="bouton bouton--clair" data-libelle="Venir et réserver" data-survol="magnetique">Demander un séjour</a></p>
   </div>
 </section>
 </main>

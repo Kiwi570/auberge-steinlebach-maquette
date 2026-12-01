@@ -1,6 +1,25 @@
 {
   "siteActuel": "www.auberge-steinlebach.com",
-  "pagesTypes": ["/", "/la-table", "/dormir", "/sejours", "/groupes", "/venir"],
-  "effets": ["mer-de-nuages", "neige", "medaillon", "assiettes", "chemin-acces", "eventail", "volets", "grande-date"],
-  "grille": { "dispenses": {} }
+  "pagesTypes": [
+    "/",
+    "/la-table",
+    "/dormir",
+    "/sejours",
+    "/groupes",
+    "/venir"
+  ],
+  "effets": [
+    "mer-de-nuages",
+    "neige",
+    "medaillon",
+    "assiettes",
+    "chemin-acces",
+    "eventail",
+    "volets",
+    "grande-date",
+    "brume"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
 }

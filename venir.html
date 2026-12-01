@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,14 +36,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <script>(function(){var d=document.documentElement,m=new Date().getMonth()+1,h=[11,12,1,2,3],v=h.indexOf(m)>-1?'hiver':'ete',q=null,s=null;try{q=new URLSearchParams(location.search).get('saison');s=sessionStorage.getItem('saison')}catch(e){}if(q==='ete'||q==='hiver'){v=q;try{sessionStorage.setItem('saison',q)}catch(e){}}else if(s==='ete'||s==='hiver'){v=s}d.setAttribute('data-saison',v)})();</script>
 <link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/images/favicon-64.png" type="image/png" sizes="64x64">
@@ -138,8 +138,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <p class="petit" data-anime>Cartes IGN 3619 OT, 3618 OT et 3719 ET.</p>
   </div>
-  <div class="venir-plan" data-effet="chemin-acces" data-chemin-acces><figure class="plan" id="plan-venir" data-visuel>
-  <svg viewBox="0 0 800 520" role="img" aria-labelledby="plan-venir-titre">
+  <div class="venir-plan" data-effet="chemin-acces" data-chemin-acces data-grille="manipuler"><figure class="plan" id="plan-venir" data-visuel>
+  <svg viewBox="0 0 800 520" role="group" aria-labelledby="plan-venir-titre">
     <title id="plan-venir-titre">Plan de l&#39;accès à l&#39;auberge depuis la station du Markstein</title>
     <g class="plan-courbes" fill="none" stroke-width="1.4">
       <path d="M-20 140 C 120 90, 240 120, 360 96 S 620 40, 820 70"/>
@@ -156,7 +156,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <path class="plan-chemin" data-chemin d="M556 252 C 540 200, 500 168, 450 150 S 360 128, 318 112" fill="none" data-fx-trait/>
     <g class="plan-station" transform="translate(556 252)"><circle r="11"/><text x="18" y="5">Station du Markstein</text><text class="plan-sous" x="18" y="26">Parking déneigé</text></g>
     <g class="plan-auberge" transform="translate(318 112)"><circle r="16"/><circle class="plan-auberge-coeur" r="6"/><text x="-24" y="-30" text-anchor="middle">Auberge du Steinlebach</text><text class="plan-sous" x="-24" y="-10" text-anchor="middle">1 150 m</text></g>
-    <circle class="plan-marcheur" r="7" data-marcheur cx="556" cy="252"/>
+    <g class="plan-marcheur" data-marcheur transform="translate(556 252)" role="slider" tabindex="0" aria-label="Randonneur : faites-le monter de la station à l&#39;auberge" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Parking déneigé" aria-orientation="horizontal"><circle class="plan-marcheur-prise" r="46"/><g class="plan-marcheur-corps"><circle class="plan-marcheur-halo" r="17"/><circle class="plan-marcheur-disque" r="17"/><g class="plan-marcheur-picto"><circle cx="1" cy="-8" r="2.6"/><path d="M0 -4 L-1.5 3 L-5 9 M-1.5 3 L3 9 M0 -3.5 L4 0.5 M0 -3.5 L-4 -0.5"/></g></g></g>
     <text class="plan-etiquette plan-etiquette--chemin" x="372" y="176" transform="rotate(-18 372 176)">à pied, à ski ou en raquettes</text>
     <text class="plan-etiquette plan-etiquette--gr" x="176" y="196">GR 5</text>
     <text class="plan-etiquette" x="18" y="322">← vers Kruth</text>
@@ -165,7 +165,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <text class="plan-etiquette plan-etiquette--route" x="236" y="262">Route des Crêtes</text>
   </svg>
   <figcaption>Plan indicatif, sans échelle</figcaption>
-</figure></div>
+</figure>
+<div class="plan-etapes-bloc">
+  <p class="plan-etapes-titre">L&#39;hiver, pas à pas <span>Faites glisser le randonneur, ou choisissez une étape.</span></p>
+  <ol class="plan-etapes"><li data-etape data-seuil="0" data-titre="Parking déneigé" data-texte="La voiture reste au parking de la station, déneigé l&#39;hiver. La route y monte par Kruth ou par Guebwiller." class="plan-etape--faite plan-etape--ici"><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">1</span><span class="plan-etape-nom">Parking déneigé</span></button></li><li data-etape data-seuil="0.1" data-titre="Speck-Sport" data-texte="À 20 m du parking : location ou achat de raquettes et de skis."><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">2</span><span class="plan-etape-nom">Speck-Sport</span></button></li><li data-etape data-seuil="0.36" data-titre="Le chemin" data-texte="À pied, à ski ou en raquettes depuis la station, ou par les pistes de fond."><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">3</span><span class="plan-etape-nom">Le chemin</span></button></li><li data-etape data-seuil="0.68" data-titre="Vos bagages" data-texte="Portés jusqu&#39;à l&#39;auberge l&#39;hiver : 45 € le trajet, sur réservation."><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">4</span><span class="plan-etape-nom">Vos bagages</span></button></li><li data-etape data-seuil="1" data-titre="L&#39;auberge, 1 150 m" data-texte="Vous y êtes. Le retour à la station se fait ski aux pieds."><button type="button" class="plan-etape-bouton"><span class="plan-etape-num" aria-hidden="true">5</span><span class="plan-etape-nom">L&#39;auberge, 1 150 m</span></button></li></ol>
+  <p class="plan-etape-texte" data-etape-texte aria-live="polite"><strong>Parking déneigé · </strong>La voiture reste au parking de la station, déneigé l&#39;hiver. La route y monte par Kruth ou par Guebwiller.</p>
+</div></div>
 </section>
 <section class="venir-demande" id="demande">
   <div class="conteneur venir-demande-grille">
@@ -241,16 +246,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   <div class="appel-contenu conteneur">
-    <div class="medaillon medaillon--appel" data-effet="medaillon">
+    <div class="medaillon medaillon--appel" data-effet="medaillon" data-grille="fil">
   <svg class="medaillon-anneau" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anneau-venir-medaillon--appel" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#anneau-venir-medaillon--appel" textLength="508" lengthAdjust="spacing">Ferme-auberge · Markstein · 1 150 m ·</textPath></text></svg>
-  <span class="medaillon-disque"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span>
+  <button type="button" class="medaillon-disque" data-cloche aria-label="Faire sonner la cloche de la vache"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></button>
 </div>
-    <h2 data-anime="lignes">Une table ou un lit,<br>au-dessus des <em>nuages</em></h2>
-    <p data-anime>La table se réserve par téléphone, l&#39;hébergement par une demande écrite : réponse sous 48 heures.</p>
-    <p class="appel-actions" data-anime>
-      <a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-survol="magnetique">Demander un séjour</a>
-      <a class="bouton bouton--clair" href="tel:+33389826187" data-survol="magnetique">Réserver une table · 03 89 82 61 87</a>
-    </p>
+    <h2 data-anime="lignes">On vous attend<br>au-dessus des <em>nuages</em></h2>
+    <p data-anime>Parking déneigé à la station, puis à pied, à ski ou en raquettes. L&#39;été, par le chemin privé, sans voitures.</p>
+    <p class="appel-actions" data-anime><a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-survol="magnetique">Demander un séjour</a><a class="bouton bouton--clair" href="tel:+33389826187" data-survol="magnetique">Réserver une table · 03 89 82 61 87</a></p>
   </div>
 </section>
 </main>

@@ -33,7 +33,7 @@ export default (c) => {
   </div>
 </section>
 
-<section class="agd sejours-agenda conteneur" id="dates" data-module="agenda-des-dates" aria-labelledby="agd-titre">
+<section class="agd sejours-agenda conteneur" id="dates" data-module="agenda-des-dates" data-grille="retour" aria-labelledby="agd-titre">
   <div class="agd__tete">
     <h2 class="agd__h2" id="agd-titre" data-anime="lignes">${c.t('sejours.agenda.titre')}</h2>
     <p class="agd__prochaine" data-prochaine aria-live="polite"></p>

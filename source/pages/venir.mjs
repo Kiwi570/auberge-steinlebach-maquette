@@ -34,7 +34,7 @@ export default (c) => html`
     </div>
     <p class="petit" data-anime>${c.t('venir.acces.cartes')}</p>
   </div>
-  <div class="venir-plan" data-effet="chemin-acces" data-chemin-acces>${plan(c, { id: 'plan-venir' })}</div>
+  <div class="venir-plan" data-effet="chemin-acces" data-chemin-acces data-grille="manipuler">${plan(c, { id: 'plan-venir' })}</div>
 </section>
 
 <section class="venir-demande" id="demande">

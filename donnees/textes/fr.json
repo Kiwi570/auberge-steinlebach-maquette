@@ -37,7 +37,8 @@
     "saisonGroupe": "Saison affichée",
     "planIndicatif": "Plan indicatif, sans échelle",
     "adresseTitre": "Adresse",
-    "contactTitre": "Contact"
+    "contactTitre": "Contact",
+    "cloche": "Faire sonner la cloche de la vache"
   },
   "pages": {
     "accueil": {
@@ -101,7 +102,10 @@
       "action": "Demander un séjour",
       "info": "Ouvert été comme hiver, sur réservation",
       "altHiver": "L'auberge sous la neige, au pied des pistes du Markstein, par grand ciel bleu",
-      "altEte": "L'auberge vue d'en haut, posée dans les chaumes vertes entre les forêts"
+      "altEte": "L'auberge vue d'en haut, posée dans les chaumes vertes entre les forêts",
+      "ouvertDepuis": "Ouvert depuis le {date}, sur réservation",
+      "brumeSouris": "Passez la souris : la brume s'écarte",
+      "brumeDoigt": "Touchez la photo : la brume s'écarte"
     },
     "lieu": {
       "surtitre": "L'auberge",
@@ -127,7 +131,7 @@
     },
     "sejours": {
       "surtitre": "Séjours et sorties",
-      "titre": "L'hiver là-haut, en",
+      "titre": "L'hiver là‑haut, en",
       "titreMot": "séjour",
       "texte": "Des dates fixes avec un accompagnateur en montagne, et des sorties à la nuit pour les groupes, tout l'hiver.",
       "lien": "Toutes les dates et les prix",
@@ -138,7 +142,8 @@
       "quandDefaut": "le 29 décembre",
       "dansJours": "dans {n} jours",
       "demain": "demain",
-      "aujourdhui": "aujourd'hui"
+      "aujourdhui": "aujourd'hui",
+      "toutLHiver": "tout l'hiver"
     },
     "dormir": {
       "surtitre": "Dormir",
@@ -174,6 +179,24 @@
       "ete": "L'été, un chemin goudronné et privé mène jusqu'à l'auberge, sans circulation.",
       "bagages": "Bagages portés l'hiver : 45 € le trajet, sur réservation.",
       "lien": "Tout l'accès et la réservation"
+    },
+    "jour": {
+      "region": "L'auberge aujourd'hui",
+      "ouverture": "Ouverture",
+      "ouvertureTexte": "Sur réservation · fermé le dimanche soir, hors groupes",
+      "accesHiver": "Accès d'hiver",
+      "accesEte": "Accès d'été",
+      "accesHiverTexte": "Parking déneigé à la station, puis à pied, à ski ou en raquettes",
+      "accesEteTexte": "Un chemin goudronné et privé, sans circulation, jusqu'à l'auberge",
+      "depart": "Prochain départ"
+    },
+    "saisons": {
+      "surtitre": "Été comme hiver",
+      "titre": "Et l'auberge en",
+      "motEte": "été",
+      "motHiver": "hiver",
+      "texteEte": "Quand la neige fond, les chaumes reverdissent : un chemin privé sans voitures, le GR 5 à moins d'un kilomètre, le vol libre et la luge sur rail tout près.",
+      "texteHiver": "Dès novembre, l'auberge se rejoint à pied, à ski ou en raquettes, au pied des pistes du Markstein."
     }
   },
   "plan": {
@@ -187,15 +210,63 @@
     "guebwiller": "vers Guebwiller",
     "ballon": "Grand Ballon",
     "chemin": "à pied, à ski ou en raquettes",
-    "titre": "Plan de l'accès à l'auberge depuis la station du Markstein"
+    "titre": "Plan de l'accès à l'auberge depuis la station du Markstein",
+    "marcheur": "Randonneur : faites-le monter de la station à l'auberge",
+    "etapesTitre": "L'hiver, pas à pas",
+    "consigne": "Faites glisser le randonneur, ou choisissez une étape.",
+    "etapes": {
+      "parking": {
+        "titre": "Parking déneigé",
+        "texte": "La voiture reste au parking de la station, déneigé l'hiver. La route y monte par Kruth ou par Guebwiller."
+      },
+      "speck": {
+        "titre": "Speck-Sport",
+        "texte": "À 20 m du parking : location ou achat de raquettes et de skis."
+      },
+      "chemin": {
+        "titre": "Le chemin",
+        "texte": "À pied, à ski ou en raquettes depuis la station, ou par les pistes de fond."
+      },
+      "bagages": {
+        "titre": "Vos bagages",
+        "texte": "Portés jusqu'à l'auberge l'hiver : 45 € le trajet, sur réservation."
+      },
+      "auberge": {
+        "titre": "L'auberge, 1 150 m",
+        "texte": "Vous y êtes. Le retour à la station se fait ski aux pieds."
+      }
+    }
   },
   "appel": {
     "titreMot": "nuages",
-    "texte": "La table se réserve par téléphone, l'hébergement par une demande écrite : réponse sous 48 heures.",
     "sejour": "Demander un séjour",
     "alt": "Une mer de nuages au lever du soleil sous les crêtes des Vosges",
-    "titre1": "Une table ou un lit,",
-    "titre2": "au-dessus des"
+    "titre2": "au-dessus des",
+    "accueil": {
+      "titre1": "Une table ou un lit,",
+      "texte": "La table se réserve par téléphone, l'hébergement par une demande écrite : réponse sous 48 heures."
+    },
+    "la-table": {
+      "titre1": "Une table de saison,",
+      "texte": "La table se réserve par téléphone, tous les jours sauf le dimanche soir, hors groupes."
+    },
+    "dormir": {
+      "titre1": "Une nuit, un réveil",
+      "texte": "L'hébergement se demande par écrit, avec vos dates et le nombre de personnes : réponse sous 48 heures."
+    },
+    "sejours": {
+      "titre1": "Un week-end raquettes,",
+      "texte": "Choisissez une date et envoyez votre demande : réponse sous 48 heures. Raquettes et bâtons fournis."
+    },
+    "groupes": {
+      "titre1": "Votre fête,",
+      "texte": "Dès 35 personnes, toute l'auberge est à vous. Devis selon vos envies et les options choisies."
+    },
+    "venir": {
+      "titre1": "On vous attend",
+      "texte": "Parking déneigé à la station, puis à pied, à ski ou en raquettes. L'été, par le chemin privé, sans voitures."
+    },
+    "devis": "Demander un devis"
   },
   "table": {
     "ouv": {
@@ -242,7 +313,9 @@
       "titreFin": "couverts",
       "texte": "Les groupes en bus sont bienvenus : le grand parking permet aux bus de faire demi-tour. Une salle privée accueille les anniversaires, baptêmes, communions et repas de famille, avec un menu à définir ensemble.",
       "barbecue": "L'été, le grand barbecue devant les pistes",
-      "action": "Organiser un repas de groupe"
+      "action": "Organiser un repas de groupe",
+      "terrasse": "Les tables dehors, devant l'auberge",
+      "terrasseAlt": "Les tables en bois devant la façade de l'auberge, aux volets verts"
     }
   },
   "dormir": {

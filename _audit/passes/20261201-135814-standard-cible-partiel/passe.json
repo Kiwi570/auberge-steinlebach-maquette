@@ -1,0 +1,16 @@
+{
+ "id": "20261201-135814-standard-cible-partiel",
+ "date": "2026-12-01T13:59:52.483Z",
+ "niveau": "standard",
+ "pages": "/,/groupes,/la-table,/venir",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
+ "echecs": 1,
+ "aRegarder": 7,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

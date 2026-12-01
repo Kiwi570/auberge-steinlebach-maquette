@@ -1,15 +1,14 @@
 {
- "id": "20261130-194102-standard-partiel",
- "date": "2026-11-30T19:43:34.387Z",
+ "id": "20261201-140505-standard-partiel",
+ "date": "2026-12-01T14:05:06.087Z",
  "niveau": "standard",
  "pages": "toutes",
  "etapes": [
-  "fichiers",
-  "mesures"
+  "fichiers"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 9,
+ "aRegarder": 3,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

@@ -1,0 +1,12 @@
+… fichiers
+  fait en 0 s
+… mesures
+  15/44
+  37/44
+  fait en 73 s
+… mesures:balayage
+  fait en 24 s
+
+Échecs : 1 · À regarder : 7 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --pages=/,/la-table --seulement=fichiers,mesures
+Rapport : /home/claude/auberge-steinlebach-maquette/_audit/rapport/rapport.md (passe 20261201-135814-standard-cible-partiel)

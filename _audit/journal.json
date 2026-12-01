@@ -100,6 +100,79 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Images Grok reçues 6 min après le document, pendant la construction (pas d'attente réelle)."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "la-table",
+        "dormir",
+        "sejours",
+        "groupes",
+        "venir"
+      ],
+      "demande": "audit complet de l'expérience puis « go V2 » : appliquer les recommandations de l'audit",
+      "etapes": [
+        {
+          "etape": "réglages rapides de l'audit",
+          "debut": "2026-12-01T13:55:00+01:00",
+          "fin": "2026-12-01T14:12:00+01:00"
+        },
+        {
+          "etape": "ouverture : nuages lisibles et brume à écarter",
+          "debut": "2026-12-01T14:12:00+01:00",
+          "fin": "2026-12-01T14:16:00+01:00"
+        },
+        {
+          "etape": "plan d'accès à manipuler",
+          "debut": "2026-12-01T14:16:00+01:00",
+          "fin": "2026-12-01T14:21:00+01:00"
+        },
+        {
+          "etape": "finitions : Été comme hiver, appels par page, cloche",
+          "debut": "2026-12-01T14:21:00+01:00",
+          "fin": "2026-12-01T14:26:00+01:00"
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "debut": "2026-12-01T14:26:00+01:00",
+          "fin": "2026-12-01T15:04:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "debut": "2026-12-01T15:04:00+01:00",
+          "fin": "2026-12-01T15:12:00+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [
+        "agenda-des-dates"
+      ],
+      "audit": {
+        "niveau": "standard complet puis relances ciblées (fichiers, mesures) et passe fichiers + mesures sur toutes les pages",
+        "echecsPremierPassage": 13,
+        "relances": 3,
+        "corrections": [
+          "bande du jour : titre et délai sur des lignes séparées (textes qui se chevauchaient)",
+          "bande Été comme hiver : fond sapin sous la photo (contraste)",
+          "numéros d'étape sans transition de couleur (contraste pendant l'animation)",
+          "plan en role=group (contrôle imbriqué dans une image)",
+          "photos faibles : chalet pour les fêtes, terrasse en vignette sans parallaxe"
+        ]
+      },
+      "effetsAjoutes": [
+        "brume",
+        "plan à manipuler",
+        "cloche du médaillon",
+        "bande Été comme hiver"
+      ],
+      "effetsRetires": [
+        "compte à rebours de la section Séjours"
+      ],
+      "grilleDispenses": {},
+      "notes": "Première passe standard interrompue à l'étape parcours:liens (processus arrêté avec la tâche de fond), relancée entière."
     }
   ]
 }

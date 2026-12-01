@@ -20,7 +20,7 @@ export default (c) => html`
 </section>
 
 <section class="groupes-fetes conteneur" id="fetes">
-  ${c.media({ nom: 'buffet', alt: c.s('groupes.fetes.alt'), classe: 'groupes-fetes-media', sizes: '(max-width: 760px) 90vw, 38vw', ratio: '4 / 5', attrs: 'data-anime="rideau"' })}
+  ${c.media({ nom: 'chalet', alt: c.s('accueil.lieu.altChalet'), classe: 'groupes-fetes-media', sizes: '(max-width: 760px) 90vw, 38vw', ratio: '4 / 5', attrs: 'data-anime="rideau"' })}
   <div>
     ${titre(c, 'groupes.fetes')}
     <p data-anime>${c.t('groupes.fetes.texte')}</p>

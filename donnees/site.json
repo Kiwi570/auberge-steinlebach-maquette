@@ -2,18 +2,59 @@
   "nom": "Auberge du Steinlebach",
   "adresse": "https://auberge-steinlebach-maquette.vercel.app",
   "siteActuel": "www.auberge-steinlebach.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "la-table", "dormir", "sejours", "groupes", "venir"],
-  "actionEntete": { "page": "venir", "ancre": "demande" },
-  "couleurs": { "fond": "#F6F3EC", "texte": "#1B2420", "voile": "#183329", "ouverture": "#F6F3EC", "menu": "#F6F3EC", "theme": "#F6F3EC" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "la-table",
+    "dormir",
+    "sejours",
+    "groupes",
+    "venir"
+  ],
+  "actionEntete": {
+    "page": "venir",
+    "ancre": "demande"
+  },
+  "couleurs": {
+    "fond": "#F6F3EC",
+    "texte": "#1B2420",
+    "voile": "#183329",
+    "ouverture": "#F6F3EC",
+    "menu": "#F6F3EC",
+    "theme": "#F6F3EC"
+  },
   "formeVoile": "iris",
-  "contact": { "telephone": "03 89 82 61 87", "telephoneLien": "+33389826187", "email": "contact@auberge-steinlebach.com", "adresse": "Route des Crêtes, 68610 Markstein" },
-  "polices": ["/assets/polices/fraunces.woff2", "/assets/polices/figtree-400.woff2"],
+  "contact": {
+    "telephone": "03 89 82 61 87",
+    "telephoneLien": "+33389826187",
+    "email": "contact@auberge-steinlebach.com",
+    "adresse": "Route des Crêtes, 68610 Markstein"
+  },
+  "polices": [
+    "/assets/polices/fraunces.woff2",
+    "/assets/polices/figtree-400.woff2"
+  ],
   "imagePartage": "ouverture-hiver-1280.webp",
   "curseur": false,
-  "saisons": { "hiver": [11, 12, 1, 2, 3] },
-  "fermetures": [{ "debut": "2026-11-02", "fin": "2026-11-26", "reouverture": "2026-11-27" }],
+  "saisons": {
+    "hiver": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ]
+  },
+  "fermetures": [
+    {
+      "debut": "2026-11-02",
+      "fin": "2026-11-26",
+      "reouverture": "2026-11-27"
+    }
+  ],
   "reseaux": {
     "facebook": "https://www.facebook.com/Auberge-Du-Steinlebach-104936636312973/",
     "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g1635202-d7619199-Reviews-Auberge_Le_Steinlebach-Markstein_Haut_Rhin_Alsace.html"
