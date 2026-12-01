@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Auberge du Steinlebach : ferme-auberge au Markstein, à 1 150 m</title>
+<meta name="description" content="Ferme-auberge de montagne sur la route des Crêtes, près du Markstein : cuisine de saison, chambres et dortoirs jusqu&#39;à 64 personnes, séjours raquettes, groupes et fêtes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://auberge-steinlebach-maquette.vercel.app/">
+<style>:root{--fond:#F6F3EC;--texte:#1B2420;--voile-fond:#183329;--ouverture-fond:#F6F3EC;--menu-fond:#F6F3EC}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<script>(function(){var d=document.documentElement,m=new Date().getMonth()+1,h=[11,12,1,2,3],v=h.indexOf(m)>-1?'hiver':'ete',q=null,s=null;try{q=new URLSearchParams(location.search).get('saison');s=sessionStorage.getItem('saison')}catch(e){}if(q==='ete'||q==='hiver'){v=q;try{sessionStorage.setItem('saison',q)}catch(e){}}else if(s==='ete'||s==='hiver'){v=s}d.setAttribute('data-saison',v)})();</script>
+<link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/images/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Auberge du Steinlebach">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Auberge du Steinlebach : ferme-auberge au Markstein, à 1 150 m">
+<meta property="og:description" content="Ferme-auberge de montagne sur la route des Crêtes, près du Markstein : cuisine de saison, chambres et dortoirs jusqu&#39;à 64 personnes, séjours raquettes, groupes et fêtes.">
+<meta property="og:url" content="https://auberge-steinlebach-maquette.vercel.app/">
+<meta property="og:image" content="https://auberge-steinlebach-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L&#39;Auberge du Steinlebach sous la neige, au pied des pistes du Markstein">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Restaurant","LodgingBusiness"],"name":"Auberge du Steinlebach","url":"https://auberge-steinlebach-maquette.vercel.app/","telephone":"+33389826187","email":"contact@auberge-steinlebach.com","address":{"@type":"PostalAddress","streetAddress":"Route des Crêtes","postalCode":"68610","addressLocality":"Markstein","addressRegion":"Haut-Rhin","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":47.93624,"longitude":7.0305},"servesCuisine":"Alsacienne, produits de saison","petsAllowed":true,"description":"Ferme-auberge de montagne à 1 150 m d'altitude, sur la route des Crêtes, près de la station du Markstein : restauration de saison, chambres et dortoirs jusqu'à 64 personnes, groupes et séjours.","sameAs":["https://www.facebook.com/Auberge-Du-Steinlebach-104936636312973/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-medaillon"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-medaillon" data-ouverture-objet><img src="/assets/images/logo-320.png" alt="" width="235" height="160"></span>
+  <p class="ouverture-nom">Auberge du Steinlebach</p>
+  <p class="ouverture-ligne">Ferme-auberge · Markstein · 1 150 m</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Auberge du Steinlebach, accueil" aria-current="page">
+      <img src="/assets/images/logo-96.png" alt="" width="70" height="48"><span>Auberge du Steinlebach</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/la-table" data-libelle="La table">La table</a></li><li><a href="/dormir" data-libelle="Dormir">Dormir</a></li><li><a href="/sejours" data-libelle="Séjours et sorties">Séjours et sorties</a></li><li><a href="/groupes" data-libelle="Groupes et fêtes">Groupes et fêtes</a></li><li><a href="/venir" data-libelle="Venir et réserver">Venir et réserver</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/venir#demande" data-libelle="Venir et réserver">Demander un séjour</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/la-table" class="menu-lien" data-libelle="La table">La table</a></li><li style="--i:2"><a href="/dormir" class="menu-lien" data-libelle="Dormir">Dormir</a></li><li style="--i:3"><a href="/sejours" class="menu-lien" data-libelle="Séjours et sorties">Séjours et sorties</a></li><li style="--i:4"><a href="/groupes" class="menu-lien" data-libelle="Groupes et fêtes">Groupes et fêtes</a></li><li style="--i:5"><a href="/venir" class="menu-lien" data-libelle="Venir et réserver">Venir et réserver</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="tel:+33389826187">Réserver une table · 03 89 82 61 87</a></p>
+  <p class="menu-regle">Ouvert été comme hiver, tous les jours sur réservation. Fermé le dimanche soir, hors groupes.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ecran" id="debut" data-section>
+  <div class="ouv-photo" aria-hidden="false">
+    <div class="saison-hiver"><figure class="media ouv-media" style="--cadrage:41% 41%;--cadrage-mobile:40% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-hiver-mobile-640.webp 640w, /assets/images/ouverture-hiver-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ouverture-hiver-1280.webp" srcset="/assets/images/ouverture-hiver-640.webp 640w, /assets/images/ouverture-hiver-1280.webp 1280w, /assets/images/ouverture-hiver-1920.webp 1920w" sizes="100vw" alt="L&#39;auberge sous la neige, au pied des pistes du Markstein, par grand ciel bleu" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></div>
+    <div class="saison-ete"><figure class="media ouv-media" style="--cadrage:45% 46%;--cadrage-mobile:46% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-ete-mobile-640.webp 640w, /assets/images/ouverture-ete-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ouverture-ete-1280.webp" srcset="/assets/images/ouverture-ete-640.webp 640w, /assets/images/ouverture-ete-1280.webp 1280w, /assets/images/ouverture-ete-1920.webp 1920w" sizes="100vw" alt="L&#39;auberge vue d&#39;en haut, posée dans les chaumes vertes entre les forêts" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <canvas class="neige" data-neige data-effet="neige" aria-hidden="true" data-audit-ignorer></canvas>
+  </div>
+  <div class="nuages" data-nuages data-effet="mer-de-nuages" aria-hidden="true" data-audit-ignorer data-visuel>
+    <div class="banc-couche banc-couche--fond"><img class="banc banc--fond" src="/assets/images/nuages/banc-2.webp" srcset="/assets/images/nuages/banc-2-1000.webp 1000w, /assets/images/nuages/banc-2.webp 2000w" sizes="140vw" alt="" width="2000" height="760" decoding="async"></div>
+    <div class="banc-couche banc-couche--milieu"><img class="banc banc--milieu" src="/assets/images/nuages/banc-3.webp" srcset="/assets/images/nuages/banc-3-1000.webp 1000w, /assets/images/nuages/banc-3.webp 2000w" sizes="140vw" alt="" width="2000" height="760" decoding="async"></div>
+    <div class="banc-couche banc-couche--avant"><img class="banc banc--avant" src="/assets/images/nuages/banc-2.webp" srcset="/assets/images/nuages/banc-2-1000.webp 1000w, /assets/images/nuages/banc-2.webp 2000w" sizes="140vw" alt="" width="2000" height="760" decoding="async"></div>
+  </div>
+  <div class="medaillon medaillon--ouv" data-iris-centre="disque" data-effet="medaillon">
+  <svg class="medaillon-anneau" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anneau-accueil-medaillon--ouv" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#anneau-accueil-medaillon--ouv" textLength="508" lengthAdjust="spacing">Ferme-auberge · Markstein · 1 150 m ·</textPath></text></svg>
+  <span class="medaillon-disque"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span>
+</div>
+  <div class="ouv-contenu conteneur">
+    <div class="ouv-titre-bloc">
+      <p class="surtitre ouv-anime masque-ecran-tres-bas" data-anime="gsap">Ferme-auberge · route des Crêtes · Markstein</p>
+      <h1 class="ouv-titre"><span class="ligne-masque"><span class="ouv-ligne">L&#39;auberge</span></span><span class="ligne-masque"><span class="ouv-ligne">au-dessus des <em>nuages</em></span></span></h1>
+    </div>
+    <div class="ouv-cote ouv-anime" data-anime="gsap">
+      <p class="ouv-texte masque-ecran-bas"><span class="saison-hiver">Une table de saison et 64 couchages à 1 150 m. L&#39;hiver, on y monte à pied, à ski ou en raquettes depuis la station.</span><span class="saison-ete">Une table de saison et 64 couchages à 1 150 m, au bout d&#39;un chemin privé, loin des voitures.</span></p>
+      <p class="ouv-actions">
+        <a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-action-principale data-survol="magnetique">Demander un séjour</a>
+        <a class="bouton bouton--contour" href="tel:+33389826187">Réserver une table<span class="masque-etroit"> · 03 89 82 61 87</span></a>
+      </p>
+      <p class="ouv-info" data-info-cle><span class="pastille-saison" aria-hidden="true"></span>Ouvert été comme hiver, sur réservation · <button type="button" class="lien-saison" data-bascule-saison><span class="saison-hiver">Voir l&#39;auberge en été</span><span class="saison-ete">Voir l&#39;auberge en hiver</span></button></p>
+      <p class="ouv-fermeture" data-fermeture hidden></p>
+    </div>
+  </div>
+</section>
+<section class="lieu conteneur" id="auberge">
+  <div class="lieu-texte">
+    <p class="surtitre" data-anime>L&#39;auberge</p>
+    <h2 data-anime="lignes">Posée dans les chaumes, à 1 150 m</h2>
+    <p data-anime>Un peu en retrait et en contrebas de la station du Markstein, sur la route des Crêtes. Le troupeau de la ferme voisine fournit chaque jour des produits frais, des parcs accueillent chaque année les ânes et les chevaux, et le GR 5 passe à moins d&#39;un kilomètre.</p>
+    <p data-anime class="masque-etroit-p">On y vient pour le calme, la marche, la neige et la table. Au lever du jour, depuis le Grand Ballon tout proche, le regard porte sur l&#39;Alsace, la Suisse et l&#39;Allemagne.</p>
+  </div>
+  <div class="lieu-images">
+    <figure class="media lieu-chalet" data-fx="zoom" data-fx-force="14" style="--cadrage:62% 40%">
+  <picture>
+    <img src="/assets/images/chalet-1300.webp" srcset="/assets/images/chalet-640.webp 640w, /assets/images/chalet-1024.webp 1024w, /assets/images/chalet-1300.webp 1300w" sizes="(max-width: 760px) 90vw, 36vw" alt="La façade de l&#39;auberge : bardeaux de bois, balcon rouge et volets verts" width="1300" height="1626" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <figure class="media lieu-coucher" data-fx="parallaxe" data-fx-force="14" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/coucher-800.webp" srcset="/assets/images/coucher-640.webp 640w, /assets/images/coucher-800.webp 800w" sizes="(max-width: 760px) 50vw, 18vw" alt="Coucher de soleil doré sur la neige des crêtes" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <ul class="chiffres lieu-chiffres" data-anime="cascade">
+    <li><strong class="chiffre" data-compteur="1150">1 150</strong><span>m d&#39;altitude</span></li>
+    <li><strong class="chiffre" data-compteur="64">64</strong><span>couchages en chambres et dortoirs</span></li>
+    <li><strong class="chiffre" data-compteur="108">108</strong><span>couverts en trois salles</span></li>
+    <li><strong class="chiffre">2015</strong><span>label gîte équestre</span></li>
+  </ul>
+</section>
+<section class="table-accueil" id="table">
+  <div class="conteneur table-tete">
+    <div>
+      <p class="surtitre" data-anime>La table</p>
+      <h2 data-anime="lignes">La cuisine de <em>Sandra</em></h2>
+    </div>
+    <div>
+      <p data-anime>Des produits frais et de saison, de la région. La carte change avec la production du jour : on vous la dit au téléphone ou à table.</p>
+      <p data-anime class="table-marcaire">Pour les groupes, sur réservation : le repas marcaire, le menu des fermes-auberges des Hautes-Vosges.</p>
+    </div>
+  </div>
+  <div class="assiettes" data-assiettes data-effet="assiettes">
+    <ul class="assiettes-rang"><li class="assiette" style="--i:0"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-choucroute-1200.webp" srcset="/assets/images/plat-choucroute-480.webp 480w, /assets/images/plat-choucroute-800.webp 800w, /assets/images/plat-choucroute-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" alt="Assiette de choucroute garnie : saucisses, lard, pomme de terre" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="assiette-nom">Choucroute garnie</span></li><li class="assiette" style="--i:1"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-chevre-1200.webp" srcset="/assets/images/plat-chevre-480.webp 480w, /assets/images/plat-chevre-800.webp 800w, /assets/images/plat-chevre-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" alt="Salade de chèvre chaud sur toasts, herbes fraîches" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="assiette-nom">Salade de chèvre chaud</span></li><li class="assiette" style="--i:2"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-fleischnacka-1200.webp" srcset="/assets/images/plat-fleischnacka-480.webp 480w, /assets/images/plat-fleischnacka-800.webp 800w, /assets/images/plat-fleischnacka-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" alt="Fleischnacka dorés, roulés de pâte et de viande, filet de sauce" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="assiette-nom">Fleischnacka</span></li><li class="assiette" style="--i:3"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-tourte-1200.webp" srcset="/assets/images/plat-tourte-480.webp 480w, /assets/images/plat-tourte-800.webp 800w, /assets/images/plat-tourte-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" alt="Part de tourte et sa sauce crémeuse, rondelle de citron" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li class="assiette" style="--i:4"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-asperges-800.webp" srcset="/assets/images/plat-asperges-480.webp 480w, /assets/images/plat-asperges-800.webp 800w" sizes="(max-width: 760px) 46vw, 22vw" alt="Asperges blanches, jambon cru et trois sauces" width="800" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="assiette-nom">Asperges et jambon cru</span></li><li class="assiette" style="--i:5"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-quiche-800.webp" srcset="/assets/images/plat-quiche-480.webp 480w, /assets/images/plat-quiche-800.webp 800w" sizes="(max-width: 760px) 46vw, 22vw" alt="Part de quiche et salade composée" width="800" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li class="assiette" style="--i:6"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-truite-800.webp" srcset="/assets/images/plat-truite-480.webp 480w, /assets/images/plat-truite-800.webp 800w" sizes="(max-width: 760px) 46vw, 22vw" alt="Truite en sauce, gratin et légumes" width="800" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li class="assiette" style="--i:7" aria-hidden="true"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-choucroute-1200.webp" srcset="/assets/images/plat-choucroute-480.webp 480w, /assets/images/plat-choucroute-800.webp 800w, /assets/images/plat-choucroute-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="assiette-nom">Choucroute garnie</span></li><li class="assiette" style="--i:8" aria-hidden="true"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-chevre-1200.webp" srcset="/assets/images/plat-chevre-480.webp 480w, /assets/images/plat-chevre-800.webp 800w, /assets/images/plat-chevre-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="assiette-nom">Salade de chèvre chaud</span></li><li class="assiette" style="--i:9" aria-hidden="true"><figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/plat-fleischnacka-1200.webp" srcset="/assets/images/plat-fleischnacka-480.webp 480w, /assets/images/plat-fleischnacka-800.webp 800w, /assets/images/plat-fleischnacka-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="assiette-nom">Fleischnacka</span></li></ul>
+  </div>
+  <div class="conteneur table-pied">
+    <p class="table-voisins" data-anime><strong>Chez les voisins, selon les arrivages :</strong> munster, bargkass, gendarme.</p>
+    <p class="table-actions" data-anime>
+      <a class="bouton" href="tel:+33389826187">Réserver une table · 03 89 82 61 87</a>
+      <a href="/la-table" class="bouton bouton--contour" data-libelle="La table">Découvrir la table</a>
+    </p>
+    <p class="petit" data-anime>Informations sur les allergènes disponibles sur demande.</p>
+  </div>
+</section>
+<section class="bande-sapin sejours-accueil" id="sejours">
+  <div class="conteneur">
+    <div class="sejours-tete">
+      <div>
+        <p class="surtitre" data-anime>Séjours et sorties</p>
+        <h2 data-anime="lignes">L&#39;hiver là-haut, en <em>séjour</em></h2>
+      </div>
+      <div>
+        <p data-anime>Des dates fixes avec un accompagnateur en montagne, et des sorties à la nuit pour les groupes, tout l&#39;hiver.</p>
+        <p class="compte-rebours" data-compte-rebours data-anime><span class="compte-libelle">Prochain départ</span> <span data-compte-titre>Séjour Nouvel An au Markstein</span> · <span data-compte-quand>le 29 décembre</span></p>
+      </div>
+    </div>
+    <div class="sejours-grille" data-anime="cascade" data-prochaines><article class="carte-sejour" data-sejour="nouvel-an" data-debut="2026-12-29" data-fin="2027-01-01">
+  <figure class="media carte-sejour-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/coucher-800.webp" srcset="/assets/images/coucher-640.webp 640w, /assets/images/coucher-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Coucher de soleil doré sur la neige des crêtes" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="carte-sejour-corps">
+    <p class="carte-sejour-quand">Du mardi 29 décembre 2026 au vendredi 1er janvier 2027, 4 jours</p>
+    <h3>Séjour Nouvel An au Markstein</h3>
+    <p class="carte-sejour-prix" data-prix><strong>490 €</strong> le séjour en chambre</p>
+    <p class="carte-sejour-lien"><a href="/sejours#nouvel-an" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Séjour Nouvel An au Markstein">Réserver</a></p>
+  </div>
+</article><article class="carte-sejour carte-sejour--sans-image" data-sejour="reveillon" data-debut="2026-12-31">
+  <div class="carte-sejour-date" aria-hidden="true"><span>31</span><small>décembre</small></div>
+  <div class="carte-sejour-corps">
+    <p class="carte-sejour-quand">Jeudi 31 décembre 2026</p>
+    <h3>Réveillon du Nouvel An</h3>
+    <p class="carte-sejour-prix" data-prix><strong>190 €</strong> par personne</p>
+    <p class="carte-sejour-lien"><a href="/sejours#reveillon" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Réveillon du Nouvel An">Réserver</a></p>
+  </div>
+</article><article class="carte-sejour" data-sejour="raquettes-janvier" data-debut="2027-01-23T16:45" data-fin="2027-01-24T12:00">
+  <figure class="media carte-sejour-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/raquettes-1024.webp" srcset="/assets/images/grok/raquettes-480.webp 480w, /assets/images/grok/raquettes-800.webp 800w, /assets/images/grok/raquettes-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 30vw" alt="Raquettes et bâtons plantés dans la neige à l&#39;heure bleue" width="1024" height="1280" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="carte-sejour-corps">
+    <p class="carte-sejour-quand">Samedi 23 janvier 2027, 16 h 45, au dimanche 24, 12 h</p>
+    <h3>Week-end montagne : balades en raquettes</h3>
+    <p class="carte-sejour-prix" data-prix><strong>115 €</strong> le week-end</p>
+    <p class="carte-sejour-lien"><a href="/sejours#raquettes-janvier" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Week-end montagne : balades en raquettes">Réserver</a></p>
+  </div>
+</article><article class="carte-sejour carte-sejour--sans-image" data-sejour="raquettes-fevrier" data-debut="2027-02-06T16:45" data-fin="2027-02-07T12:00">
+  <div class="carte-sejour-date" aria-hidden="true"><span>6</span><small>février</small></div>
+  <div class="carte-sejour-corps">
+    <p class="carte-sejour-quand">Samedi 6 février 2027, 16 h 45, au dimanche 7, 12 h</p>
+    <h3>Week-end montagne : balades en raquettes</h3>
+    <p class="carte-sejour-prix" data-prix><strong>115 €</strong> le week-end</p>
+    <p class="carte-sejour-lien"><a href="/sejours#raquettes-fevrier" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Week-end montagne : balades en raquettes">Réserver</a></p>
+  </div>
+</article><article class="carte-sejour carte-sejour--sans-image" data-sejour="raquettes-mars" data-debut="2027-03-06T16:45" data-fin="2027-03-07T12:00">
+  <div class="carte-sejour-date" aria-hidden="true"><span>6</span><small>mars</small></div>
+  <div class="carte-sejour-corps">
+    <p class="carte-sejour-quand">Samedi 6 mars 2027, 16 h 45, au dimanche 7, 12 h</p>
+    <h3>Week-end montagne : balades en raquettes</h3>
+    <p class="carte-sejour-prix" data-prix><strong>115 €</strong> le week-end</p>
+    <p class="carte-sejour-lien"><a href="/sejours#raquettes-mars" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Week-end montagne : balades en raquettes">Réserver</a></p>
+  </div>
+</article><article class="carte-sejour" data-sejour="mini-sejour">
+  <figure class="media carte-sejour-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/raclette-1024.webp" srcset="/assets/images/grok/raclette-480.webp 480w, /assets/images/grok/raclette-800.webp 800w, /assets/images/grok/raclette-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 30vw" alt="Fromage à raclette qui fond, pommes de terre sur la planche" width="1024" height="1280" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="carte-sejour-corps">
+    <p class="carte-sejour-quand">Tout l&#39;hiver, sur réservation, de 17 h 30 au lendemain 12 h</p>
+    <h3>Mini-séjour raquettes et raclette</h3>
+    <p class="carte-sejour-prix" data-prix><strong>124 €</strong> le week-end</p>
+    <p class="carte-sejour-lien"><a href="/sejours#mini-sejour" class="lien-fleche" data-libelle="Séjours et sorties" aria-label="Réserver : Mini-séjour raquettes et raclette">Réserver</a></p>
+  </div>
+</article></div>
+    <p class="sejours-lien" data-anime><a href="/sejours" class="bouton bouton--clair" data-libelle="Séjours et sorties">Toutes les dates et les prix</a></p>
+  </div>
+</section>
+<section class="dormir-accueil conteneur" id="dormir">
+  <div class="dormir-images">
+    <figure class="media dormir-a" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-1024.webp" srcset="/assets/images/chambre-640.webp 640w, /assets/images/chambre-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 34vw" alt="Chambre double, couvre-lit à carreaux rouges, fenêtre sur la forêt" width="1024" height="768" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <figure class="media dormir-b" data-anime="rideau" style="--delai:.2s" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/dortoir-1024.webp" srcset="/assets/images/dortoir-640.webp 640w, /assets/images/dortoir-1024.webp 1024w" sizes="(max-width: 760px) 70vw, 24vw" alt="Dortoir sous les combles, lits superposés en bois" width="1024" height="768" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <div class="dormir-texte">
+    <p class="surtitre" data-anime>Dormir</p>
+    <h2 data-anime="lignes">Une nuit à <em>1 150 m</em></h2>
+    <p data-anime>Jusqu&#39;à 64 personnes, en chambres et en dortoirs. Les tarifs vous sont donnés avec la réponse à votre demande.</p>
+    <ul class="liste-coches" data-anime="cascade">
+      <li>Chambres avec lavabo et armoire</li><li>Dortoirs de 3 à 10 lits</li><li>Douches et toilettes sur le palier</li><li>Animaux acceptés, deux personnes au minimum</li>
+    </ul>
+    <p class="actions" data-anime>
+      <a href="/venir#demande" class="bouton" data-libelle="Venir et réserver">Demander un séjour</a>
+      <a href="/dormir" class="bouton bouton--contour" data-libelle="Dormir">Voir les chambres</a>
+    </p>
+  </div>
+</section>
+<section class="groupes-accueil" id="groupes">
+  <div class="conteneur groupes-grille">
+    <div class="groupes-texte">
+      <p class="surtitre" data-anime>Groupes et fêtes</p>
+      <h2 data-anime="lignes">Toute l&#39;auberge pour <em>vous</em></h2>
+      <ul class="chiffres groupes-chiffres" data-anime="cascade">
+        <li><strong class="chiffre" data-compteur="35">35</strong><span>personnes suffisent pour privatiser l&#39;auberge</span></li>
+        <li><strong class="chiffre" data-compteur="108">108</strong><span>couverts en trois salles, bus bienvenus</span></li>
+        <li><strong class="chiffre" data-compteur="64">64</strong><span>couchages pour prolonger la fête</span></li>
+      </ul>
+      <p class="groupes-occasions" data-anime>Anniversaires · mariages · baptêmes · communions · séminaires · classes et périscolaires</p>
+      <p data-anime><a href="/groupes" class="bouton" data-libelle="Groupes et fêtes">Organiser un groupe</a></p>
+    </div>
+    <div class="groupes-images">
+      <figure class="media groupes-buffet" data-fx="parallaxe" data-fx-force="10" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/buffet-1024.webp" srcset="/assets/images/buffet-480.webp 480w, /assets/images/buffet-800.webp 800w, /assets/images/buffet-1024.webp 1024w" sizes="(max-width: 760px) 60vw, 26vw" alt="Buffet dressé pour un groupe dans une salle de l&#39;auberge" width="1024" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media groupes-barbecue" data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/barbecue-1024.webp" srcset="/assets/images/barbecue-480.webp 480w, /assets/images/barbecue-800.webp 800w, /assets/images/barbecue-1024.webp 1024w" sizes="(max-width: 760px) 50vw, 20vw" alt="L&#39;été, le grand barbecue devant les pistes" width="1024" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="autour" id="autour">
+  <div class="conteneur autour-tete">
+    <div>
+      <p class="surtitre" data-anime>Autour de l&#39;auberge</p>
+      <h2 data-anime="lignes">Le Markstein en <em><span class="saison-hiver">hiver</span><span class="saison-ete">été</span></em></h2>
+    </div>
+    <div class="onglets-saison" role="group" aria-label="Saison affichée">
+      <button type="button" class="onglet-saison" data-choisir-saison="hiver">Hiver</button>
+      <button type="button" class="onglet-saison" data-choisir-saison="ete">Été</button>
+    </div>
+  </div>
+  <div class="saison-hiver">
+    <div class="activites-rail" tabindex="0" role="region" aria-label="Activités autour de l&#39;auberge : Hiver"><ul class="activites" data-anime="cascade"><li class="activite" style="--i:0">
+  <figure class="media activite-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/givre-640.webp" srcset="/assets/images/givre-640.webp 640w" sizes="(max-width: 760px) 72vw, 24vw" alt="Branches couvertes de givre devant les pistes enneigées" width="640" height="480" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <h3>Ski alpin</h3>
+  <p class="activite-cle">13 pistes</p>
+  <p>8 téléskis, de 9 h à 17 h. Nocturne le vendredi et le samedi de 18 h à 22 h, sur deux pistes éclairées. Un espace débutants.</p>
+</li><li class="activite" style="--i:1">
+  <figure class="media activite-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/raquettes-groupe-1024.webp" srcset="/assets/images/raquettes-groupe-640.webp 640w, /assets/images/raquettes-groupe-1024.webp 1024w" sizes="(max-width: 760px) 72vw, 24vw" alt="Groupe en raquettes sous les sapins enneigés" width="1024" height="683" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <h3>Raquettes</h3>
+  <p class="activite-cle">6 circuits</p>
+  <p>De 1,5 à 8 km au départ du Markstein. Sorties accompagnées de 2 h, à la journée, au week-end ou en séjour.</p>
+</li><li class="activite activite--sans-image" style="--i:2">
+  <div class="activite-chiffre" aria-hidden="true" data-visuel><span>40 km</span></div>
+  <h3>Ski de fond</h3>
+  <p class="activite-cle">40 km</p>
+  <p>De pistes balisées et damées chaque jour, entre 1 150 et 1 343 m, du Grand Ballon au Breitfirst.</p>
+</li><li class="activite" style="--i:3">
+  <figure class="media activite-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/fatbike-1024.webp" srcset="/assets/images/fatbike-480.webp 480w, /assets/images/fatbike-800.webp 800w, /assets/images/fatbike-1024.webp 1024w" sizes="(max-width: 760px) 72vw, 24vw" alt="Vélo électrique à gros pneus sur un chemin enneigé" width="1024" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <h3>VTT électrique sur neige</h3>
+  <p class="activite-cle">Vacances d&#39;hiver</p>
+  <p>Tous les jours pendant les vacances scolaires d&#39;hiver.</p>
+</li><li class="activite activite--sans-image" style="--i:4">
+  <div class="activite-chiffre" aria-hidden="true" data-visuel><span>1 h à 1 h 30</span></div>
+  <h3>Construire un igloo</h3>
+  <p class="activite-cle">1 h à 1 h 30</p>
+  <p>Une sortie en raquettes en forêt, puis l&#39;igloo à bâtir, pour les enfants comme pour les adultes.</p>
+</li><li class="activite activite--sans-image" style="--i:5">
+  <div class="activite-chiffre" aria-hidden="true" data-visuel><span>Dès 8 ans</span></div>
+  <h3>Biathlon laser</h3>
+  <p class="activite-cle">Dès 8 ans</p>
+  <p>Initiation à la carabine laser encadrée par l&#39;ESF, avec ou sans neige.</p>
+</li><li class="activite activite--sans-image" style="--i:6">
+  <div class="activite-chiffre" aria-hidden="true" data-visuel><span>Sur les chaumes</span></div>
+  <h3>Snowkite</h3>
+  <p class="activite-cle">Sur les chaumes</p>
+  <p>Sur les chaumes du Steinlebach, à pied ou par le téléski. Snowpark et boardercross à la station.</p>
+</li></ul></div>
+  </div>
+  <div class="saison-ete">
+    <div class="activites-rail" tabindex="0" role="region" aria-label="Activités autour de l&#39;auberge : Été"><ul class="activites" data-anime="cascade"><li class="activite" style="--i:0">
+  <figure class="media activite-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/chaumes-1600.webp" srcset="/assets/images/chaumes-640.webp 640w, /assets/images/chaumes-1024.webp 1024w, /assets/images/chaumes-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 24vw" alt="Les chaumes d&#39;été autour de l&#39;auberge, herbe verte et forêts" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <h3>Randonnée</h3>
+  <p class="activite-cle">GR 5 à moins de 1 km</p>
+  <p>Des circuits de toutes durées autour de l&#39;auberge, le GR 532 et la traversée du massif des Vosges à VTT tout près.</p>
+</li><li class="activite" style="--i:1">
+  <figure class="media activite-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parapente-800.webp" srcset="/assets/images/parapente-480.webp 480w, /assets/images/parapente-800.webp 800w" sizes="(max-width: 760px) 72vw, 24vw" alt="Parapente orange au décollage au-dessus des vallées" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <h3>Vol libre</h3>
+  <p class="activite-cle">Treh-Markstein</p>
+  <p>Un site majeur du massif des Vosges. Baptêmes en biplace avec un partenaire.</p>
+</li><li class="activite activite--sans-image" style="--i:2">
+  <div class="activite-chiffre" aria-hidden="true" data-visuel><span>1,2 km</span></div>
+  <h3>Luge sur rail</h3>
+  <p class="activite-cle">1,2 km</p>
+  <p>13 virages, 40 km/h et 70 m de dénivelé, seul ou accompagné.</p>
+</li><li class="activite" style="--i:3">
+  <figure class="media activite-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/vtt-ete-1024.webp" srcset="/assets/images/vtt-ete-480.webp 480w, /assets/images/vtt-ete-800.webp 800w, /assets/images/vtt-ete-1024.webp 1024w" sizes="(max-width: 760px) 72vw, 24vw" alt="Vététiste sur un sentier d&#39;été face aux montagnes" width="1024" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <h3>VTT</h3>
+  <p class="activite-cle">Tous niveaux</p>
+  <p>Des parcours pour débutants et confirmés ; renseignements auprès des offices de tourisme.</p>
+</li><li class="activite" style="--i:4">
+  <figure class="media activite-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/chevaux-1200.webp" srcset="/assets/images/chevaux-480.webp 480w, /assets/images/chevaux-800.webp 800w, /assets/images/chevaux-1200.webp 1200w" sizes="(max-width: 760px) 72vw, 24vw" alt="Deux chevaux dans l&#39;herbe haute dorée, derrière une clôture" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <h3>Gîte équestre</h3>
+  <p class="activite-cle">Label 2015</p>
+  <p>Cavaliers et montures sont accueillis, avec des parcs clôturés et électrifiés pour une ou plusieurs nuits.</p>
+</li><li class="activite activite--sans-image" style="--i:5">
+  <div class="activite-chiffre" aria-hidden="true" data-visuel><span>12 trous</span></div>
+  <h3>Mini-golf</h3>
+  <p class="activite-cle">12 trous</p>
+  <p>Avec obstacles, à la station du Markstein.</p>
+</li><li class="activite activite--sans-image" style="--i:6">
+  <div class="activite-chiffre" aria-hidden="true" data-visuel><span>En équipe</span></div>
+  <h3>Rallye GPS</h3>
+  <p class="activite-cle">En équipe</p>
+  <p>Un jeu de piste au GPS, avec des questions à chaque point sur la nature et le lieu.</p>
+</li></ul></div>
+  </div>
+  <p class="conteneur glisser" aria-hidden="true">Faites glisser pour voir la suite →</p>
+</section>
+<section class="venir-accueil conteneur" id="venir">
+  <div class="venir-texte">
+    <p class="surtitre" data-anime>Venir</p>
+    <h2 data-anime="lignes">On monte comment ?</h2>
+    <p data-anime class="saison-hiver">L&#39;hiver, l&#39;auberge se rejoint à pied, en raquettes ou à ski depuis la station, ou par les pistes de fond. On laisse la voiture au parking déneigé de la station, et la route y monte par Kruth ou Guebwiller.</p>
+    <p data-anime class="saison-ete">L&#39;été, un chemin goudronné et privé mène jusqu&#39;à l&#39;auberge, sans circulation.</p>
+    <p data-anime class="encart" data-prix>Bagages portés l&#39;hiver : 45 € le trajet, sur réservation.</p>
+    <p data-anime><a href="/venir" class="bouton bouton--contour" data-libelle="Venir et réserver">Tout l&#39;accès et la réservation</a></p>
+  </div>
+  <div class="venir-plan" data-effet="chemin-acces" data-chemin-acces><figure class="plan" id="plan-accueil" data-visuel>
+  <svg viewBox="0 0 800 520" role="img" aria-labelledby="plan-accueil-titre">
+    <title id="plan-accueil-titre">Plan de l&#39;accès à l&#39;auberge depuis la station du Markstein</title>
+    <g class="plan-courbes" fill="none" stroke-width="1.4">
+      <path d="M-20 140 C 120 90, 240 120, 360 96 S 620 40, 820 70"/>
+      <path d="M-20 200 C 140 150, 260 186, 380 160 S 640 104, 820 132"/>
+      <path d="M-20 268 C 150 222, 280 258, 400 232 S 650 176, 820 204"/>
+      <path d="M-20 340 C 160 300, 290 336, 410 312 S 660 256, 820 282"/>
+      <path d="M-20 414 C 170 380, 300 414, 420 392 S 670 336, 820 362"/>
+      <path d="M-20 488 C 180 458, 310 490, 430 470 S 680 418, 820 444"/>
+    </g>
+    <path class="plan-route" d="M-10 300 C 120 280, 220 240, 330 230 S 520 250, 600 236 S 720 200, 810 214" fill="none"/>
+    <path class="plan-route plan-route--ballon" d="M600 236 C 650 300, 690 380, 760 470" fill="none"/>
+    <path class="plan-gr" d="M40 120 C 150 150, 230 178, 300 190 S 430 214, 470 260 S 560 360, 640 520" fill="none"/>
+    <path class="plan-gr plan-gr--blanc" d="M40 120 C 150 150, 230 178, 300 190 S 430 214, 470 260 S 560 360, 640 520" fill="none"/>
+    <path class="plan-chemin" data-chemin d="M556 252 C 540 200, 500 168, 450 150 S 360 128, 318 112" fill="none" data-fx-trait/>
+    <g class="plan-station" transform="translate(556 252)"><circle r="11"/><text x="18" y="5">Station du Markstein</text><text class="plan-sous" x="18" y="26">Parking déneigé</text></g>
+    <g class="plan-auberge" transform="translate(318 112)"><circle r="16"/><circle class="plan-auberge-coeur" r="6"/><text x="-24" y="-30" text-anchor="middle">Auberge du Steinlebach</text><text class="plan-sous" x="-24" y="-10" text-anchor="middle">1 150 m</text></g>
+    <circle class="plan-marcheur" r="7" data-marcheur cx="556" cy="252"/>
+    <text class="plan-etiquette plan-etiquette--chemin" x="372" y="176" transform="rotate(-18 372 176)">à pied, à ski ou en raquettes</text>
+    <text class="plan-etiquette plan-etiquette--gr" x="176" y="196">GR 5</text>
+    <text class="plan-etiquette" x="18" y="322">← vers Kruth</text>
+    <text class="plan-etiquette" x="782" y="196" text-anchor="end">vers Guebwiller →</text>
+    <text class="plan-etiquette" x="752" y="452" text-anchor="end">Grand Ballon ↘</text>
+    <text class="plan-etiquette plan-etiquette--route" x="236" y="262">Route des Crêtes</text>
+  </svg>
+  <figcaption>Plan indicatif, sans échelle</figcaption>
+</figure></div>
+</section>
+<section class="appel" id="appel">
+  <figure class="media appel-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-nuages-mobile-640.webp 640w, /assets/images/grok/appel-nuages-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/appel-nuages-1280.webp" srcset="/assets/images/grok/appel-nuages-640.webp 640w, /assets/images/grok/appel-nuages-1280.webp 1280w, /assets/images/grok/appel-nuages-1920.webp 1920w" sizes="100vw" alt="Une mer de nuages au lever du soleil sous les crêtes des Vosges" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="appel-contenu conteneur">
+    <div class="medaillon medaillon--appel" data-effet="medaillon">
+  <svg class="medaillon-anneau" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anneau-accueil-medaillon--appel" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#anneau-accueil-medaillon--appel" textLength="508" lengthAdjust="spacing">Ferme-auberge · Markstein · 1 150 m ·</textPath></text></svg>
+  <span class="medaillon-disque"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span>
+</div>
+    <h2 data-anime="lignes">Une table ou un lit,<br>au-dessus des <em>nuages</em></h2>
+    <p data-anime>La table se réserve par téléphone, l&#39;hébergement par une demande écrite : réponse sous 48 heures.</p>
+    <p class="appel-actions" data-anime>
+      <a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-survol="magnetique">Demander un séjour</a>
+      <a class="bouton bouton--clair" href="tel:+33389826187" data-survol="magnetique">Réserver une table · 03 89 82 61 87</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-192.png" alt="" width="141" height="96" loading="lazy">
+      <p><strong>Auberge du Steinlebach</strong><br>Route des Crêtes, 68610 Markstein</p>
+      <p class="pied-regle">Ouvert été comme hiver, tous les jours sur réservation. Fermé le dimanche soir, hors groupes.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="tel:+33389826187">03 89 82 61 87</a><br><span class="pied-email">contact@auberge-steinlebach.com</span></p>
+      <p class="pied-petit">Table : 03 89 82 61 87<br>Hébergement : demande par e-mail</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/la-table" data-libelle="La table">La table</a></li><li><a href="/dormir" data-libelle="Dormir">Dormir</a></li><li><a href="/sejours" data-libelle="Séjours et sorties">Séjours et sorties</a></li><li><a href="/groupes" data-libelle="Groupes et fêtes">Groupes et fêtes</a></li><li><a href="/venir" data-libelle="Venir et réserver">Venir et réserver</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre l&#39;auberge</p>
+      <ul>
+        <li><a href="https://www.facebook.com/Auberge-Du-Steinlebach-104936636312973/" target="_blank" rel="noopener">Facebook <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="https://www.tripadvisor.fr/Restaurant_Review-g1635202-d7619199-Reviews-Auberge_Le_Steinlebach-Markstein_Haut_Rhin_Alsace.html" target="_blank" rel="noopener">Avis sur Tripadvisor <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-soutien">
+    <img src="/assets/images/partenaires/haut-rhin.png" alt="Alsace, Conseil départemental du Haut-Rhin" width="299" height="96" loading="lazy">
+    <p>Avec le soutien du Conseil départemental du Haut-Rhin</p>
+  </div>
+  <div class="conteneur pied-bas">
+    <p id="confidentialite">Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de présentation : formulaires et réservations simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33389826187">Appeler</a>
+  <a class="bouton" href="/venir#demande" data-libelle="Venir et réserver">Demander un séjour</a>
+</div>
+</body>
+</html>

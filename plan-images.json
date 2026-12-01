@@ -1,0 +1,475 @@
+[
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Auberge du Steinlebach"
+ },
+ {
+  "source": "recu/auberge-steinlebach.jpg",
+  "nom": "ouverture-hiver",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "bas",
+  "beaute": 4,
+  "page": "accueil",
+  "alt": "L'auberge sous la neige, au pied des pistes du Markstein, par grand ciel bleu"
+ },
+ {
+  "source": "recu/propos-auberge.jpg",
+  "nom": "ouverture-ete",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "bas",
+  "beaute": 4,
+  "alt": "L'auberge vue d'en haut, posée dans les chaumes vertes entre les forêts"
+ },
+ {
+  "source": "recu/auberge-steinlebach-3.jpg",
+  "nom": "chalet",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024,
+   1300
+  ],
+  "cadrage": [
+   62,
+   40
+  ],
+  "beaute": 4,
+  "alt": "La façade de l'auberge : bardeaux de bois, balcon rouge et volets verts"
+ },
+ {
+  "source": "recu/auberge-steinlebach-5.jpg",
+  "nom": "chaumes",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "beaute": 4,
+  "alt": "Les chaumes d'été autour de l'auberge, herbe verte et forêts sous un ciel de nuages"
+ },
+ {
+  "source": "recu/auberge-steinlebach-4.jpg",
+  "nom": "coucher",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Coucher de soleil doré sur la neige des crêtes"
+ },
+ {
+  "source": "recu/prochainement-2.jpg",
+  "nom": "givre",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640
+  ],
+  "beaute": 3,
+  "alt": "Branches couvertes de givre devant les pistes enneigées"
+ },
+ {
+  "source": "recu/auberge-steinlebach-11.jpg",
+  "nom": "plat-choucroute",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Assiette de choucroute garnie : saucisses, lard, pomme de terre"
+ },
+ {
+  "source": "recu/auberge-steinlebach-12.jpg",
+  "nom": "plat-plateau",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Grand plateau de charcuteries, saucisses et pommes de terre pour un groupe"
+ },
+ {
+  "source": "recu/auberge-steinlebach-6.jpg",
+  "nom": "plat-chevre",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Salade de chèvre chaud sur toasts, herbes fraîches"
+ },
+ {
+  "source": "recu/auberge-steinlebach-7.jpg",
+  "nom": "plat-fleischnacka",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Fleischnacka dorés, roulés de pâte et de viande, filet de sauce"
+ },
+ {
+  "source": "recu/auberge-steinlebach-9.jpg",
+  "nom": "plat-tourte",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Part de tourte et sa sauce crémeuse, rondelle de citron"
+ },
+ {
+  "source": "recu/auberge-steinlebach-10.jpg",
+  "nom": "plat-quiche",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Part de quiche et salade composée"
+ },
+ {
+  "source": "recu/auberge-steinlebach-13.jpg",
+  "nom": "plat-asperges",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Asperges blanches, jambon cru et trois sauces"
+ },
+ {
+  "source": "recu/auberge-steinlebach-15.jpg",
+  "nom": "plat-truite",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Truite en sauce, gratin et légumes"
+ },
+ {
+  "source": "recu/auberge-steinlebach-8.jpg",
+  "nom": "barbecue",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Brochettes et saucisses sur le grand barbecue, devant les pistes d'été"
+ },
+ {
+  "source": "recu/auberge-steinlebach-2.jpg",
+  "nom": "chambre",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Chambre double, couvre-lit à carreaux rouges, fenêtre sur la forêt"
+ },
+ {
+  "source": "recu/auberge-steinlebach-18.jpg",
+  "nom": "chambre-2",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Chambre à deux lits avec lavabo"
+ },
+ {
+  "source": "recu/auberge-steinlebach-17.jpg",
+  "nom": "dortoir",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Dortoir sous les combles, lits superposés en bois"
+ },
+ {
+  "source": "recu/auberge-steinlebach-21.jpg",
+  "nom": "chevaux",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Deux chevaux dans l'herbe haute dorée, derrière une clôture"
+ },
+ {
+  "source": "recu/raquettes-neige-batons-fournis.jpg",
+  "nom": "raquettes-groupe",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Groupe en raquettes sous les sapins enneigés"
+ },
+ {
+  "source": "recu/vttae-neige.jpg",
+  "nom": "fatbike",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Vélo électrique à gros pneus sur un chemin enneigé"
+ },
+ {
+  "source": "recu/venez-tester-mini-golf.jpg",
+  "nom": "parapente",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Parapente orange au décollage au-dessus des vallées"
+ },
+ {
+  "source": "recu/parcours-s-adressent-tous.jpg",
+  "nom": "vtt-ete",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Vététiste sur un sentier d'été face aux montagnes"
+ },
+ {
+  "source": "recu/team-building.jpg",
+  "nom": "buffet",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Buffet dressé pour un groupe dans une salle de l'auberge"
+ },
+ {
+  "source": "recu/grok/sejours-ouverture.jpg",
+  "source_mobile": "recu/grok/sejours-ouverture-mobile.jpg",
+  "nom": "grok/sejours-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 5,
+  "page": "sejours",
+  "emplacement": "Ouverture de la page Séjours et sorties",
+  "priorite": "Indispensable",
+  "consigne_scene": "A line of five snowshoe hikers seen from behind, small in the frame, walking up a gentle snowy ridge at blue hour, each with a warm headlamp glow, fresh snow, a few frosted fir trees, deep blue sky with the first stars, the rounded summits of the Vosges mountains behind, faces never visible, no buildings, no text",
+  "alt": "Randonneurs en raquettes à la frontale sur une crête enneigée, à l'heure bleue"
+ },
+ {
+  "source": "recu/grok/dormir-ouverture.jpg",
+  "source_mobile": "recu/grok/dormir-ouverture-mobile.jpg",
+  "nom": "grok/dormir-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 5,
+  "page": "dormir",
+  "emplacement": "Ouverture de la page Dormir",
+  "priorite": "Indispensable",
+  "consigne_scene": "View through an open simple wooden window of a modest mountain inn room at first light, a red-and-white checked cotton curtain gathered on one side, white painted window frame, outside rounded snowy summits of the Vosges and a soft sea of clouds below, pale pink and gold sunrise, calm and simple, no person, no text",
+  "alt": "Une fenêtre ouverte au lever du jour sur les crêtes enneigées et la mer de nuages"
+ },
+ {
+  "source": "recu/grok/groupes-ouverture.jpg",
+  "source_mobile": "recu/grok/groupes-ouverture-mobile.jpg",
+  "nom": "grok/groupes-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "page": "groupes",
+  "emplacement": "Ouverture de la page Groupes et fêtes",
+  "priorite": "Indispensable",
+  "consigne_scene": "A group of about twelve friends seen from behind, walking together along a grassy summer ridge path in the Vosges mountains, rounded green summits and fir forests, late afternoon golden light, long shadows, relaxed and joyful, small figures in a wide landscape, faces never visible, no text",
+  "alt": "Un groupe d'amis marche sur un sentier de crête en été, vu de dos"
+ },
+ {
+  "source": "recu/grok/venir-ouverture.jpg",
+  "source_mobile": "recu/grok/venir-ouverture-mobile.jpg",
+  "nom": "grok/venir-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "page": "venir",
+  "emplacement": "Ouverture de la page Venir et réserver",
+  "priorite": "Indispensable",
+  "consigne_scene": "A snowy footpath marked by fresh ski tracks and snowshoe prints winding over a rounded white high pasture, a line of weathered wooden fence posts, frosted fir trees, deep blue winter sky, bright low sun, no building, no person, no text",
+  "alt": "Un chemin enneigé, traces de skis et de raquettes, entre les piquets de clôture"
+ },
+ {
+  "source": "recu/grok/appel-nuages.jpg",
+  "source_mobile": "recu/grok/appel-nuages-mobile.jpg",
+  "nom": "grok/appel-nuages",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "beaute": 5,
+  "page": "accueil",
+  "emplacement": "Fond de l'appel final (toutes les pages)",
+  "priorite": "Indispensable",
+  "consigne_scene": "A wide sea of clouds at sunrise filling the valleys below the dark rounded forested ridges of the Vosges mountains, soft pink and gold light on the cloud tops, a few distant summits emerging, calm empty upper sky, no building, no person, no text",
+  "alt": "Une mer de nuages au lever du soleil sous les crêtes des Vosges"
+ },
+ {
+  "source": "recu/grok/brume-404.jpg",
+  "source_mobile": "recu/grok/brume-404-mobile.jpg",
+  "nom": "grok/brume-404",
+  "role": "404",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "page": "404",
+  "emplacement": "Page 404",
+  "priorite": "Conseillée",
+  "consigne_scene": "Dense white fog over a mountain pasture, a single weathered wooden signpost with blank unpainted boards fading into the mist, a few fir silhouettes, quiet and slightly humorous, no text on the signs, no person",
+  "alt": "Un panneau de randonnée vide qui disparaît dans la brume",
+  "cadrage": [
+   40,
+   55
+  ]
+ },
+ {
+  "source": "recu/grok/raclette.jpg",
+  "nom": "grok/raclette",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1024
+  ],
+  "beaute": 4,
+  "page": "sejours",
+  "emplacement": "Carte des sorties du soir (raclette à volonté)",
+  "priorite": "Conseillée",
+  "consigne_scene": "Close-up of a half wheel of raclette cheese melting under warm light, the golden melted layer just starting to be scraped with a wooden scraper, a few small potatoes in their skins on a wooden board beside it, candlelight, dark wooden table, steam, no plate setting, no hands, no text",
+  "alt": "Fromage à raclette qui fond, pommes de terre sur la planche"
+ },
+ {
+  "source": "recu/grok/raquettes.jpg",
+  "nom": "grok/raquettes",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1024
+  ],
+  "beaute": 4,
+  "page": "sejours",
+  "emplacement": "Carte des week-ends raquettes",
+  "priorite": "Conseillée",
+  "consigne_scene": "Two pairs of snowshoes and trekking poles planted upright in fresh powder snow at blue hour, frosted fir trees behind, soft warm glow of a headlamp lying on the snow, first stars, no person, no brand, no text",
+  "alt": "Raquettes et bâtons plantés dans la neige à l'heure bleue"
+ }
+]

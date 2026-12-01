@@ -1,0 +1,11 @@
+import { chromium } from 'playwright';
+import { demarrerServeur } from '../../_audit/serveur.mjs';
+import { resolve } from 'node:path';
+const racine = resolve(new URL('../..', import.meta.url).pathname);
+const [page = '/', taille = '1366x768', ...sels] = process.argv.slice(2);
+const [w, h] = taille.split('x').map(Number);
+const srv = await demarrerServeur(racine);
+const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: w, height: h } })).newPage();
+await p.goto(srv.adresse + page); await p.waitForTimeout(5000);
+for (const s of sels) console.log(s, JSON.stringify(await p.evaluate((s) => [...document.querySelectorAll(s)].map((e) => { const r = e.getBoundingClientRect(); return [Math.round(r.top), Math.round(r.height), Math.round(r.left), Math.round(r.width), getComputedStyle(e).transform.slice(0, 60)]; }), s)));
+await b.close(); await srv.fermer(); process.exit(0);

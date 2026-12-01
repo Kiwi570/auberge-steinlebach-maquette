@@ -1,0 +1,215 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-hiver-1280.webp",
+      "poids": 82542,
+      "sujet": {
+        "x": 600,
+        "y": 125,
+        "l": 600,
+        "h": 275
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "dormir",
+      "langue": "fr",
+      "fichier": "assets/partage/dormir-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/dormir-ouverture-1280.webp",
+      "poids": 72135,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "groupes",
+      "langue": "fr",
+      "fichier": "assets/partage/groupes-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/groupes-ouverture-1280.webp",
+      "poids": 105307,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "la-table",
+      "langue": "fr",
+      "fichier": "assets/partage/la-table-fr.jpg",
+      "gabarit": "droite",
+      "image": "plat-choucroute-1200.webp",
+      "poids": 75797,
+      "sujet": {
+        "x": 600,
+        "y": 40,
+        "l": 600,
+        "h": 590
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "sejours",
+      "langue": "fr",
+      "fichier": "assets/partage/sejours-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/sejours-ouverture-1280.webp",
+      "poids": 83871,
+      "sujet": {
+        "x": 600,
+        "y": 245,
+        "l": 600,
+        "h": 350
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "venir",
+      "langue": "fr",
+      "fichier": "assets/partage/venir-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/venir-ouverture-1280.webp",
+      "poids": 75829,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

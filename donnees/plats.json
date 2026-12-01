@@ -1,0 +1,9 @@
+[
+  { "image": "plat-choucroute", "nom": "Choucroute garnie", "alt": "Assiette de choucroute garnie : saucisses, lard, pomme de terre" },
+  { "image": "plat-chevre", "nom": "Salade de chèvre chaud", "alt": "Salade de chèvre chaud sur toasts, herbes fraîches" },
+  { "image": "plat-fleischnacka", "nom": "Fleischnacka", "alt": "Fleischnacka dorés, roulés de pâte et de viande, filet de sauce" },
+  { "image": "plat-tourte", "nom": "", "alt": "Part de tourte et sa sauce crémeuse, rondelle de citron" },
+  { "image": "plat-asperges", "nom": "Asperges et jambon cru", "alt": "Asperges blanches, jambon cru et trois sauces" },
+  { "image": "plat-quiche", "nom": "", "alt": "Part de quiche et salade composée" },
+  { "image": "plat-truite", "nom": "", "alt": "Truite en sauce, gratin et légumes" }
+]

@@ -1,0 +1,16 @@
+import { chromium } from 'playwright';
+import { demarrerServeur } from '../../_audit/serveur.mjs';
+import { resolve } from 'node:path';
+const racine = resolve(new URL('../..', import.meta.url).pathname);
+const srv = await demarrerServeur(racine);
+const b = await chromium.launch();
+let p = await (await b.newContext({ viewport: { width: 800, height: 900 } })).newPage();
+await p.goto(srv.adresse + '/venir'); await p.waitForTimeout(4000);
+await p.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 400) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 80)); } });
+console.log(JSON.stringify(await p.evaluate(() => ({ sw: document.documentElement.scrollWidth, larges: [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > 801).slice(0, 8).map((e) => e.tagName + '.' + e.className + ' ' + Math.round(e.getBoundingClientRect().right)) }))));
+const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
+p = await ctx.newPage();
+await p.addInitScript(() => { window.__cls = []; new PerformanceObserver((l) => l.getEntries().forEach((e) => { if (!e.hadRecentInput) window.__cls.push({ v: e.value, t: Math.round(e.startTime), s: e.sources.map((s) => (s.node ? (s.node.className || s.node.nodeName) : '?') + ' ' + JSON.stringify(s.previousRect) + '→' + JSON.stringify(s.currentRect)) }); })).observe({ type: 'layout-shift', buffered: true }); });
+await p.goto(srv.adresse + '/'); await p.waitForTimeout(4500);
+console.log(JSON.stringify(await p.evaluate(() => window.__cls), null, 1).slice(0, 2500));
+await b.close(); await srv.fermer(); process.exit(0);

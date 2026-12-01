@@ -1,0 +1,5779 @@
+{
+  "dossier": "/Users/paul/Downloads/auberge-steinlebach-recu",
+  "date": "2026-11-30T17:58:13.782Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 609,
+      "hauteur": 415,
+      "ratio": "3:2",
+      "ratio_valeur": 1.467,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 214217,
+      "transparence": true,
+      "sujet": {
+        "x": 22.2,
+        "y": 7.8,
+        "l": 55.9,
+        "h": 62.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        43
+      ],
+      "cadrage_css": "54% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 80.8,
+        "bruit": 0.55,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Auberge du Steinlebach",
+        "blocs": 1,
+        "surface": 7.9,
+        "details": [
+          {
+            "texte": "Auberge du Steinlebach",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "0726071f271759f0",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-clair-2.png",
+      "nom": "logo-clair-2",
+      "drapeau": "logo",
+      "largeur": 1141,
+      "hauteur": 366,
+      "ratio": "3.12",
+      "ratio_valeur": 3.117,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 157935,
+      "transparence": true,
+      "sujet": {
+        "x": 2.3,
+        "y": 14.9,
+        "l": 92.8,
+        "h": 75,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        41
+      ],
+      "cadrage_css": "57% 41%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 62.3,
+        "bruit": 0.23,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "ALSACE · Conseil départemental · HAUT-RHIN",
+        "blocs": 3,
+        "surface": 15.6,
+        "details": [
+          {
+            "texte": "ALSACE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Conseil départemental",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HAUT-RHIN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0031831333338718",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 800,
+      "hauteur": 600,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 36065,
+      "transparence": false,
+      "sujet": {
+        "x": 3.5,
+        "y": 34.8,
+        "l": 63.3,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 30.6,
+        "bruit": 0.07,
+        "compression": 0.8,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "esF · MARKSTEIN",
+        "blocs": 2,
+        "surface": 15.6,
+        "details": [
+          {
+            "texte": "esF",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MARKSTEIN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "04aa565d99040a00",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme haut/bas/droite"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach.jpg",
+      "nom": "auberge-steinlebach",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 486862,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 32.4,
+        "l": 54.4,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        50
+      ],
+      "cadrage_css": "41% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 44.9,
+        "bruit": 0.97,
+        "compression": 1.33,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "00002673db3ce0f0",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-2.jpg",
+      "nom": "auberge-steinlebach-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1328,
+      "ratio": "3:2",
+      "ratio_valeur": 1.506,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 382107,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 32.4,
+        "l": 35.3,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        47
+      ],
+      "cadrage_css": "56% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 30.2,
+        "bruit": 0.74,
+        "compression": 1.27,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c48484cc8c6ff1f6",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-3.jpg",
+      "nom": "auberge-steinlebach-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1328,
+      "ratio": "3:2",
+      "ratio_valeur": 1.506,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 576567,
+      "transparence": false,
+      "sujet": {
+        "x": 9.1,
+        "y": 10.2,
+        "l": 89.5,
+        "h": 68.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        44
+      ],
+      "cadrage_css": "60% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 51.3,
+        "bruit": 1.28,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8c87494ec9b90cc0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-4.jpg",
+      "nom": "auberge-steinlebach-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 407470,
+      "transparence": false,
+      "sujet": {
+        "x": 22.1,
+        "y": 30.9,
+        "l": 70.6,
+        "h": 48.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        57
+      ],
+      "cadrage_css": "56% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.73,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 35.8,
+        "bruit": 0.63,
+        "compression": 1.62,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fffffffecefeffff",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-5.jpg",
+      "nom": "auberge-steinlebach-5",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 747211,
+      "transparence": false,
+      "sujet": {
+        "x": 29.4,
+        "y": 38.2,
+        "l": 45.6,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        57
+      ],
+      "cadrage_css": "51% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 83.3,
+        "bruit": 1.43,
+        "compression": 1.15,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4c39335cce7edc17",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "vttae-neige.jpg",
+      "nom": "vttae-neige",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 720480,
+      "transparence": false,
+      "sujet": {
+        "x": 49.6,
+        "y": 16.1,
+        "l": 34.2,
+        "h": 65.4,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        67,
+        36
+      ],
+      "cadrage_css": "67% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 68.3,
+        "bruit": 1.38,
+        "compression": 1.15,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f9c3c3233395c071",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "parcours-s-adressent-tous.jpg",
+      "nom": "parcours-s-adressent-tous",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 807382,
+      "transparence": false,
+      "sujet": {
+        "x": 22.9,
+        "y": 24.8,
+        "l": 26.1,
+        "h": 61.3,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        43
+      ],
+      "cadrage_css": "36% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 73.7,
+        "bruit": 1.81,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "79f8f7b8b6e46820",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "raquettes-neige-batons-fournis.jpg",
+      "nom": "raquettes-neige-batons-fournis",
+      "drapeau": "lieu",
+      "largeur": 1280,
+      "hauteur": 852,
+      "ratio": "3:2",
+      "ratio_valeur": 1.502,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 506663,
+      "transparence": false,
+      "sujet": {
+        "x": 67.4,
+        "y": 66,
+        "l": 9.5,
+        "h": 31.6,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        72,
+        75
+      ],
+      "cadrage_css": "72% 75%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 73.4,
+        "bruit": 2.22,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9c0c4c68a8363602",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "venez-tester-mini-golf.jpg",
+      "nom": "venez-tester-mini-golf",
+      "drapeau": "autre",
+      "largeur": 1200,
+      "hauteur": 900,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 282877,
+      "transparence": false,
+      "sujet": {
+        "x": 43,
+        "y": 5.3,
+        "l": 50.7,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        32
+      ],
+      "cadrage_css": "62% 32%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 33.7,
+        "bruit": 1.13,
+        "compression": 1.16,
+        "faible": true,
+        "raisons": [
+          "1200 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e6c7cd1e2f3f72ce",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "parcours-s-adressent-tous-2.jpg",
+      "nom": "parcours-s-adressent-tous-2",
+      "drapeau": "lieu",
+      "largeur": 960,
+      "hauteur": 720,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 87187,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 53.7,
+        "l": 28,
+        "h": 23.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        62
+      ],
+      "cadrage_css": "38% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 44.9,
+        "bruit": 1.12,
+        "compression": 1.35,
+        "faible": true,
+        "raisons": [
+          "960 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "00e0352fdf1f3efa",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "venez-tester-mini-golf-2.jpg",
+      "nom": "venez-tester-mini-golf-2",
+      "drapeau": "autre",
+      "largeur": 680,
+      "hauteur": 452,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 162806,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 42.6,
+        "l": 48.5,
+        "h": 23.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        54
+      ],
+      "cadrage_css": "46% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 57.2,
+        "bruit": 1.83,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "680 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f8387979b9d9b6e6",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "vttae-neige-2.jpg",
+      "nom": "vttae-neige-2",
+      "drapeau": "autre",
+      "largeur": 500,
+      "hauteur": 333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.502,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 84788,
+      "transparence": false,
+      "sujet": {
+        "x": 7.2,
+        "y": 17.3,
+        "l": 32.5,
+        "h": 34.2,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        23,
+        32
+      ],
+      "cadrage_css": "23% 32%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 80.4,
+        "bruit": 2.01,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "500 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f65ae8e6b6b4c48c",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "parcours-s-adressent-tous-3.jpg",
+      "nom": "parcours-s-adressent-tous-3",
+      "drapeau": "lieu",
+      "largeur": 480,
+      "hauteur": 320,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 45830,
+      "transparence": false,
+      "sujet": {
+        "x": 19.9,
+        "y": 26.5,
+        "l": 33,
+        "h": 59.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        52
+      ],
+      "cadrage_css": "39% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 56.8,
+        "bruit": 1.69,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "480 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "7080181e18382e0c",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "raquettes-neige-batons-fournis-2.jpg",
+      "nom": "raquettes-neige-batons-fournis-2",
+      "drapeau": "lieu",
+      "largeur": 413,
+      "hauteur": 309,
+      "ratio": "4:3",
+      "ratio_valeur": 1.337,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 26424,
+      "transparence": false,
+      "sujet": {
+        "x": 0.7,
+        "y": 24.4,
+        "l": 36.8,
+        "h": 74.6,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        38,
+        45
+      ],
+      "cadrage_css": "38% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 31,
+        "bruit": 1.24,
+        "compression": 1.16,
+        "faible": true,
+        "raisons": [
+          "413 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "1f2724b43321a434",
+      "drapeaux": [
+        "lieu",
+        "3 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "ete.jpg",
+      "nom": "ete",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 346958,
+      "transparence": false,
+      "sujet": {
+        "x": 61.8,
+        "y": 28,
+        "l": 14,
+        "h": 17.8,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        69,
+        36
+      ],
+      "cadrage_css": "69% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 26,
+        "bruit": 0.51,
+        "compression": 1.17,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "TRAIL DU · GRAND BALL · 25-26 AVRIL 2026 · UTMB: INDEX · 75k · 62k · 48k · 36k · 31k · 26K · 21k · 429 · INFOS & INSCRIPTIONS · WWW.GRANDBALLON.EU",
+        "blocs": 14,
+        "surface": 11,
+        "details": [
+          {
+            "texte": "TRAIL DU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GRAND BALL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "25-26 AVRIL 2026",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UTMB: INDEX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "75k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "62k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "48k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "36k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "31k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "26K",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "21k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "429",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c4a088c4c2d2c6d6",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "ete-2.jpg",
+      "nom": "ete-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 412053,
+      "transparence": false,
+      "sujet": {
+        "x": 49.6,
+        "y": 10,
+        "l": 21.8,
+        "h": 32.5,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        60,
+        24
+      ],
+      "cadrage_css": "60% 24%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 40.9,
+        "bruit": 0.54,
+        "compression": 1.12,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "TRAIL DU · GRAND BALLON · 11 JUILLET 2026 · UTMB• INDEX · 80k · 60k · 45k · 35k · 25K · 20k · vra · 904 · VAM · 202= · INFOS & INSCRIPTIONS · WWW.GRANDBALLON.EU",
+        "blocs": 16,
+        "surface": 12.4,
+        "details": [
+          {
+            "texte": "TRAIL DU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GRAND BALLON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "11 JUILLET 2026",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UTMB• INDEX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "80k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "60k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "45k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "35k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "25K",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "20k",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vra",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "904",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c0828ccccaced4de",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "hiver.jpg",
+      "nom": "hiver",
+      "drapeau": "autre",
+      "largeur": 1240,
+      "hauteur": 1754,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 375421,
+      "transparence": false,
+      "sujet": {
+        "x": 21.2,
+        "y": 15.1,
+        "l": 71.8,
+        "h": 64.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        43
+      ],
+      "cadrage_css": "46% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 66.8,
+        "bruit": 0.66,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1240 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Mini séjour · Montagne : · Raquettes / Raclette · Tout l'hiver sur réservation de 17h30 à 12h pour groupe de 10 à · 15 pers. · Venez profiter de nos paysages bl",
+        "blocs": 25,
+        "surface": 25.8,
+        "details": [
+          {
+            "texte": "Mini séjour",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Montagne :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Raquettes / Raclette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Tout l'hiver sur réservation de 17h30 à 12h pour groupe de 10 à",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "15 pers.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Venez profiter de nos paysages blancs, lors d'une session en",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "raquettes nocturne. Progression en rando en cas de manque de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "neige.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "124 €",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Raquettes et bâtons fournis",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Niveau débutant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le week-end",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d1455361006e6ceb",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ete-3.jpg",
+      "nom": "ete-3",
+      "drapeau": "autre",
+      "largeur": 1240,
+      "hauteur": 1754,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 362855,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 9.6,
+        "l": 100,
+        "h": 59.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        29
+      ],
+      "cadrage_css": "48% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 80.9,
+        "bruit": 0.61,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "1240 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "STAGE · ORIENTATION · Pour tous groupes de plus de · 8 pers. sur demande ! · Apprenez : · • à vous orienter · • à lire une carte o · à utilisé une boussole o · ",
+        "blocs": 28,
+        "surface": 20.5,
+        "details": [
+          {
+            "texte": "STAGE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ORIENTATION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour tous groupes de plus de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "8 pers. sur demande !",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Apprenez :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• à vous orienter",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• à lire une carte o",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "à utilisé une boussole o",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "à planifier un itinéraire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "initiation GPS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "80 E 10011",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E.decl.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1761397ddb737e49",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "hiver-2.png",
+      "nom": "hiver-2",
+      "drapeau": "autre",
+      "largeur": 1024,
+      "hauteur": 1536,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2676708,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 6.2,
+        "l": 90.6,
+        "h": 53.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        35
+      ],
+      "cadrage_css": "56% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 75.9,
+        "bruit": 1.53,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Séjour · Nouvel An · au Markstein · Quoi de mieux que de terminer cette année · en pleine nature, au cœur des Vosges ? · Nous vous proposons un séjour Nouvel An",
+        "blocs": 32,
+        "surface": 33.8,
+        "details": [
+          {
+            "texte": "Séjour",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nouvel An",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "au Markstein",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Quoi de mieux que de terminer cette année",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "en pleine nature, au cœur des Vosges ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nous vous proposons un séjour Nouvel An, sur 4 jours,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "accompagné d'un guide de montagne diplômé pour vous",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "encadrer, vous pourrez découvrir ou redécouvrir",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nos Hautes Vosges d'Alsace.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Après repas et balades, nous changerons d'année",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ensemble autour d'une soirée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "copieuse et animée",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "050d19394973e9c9",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "hiver-3.png",
+      "nom": "hiver-3",
+      "drapeau": "autre",
+      "largeur": 1024,
+      "hauteur": 1536,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2865150,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 2.9,
+        "l": 51.5,
+        "h": 72.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        32
+      ],
+      "cadrage_css": "54% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 87,
+        "bruit": 2.97,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Sortie nocturne Raquette / Raclette · Venez profiter · de la neige en · vous baladant à votre · rythme avec des chaussures · de randonnée classique. · Tout l'hi",
+        "blocs": 20,
+        "surface": 35.9,
+        "details": [
+          {
+            "texte": "Sortie nocturne Raquette / Raclette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Venez profiter",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de la neige en",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vous baladant à votre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "rythme avec des chaussures",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de randonnée classique.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Tout l'hiver sur réservation en",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "semaine de 17h à 22h pour groupe",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de 10 à 15 pers. à partir de 10 ans.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Accompagnateur en montagne diplômé d'état",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Raquettes et bâtons fournis",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Repas : raclette à volonté",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "ce9c6cd9f2b8faca",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "hiver-4.png",
+      "nom": "hiver-4",
+      "drapeau": "autre",
+      "largeur": 1024,
+      "hauteur": 1536,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2251853,
+      "transparence": false,
+      "sujet": {
+        "x": 46.5,
+        "y": 10.8,
+        "l": 32.6,
+        "h": 30.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        23
+      ],
+      "cadrage_css": "55% 23%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 53.1,
+        "bruit": 1.54,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Sortie nocturre SKI-RAQUETTE · Oubliez · le stress et · la foule. · Venez profiter de la neige · en vous baladant à votre rythme · avec des chaussures de randon",
+        "blocs": 25,
+        "surface": 40.5,
+        "details": [
+          {
+            "texte": "Sortie nocturre SKI-RAQUETTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Oubliez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "le stress et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "la foule.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Venez profiter de la neige",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "en vous baladant à votre rythme",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "avec des chaussures de randonnée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "classique.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Comme en raquette à la monté et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pourquoi pas en glissant à la des-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "cente si vous le souhaitez.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Encadré par des professionnels, par-",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "7c7081a08c786bac",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ete-4.png",
+      "nom": "ete-4",
+      "drapeau": "autre",
+      "largeur": 1024,
+      "hauteur": 1536,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 4215601,
+      "transparence": true,
+      "sujet": {
+        "x": 8.6,
+        "y": 0.8,
+        "l": 61.1,
+        "h": 51,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        26
+      ],
+      "cadrage_css": "41% 26%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 67.9,
+        "bruit": 2.81,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "plaisir de Randonner · Côte vosges · Auberge du Steinlebach · Soirée · BRAME DU · CERF · Samedi soir 26 septembre 2026 · Tarif : · Par personne · - Repas du soi",
+        "blocs": 18,
+        "surface": 20.3,
+        "details": [
+          {
+            "texte": "plaisir de Randonner",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Côte vosges",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Auberge du Steinlebach",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Soirée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BRAME DU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CERF",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Samedi soir 26 septembre 2026",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Tarif :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Par personne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- Repas du soir",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- Présentation de la vie du cerf en salle",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "par un guide nature avec diaporama photo",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "cceceac6f8b8b0e0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "hiver-5.png",
+      "nom": "hiver-5",
+      "drapeau": "autre",
+      "largeur": 1023,
+      "hauteur": 1537,
+      "ratio": "2:3",
+      "ratio_valeur": 0.666,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2545631,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 4.4,
+        "l": 83.8,
+        "h": 76.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        44
+      ],
+      "cadrage_css": "44% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 66.9,
+        "bruit": 1.46,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1023 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Week-end montagne : · Balades en Raquettes · Progression en mode rando en cas de manque de neige · • 23 / 24 janvier 2027 · • 06 / 07 février 2027 · • 06 / 07 m",
+        "blocs": 27,
+        "surface": 30.3,
+        "details": [
+          {
+            "texte": "Week-end montagne :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Balades en Raquettes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Progression en mode rando en cas de manque de neige",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 23 / 24 janvier 2027",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 06 / 07 février 2027",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 06 / 07 mars 2027",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "* Sortie raquettes encadrée par un",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "«Accompagnateur en Montagne»",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Repas du soir YO!",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Nuit",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Petit déjeuner",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Retour station accompagné",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "fe7b79353978dad8",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "hiver-6.png",
+      "nom": "hiver-6",
+      "drapeau": "autre",
+      "largeur": 1024,
+      "hauteur": 1489,
+      "ratio": "0.69",
+      "ratio_valeur": 0.688,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2852339,
+      "transparence": false,
+      "sujet": {
+        "x": 24.5,
+        "y": 16.5,
+        "l": 61,
+        "h": 39.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        37
+      ],
+      "cadrage_css": "50% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 74.7,
+        "bruit": 1.78,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "L'Auberge du STEINLEBACH · au Markstein... · Le 31.12.2026 · Réveillon du · nouvel an · Apéritif · Repas · Nuit · Petit-déjeuner · Animation et · Soirée dansant",
+        "blocs": 17,
+        "surface": 26.1,
+        "details": [
+          {
+            "texte": "L'Auberge du STEINLEBACH",
+            "niveau": "marque"
+          },
+          {
+            "texte": "au Markstein...",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le 31.12.2026",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Réveillon du",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nouvel an",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Apéritif",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Repas",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nuit",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Petit-déjeuner",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Animation et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Soirée dansante",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "190€",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e6abf2e2ebf570e4",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "hiver-7.jpg",
+      "nom": "hiver-7",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 1000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 208173,
+      "transparence": false,
+      "sujet": {
+        "x": 19.4,
+        "y": 42.5,
+        "l": 78.7,
+        "h": 53.5,
+        "source": "corps"
+      },
+      "visages": 7,
+      "cadrage": [
+        56,
+        57
+      ],
+      "cadrage_css": "56% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        }
+      ],
+      "qualite": {
+        "nettete": 47,
+        "bruit": 0.96,
+        "compression": 1.26,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "L'Alsacienne de Raquettes · ‹ème édition · Au Markstein · Dimanche 18 février 2024 - de 9h à 13h",
+        "blocs": 4,
+        "surface": 13.2,
+        "details": [
+          {
+            "texte": "L'Alsacienne de Raquettes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "‹ème édition",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Au Markstein",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Dimanche 18 février 2024 - de 9h à 13h",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "dc74c9950d8dd551",
+      "drapeaux": [
+        "autre",
+        "7 visages",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "ete-5.png",
+      "nom": "ete-5",
+      "drapeau": "autre",
+      "largeur": 668,
+      "hauteur": 942,
+      "ratio": "0.71",
+      "ratio_valeur": 0.709,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 331570,
+      "transparence": true,
+      "sujet": {
+        "x": 9.1,
+        "y": 9.5,
+        "l": 53.1,
+        "h": 72.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        30
+      ],
+      "cadrage_css": "43% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 95.2,
+        "bruit": 0.46,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "668 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Stage TRAIL · Niveau 1 & 2 · Samedi 16 mai 2025 · A la découverte du trail · Cette nouvelle \"discipline montagne\" fait beaucoup d'adeptes. Le profil du massif d",
+        "blocs": 31,
+        "surface": 22.2,
+        "details": [
+          {
+            "texte": "Stage TRAIL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Niveau 1 & 2",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Samedi 16 mai 2025",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A la découverte du trail",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cette nouvelle \"discipline montagne\" fait beaucoup d'adeptes. Le profil du massif des",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vosges est parfaitement adapté à sa pratique. Des parcours diversifiés: sommets, points de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vues, lacs, chaumes, terrains vallonnés ...",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Camp de Base altitude 1140 m",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Auberge du Steinlebach",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Route des crêtes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "68 810 Markstein",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "www.auberge-steinlebach.com",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "6b376723231e4b49",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-6.jpg",
+      "nom": "auberge-steinlebach-6",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 473761,
+      "transparence": false,
+      "sujet": {
+        "x": 9.2,
+        "y": 5.1,
+        "l": 78.7,
+        "h": 86.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        45
+      ],
+      "cadrage_css": "47% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 32.3,
+        "bruit": 1.11,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8566f696ae9e9ce0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-7.jpg",
+      "nom": "auberge-steinlebach-7",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 414533,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 16.2,
+        "l": 35.3,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        35
+      ],
+      "cadrage_css": "51% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 30.9,
+        "bruit": 1,
+        "compression": 1.27,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "68ce929b8e8eece0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-8.jpg",
+      "nom": "auberge-steinlebach-8",
+      "drapeau": "autre",
+      "largeur": 1921,
+      "hauteur": 2000,
+      "ratio": "0.96",
+      "ratio_valeur": 0.961,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 795224,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 55.9,
+        "l": 32.4,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        69
+      ],
+      "cadrage_css": "45% 69%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 47.7,
+        "bruit": 1.23,
+        "compression": 1.36,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "37272c3d1820a9b9",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-9.jpg",
+      "nom": "auberge-steinlebach-9",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 364741,
+      "transparence": false,
+      "sujet": {
+        "x": 0.3,
+        "y": 10.5,
+        "l": 96.3,
+        "h": 79.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        42
+      ],
+      "cadrage_css": "49% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 22.2,
+        "bruit": 0.79,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f3d9961749311182",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-10.jpg",
+      "nom": "auberge-steinlebach-10",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 416476,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 14.7,
+        "l": 39.7,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        34
+      ],
+      "cadrage_css": "46% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 27.3,
+        "bruit": 0.95,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "effe5647232361c1",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-11.jpg",
+      "nom": "auberge-steinlebach-11",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 378102,
+      "transparence": false,
+      "sujet": {
+        "x": 5.4,
+        "y": 6.3,
+        "l": 83.7,
+        "h": 93.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        43
+      ],
+      "cadrage_css": "45% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 23.4,
+        "bruit": 0.7,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b88c447636b498e1",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-12.jpg",
+      "nom": "auberge-steinlebach-12",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 527836,
+      "transparence": false,
+      "sujet": {
+        "x": 0.7,
+        "y": 23.8,
+        "l": 97.7,
+        "h": 64.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        52
+      ],
+      "cadrage_css": "49% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 29.2,
+        "bruit": 0.99,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "61e398496d2e85e3",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-13.jpg",
+      "nom": "auberge-steinlebach-13",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 312015,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 7.4,
+        "l": 35.3,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        30
+      ],
+      "cadrage_css": "48% 30%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 13.3,
+        "bruit": 0.42,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c48e093ecc50d4f6",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-14.jpg",
+      "nom": "auberge-steinlebach-14",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 438825,
+      "transparence": false,
+      "sujet": {
+        "x": 17.4,
+        "y": 20.4,
+        "l": 27.6,
+        "h": 79.6,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        33,
+        44
+      ],
+      "cadrage_css": "33% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 31.3,
+        "bruit": 0.84,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "cfce8fe4ece4c6cc",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-15.jpg",
+      "nom": "auberge-steinlebach-15",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 444523,
+      "transparence": false,
+      "sujet": {
+        "x": 4.8,
+        "y": 10.6,
+        "l": 85.9,
+        "h": 87.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        51
+      ],
+      "cadrage_css": "50% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 28.9,
+        "bruit": 0.92,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "61cd9d8f9a9aa2ec",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-16.jpg",
+      "nom": "auberge-steinlebach-16",
+      "drapeau": "autre",
+      "largeur": 916,
+      "hauteur": 1632,
+      "ratio": "9:16",
+      "ratio_valeur": 0.561,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 549578,
+      "transparence": false,
+      "sujet": {
+        "x": 17,
+        "y": 14.1,
+        "l": 82.8,
+        "h": 60,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        30,
+        41
+      ],
+      "cadrage_css": "30% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 52.3,
+        "bruit": 2.2,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "916 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "68393074366e6879",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-17.jpg",
+      "nom": "auberge-steinlebach-17",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1328,
+      "ratio": "3:2",
+      "ratio_valeur": 1.506,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 406002,
+      "transparence": false,
+      "sujet": {
+        "x": 20.2,
+        "y": 22.4,
+        "l": 31.5,
+        "h": 47.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        42
+      ],
+      "cadrage_css": "44% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 22.4,
+        "bruit": 0.75,
+        "compression": 1.39,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8cddb1313cafb6d9",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-18.jpg",
+      "nom": "auberge-steinlebach-18",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 464419,
+      "transparence": false,
+      "sujet": {
+        "x": 47.1,
+        "y": 41.6,
+        "l": 28.9,
+        "h": 27.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        50
+      ],
+      "cadrage_css": "56% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 30.7,
+        "bruit": 0.97,
+        "compression": 1.35,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "a4c4cc343584a42c",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-19.jpg",
+      "nom": "auberge-steinlebach-19",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 557416,
+      "transparence": false,
+      "sujet": {
+        "x": 0.9,
+        "y": 32.5,
+        "l": 53.5,
+        "h": 66.9,
+        "source": "corps"
+      },
+      "visages": 6,
+      "cadrage": [
+        40,
+        51
+      ],
+      "cadrage_css": "40% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 33.6,
+        "bruit": 0.93,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4ace1a7276b6b939",
+      "drapeaux": [
+        "autre",
+        "6 visages"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-20.jpg",
+      "nom": "auberge-steinlebach-20",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 488835,
+      "transparence": false,
+      "sujet": {
+        "x": 50.1,
+        "y": 61.6,
+        "l": 16,
+        "h": 31.7,
+        "source": "corps"
+      },
+      "visages": 4,
+      "cadrage": [
+        39,
+        59
+      ],
+      "cadrage_css": "39% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 42,
+        "bruit": 0.92,
+        "compression": 1.17,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Bearcat",
+        "blocs": 1,
+        "surface": 0.5,
+        "details": [
+          {
+            "texte": "Bearcat",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "fefeb22a262707b7",
+      "drapeaux": [
+        "autre",
+        "4 visages",
+        "texte décoratif",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-21.jpg",
+      "nom": "auberge-steinlebach-21",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 1280,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 531040,
+      "transparence": false,
+      "sujet": {
+        "x": 57.4,
+        "y": 36.8,
+        "l": 23.5,
+        "h": 17.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        69,
+        46
+      ],
+      "cadrage_css": "69% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 31.8,
+        "bruit": 1.24,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "befeaffacaceecce",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "prochainement.jpg",
+      "nom": "prochainement",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 619036,
+      "transparence": false,
+      "sujet": {
+        "x": 7.7,
+        "y": 20.4,
+        "l": 28.2,
+        "h": 27.8,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        22,
+        32
+      ],
+      "cadrage_css": "22% 32%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 37.2,
+        "bruit": 1.11,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "30191933c78e1e47",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-22.png",
+      "nom": "auberge-steinlebach-22",
+      "drapeau": "autre",
+      "largeur": 1080,
+      "hauteur": 1350,
+      "ratio": "4:5",
+      "ratio_valeur": 0.8,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 75953,
+      "transparence": true,
+      "sujet": {
+        "x": 21.6,
+        "y": 11.5,
+        "l": 57.1,
+        "h": 65.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 45,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Travelers® · Choice · 2022 · Thanks for your support!",
+        "blocs": 4,
+        "surface": 17.7,
+        "details": [
+          {
+            "texte": "Travelers®",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Choice",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2022",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Thanks for your support!",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "cc0f3337178ecc90",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "prochainement-2.jpg",
+      "nom": "prochainement-2",
+      "drapeau": "autre",
+      "largeur": 960,
+      "hauteur": 720,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 145445,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 36.8,
+        "l": 54.4,
+        "h": 33.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        55
+      ],
+      "cadrage_css": "54% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 44.1,
+        "bruit": 1.08,
+        "compression": 1.3,
+        "faible": true,
+        "raisons": [
+          "960 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8981d1c167277dc9",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "team-building.jpg",
+      "nom": "team-building",
+      "drapeau": "portrait",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 457570,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 34.3,
+        "l": 62.7,
+        "h": 49.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        52
+      ],
+      "cadrage_css": "52% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 31.8,
+        "bruit": 1.02,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "ZH 68 · ICtens · 10l0yiden",
+        "blocs": 3,
+        "surface": 0.3,
+        "details": [
+          {
+            "texte": "ZH 68",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ICtens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "10l0yiden",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "a9a9c4c490f1e0c0",
+      "drapeaux": [
+        "portrait",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-23.jpg",
+      "nom": "auberge-steinlebach-23",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 302736,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 26.5,
+        "l": 58.8,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        41
+      ],
+      "cadrage_css": "56% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 12.8,
+        "bruit": 0.48,
+        "compression": 1.5,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "80c6c7d531434100",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-24.jpg",
+      "nom": "auberge-steinlebach-24",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 246881,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 29.4,
+        "l": 41.2,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        53
+      ],
+      "cadrage_css": "43% 53%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 8.5,
+        "bruit": 0.42,
+        "compression": 1.94,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f8fcf8f8f0e2b0c8",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas/haut"
+      ]
+    },
+    {
+      "fichier": "contactez-nous.png",
+      "nom": "contactez-nous",
+      "drapeau": "autre",
+      "largeur": 828,
+      "hauteur": 253,
+      "ratio": "3.27",
+      "ratio_valeur": 3.273,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 6804,
+      "transparence": true,
+      "sujet": {
+        "x": 48.2,
+        "y": 0.3,
+        "l": 51.5,
+        "h": 96.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        72,
+        49
+      ],
+      "cadrage_css": "72% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 32.5,
+        "bruit": 0.03,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "828 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2521232304252121",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-25.png",
+      "nom": "auberge-steinlebach-25",
+      "drapeau": "autre",
+      "largeur": 1200,
+      "hauteur": 1200,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 53683,
+      "transparence": true,
+      "sujet": {
+        "x": 39.7,
+        "y": 27.9,
+        "l": 20.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 36.3,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1200 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "34ba9ea60f8ed433",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-26.webp",
+      "nom": "auberge-steinlebach-26",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 18770,
+      "transparence": false,
+      "sujet": {
+        "x": 29.4,
+        "y": 52.9,
+        "l": 63.2,
+        "h": 17.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        62
+      ],
+      "cadrage_css": "62% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 25.3,
+        "bruit": 0.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "D430 · Lac De La L",
+        "blocs": 2,
+        "surface": 1.8,
+        "details": [
+          {
+            "texte": "D430",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lac De La L",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0c884ea88b863468",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-27.webp",
+      "nom": "auberge-steinlebach-27",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 8550,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 0,
+        "l": 54.4,
+        "h": 79.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        32,
+        33
+      ],
+      "cadrage_css": "32% 33%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 24.4,
+        "bruit": 0.19,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "D27 · onument chiens · traineaux · Klintzk",
+        "blocs": 4,
+        "surface": 4.3,
+        "details": [
+          {
+            "texte": "D27",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "onument chiens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "traineaux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Klintzk",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b23061a4c6f07429",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/haut/bas"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-28.webp",
+      "nom": "auberge-steinlebach-28",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 10840,
+      "transparence": false,
+      "sujet": {
+        "x": 66.2,
+        "y": 23.5,
+        "l": 26.5,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        80,
+        36
+      ],
+      "cadrage_css": "80% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 34.2,
+        "bruit": 0.27,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "D430 · LE MARKST · D430 · D27",
+        "blocs": 4,
+        "surface": 2.5,
+        "details": [
+          {
+            "texte": "D430",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LE MARKST",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D430",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D27",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8a4f19a8e00b1335",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme gauche/bas/haut/droite"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-29.webp",
+      "nom": "auberge-steinlebach-29",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 10998,
+      "transparence": false,
+      "sujet": {
+        "x": 16.2,
+        "y": 30.9,
+        "l": 26.5,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        29,
+        45
+      ],
+      "cadrage_css": "29% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.95,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 37.8,
+        "bruit": 0.26,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "EIN · D430 · Ferme auberge · du Markstein",
+        "blocs": 4,
+        "surface": 5.1,
+        "details": [
+          {
+            "texte": "EIN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D430",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ferme auberge",
+            "niveau": "marque"
+          },
+          {
+            "texte": "du Markstein",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2243982a5c181149",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme bas/droite/haut"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-30.webp",
+      "nom": "auberge-steinlebach-30",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 7254,
+      "transparence": false,
+      "sujet": {
+        "x": 33.1,
+        "y": 18.7,
+        "l": 49.2,
+        "h": 23.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        33
+      ],
+      "cadrage_css": "59% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 13.2,
+        "bruit": 0.19,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "060c182824423109",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-31.webp",
+      "nom": "auberge-steinlebach-31",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 6134,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 26.5,
+        "l": 30.9,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        41
+      ],
+      "cadrage_css": "57% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 7.7,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "113123424240c050",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-32.webp",
+      "nom": "auberge-steinlebach-32",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 8102,
+      "transparence": false,
+      "sujet": {
+        "x": 5.9,
+        "y": 20.6,
+        "l": 50,
+        "h": 64.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        31,
+        53
+      ],
+      "cadrage_css": "31% 53%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 23.6,
+        "bruit": 0.22,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "D27 · D27",
+        "blocs": 2,
+        "surface": 1,
+        "details": [
+          {
+            "texte": "D27",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D27",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "a24b5d4851940a8d",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-33.webp",
+      "nom": "auberge-steinlebach-33",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 18576,
+      "transparence": false,
+      "sujet": {
+        "x": 54.4,
+        "y": 11.8,
+        "l": 19.1,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        28
+      ],
+      "cadrage_css": "63% 28%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 32,
+        "bruit": 0.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "D430 · D430 · auch · D430",
+        "blocs": 4,
+        "surface": 1.6,
+        "details": [
+          {
+            "texte": "D430",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D430",
+            "niveau": "marque"
+          },
+          {
+            "texte": "auch",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D430",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "14062ac969b6cd19",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme gauche/haut/bas/droite"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-34.webp",
+      "nom": "auberge-steinlebach-34",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 7224,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 7.4,
+        "l": 47.1,
+        "h": 58.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        35
+      ],
+      "cadrage_css": "40% 35%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        }
+      ],
+      "qualite": {
+        "nettete": 27.2,
+        "bruit": 0.22,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "D27 · D430 · D27",
+        "blocs": 3,
+        "surface": 0.9,
+        "details": [
+          {
+            "texte": "D27",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D430",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D27",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "8e0c24a46c685888",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme droite/bas/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-35.webp",
+      "nom": "auberge-steinlebach-35",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 31348,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 2.9,
+        "l": 63.2,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        34
+      ],
+      "cadrage_css": "53% 34%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 50.7,
+        "bruit": 0.46,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "D430 · Ferme-auberge · Hahnenbrunnen · Ferme Auberge · Du Salzbach · Refuge de · Hahnenbrunnen",
+        "blocs": 7,
+        "surface": 12.1,
+        "details": [
+          {
+            "texte": "D430",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ferme-auberge",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Hahnenbrunnen",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Ferme Auberge",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Du Salzbach",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Refuge de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Hahnenbrunnen",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "0212e24f0fc8c8e9",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-36.webp",
+      "nom": "auberge-steinlebach-36",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 5726,
+      "transparence": false,
+      "sujet": {
+        "x": 2.9,
+        "y": 54.4,
+        "l": 19.1,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        12,
+        65
+      ],
+      "cadrage_css": "12% 65%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.95,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 10,
+        "bruit": 0.15,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "a845058000404c24",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/haut/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-37.webp",
+      "nom": "auberge-steinlebach-37",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 8156,
+      "transparence": false,
+      "sujet": {
+        "x": 47.1,
+        "y": 33.8,
+        "l": 22.1,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        44
+      ],
+      "cadrage_css": "58% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 12.7,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0602000602050849",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme gauche/haut/bas/droite"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-38.png",
+      "nom": "auberge-steinlebach-38",
+      "drapeau": "autre",
+      "largeur": 500,
+      "hauteur": 500,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 11323,
+      "transparence": true,
+      "sujet": {
+        "x": 24.3,
+        "y": 17.2,
+        "l": 60.1,
+        "h": 66.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        41
+      ],
+      "cadrage_css": "56% 41%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 56.6,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "500 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0943474fcf963749",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "propos-auberge.jpg",
+      "nom": "propos-auberge",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1328,
+      "ratio": "3:2",
+      "ratio_valeur": 1.506,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 554238,
+      "transparence": false,
+      "sujet": {
+        "x": 28.8,
+        "y": 51,
+        "l": 30.5,
+        "h": 10.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        54
+      ],
+      "cadrage_css": "45% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 23.1,
+        "bruit": 1.12,
+        "compression": 1.33,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f8a6a1f8a2f4c884",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-39.png",
+      "nom": "auberge-steinlebach-39",
+      "drapeau": "autre",
+      "largeur": 400,
+      "hauteur": 282,
+      "ratio": "1.42",
+      "ratio_valeur": 1.418,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 10638,
+      "transparence": true,
+      "sujet": {
+        "x": 13.7,
+        "y": 9.6,
+        "l": 76.8,
+        "h": 77.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        51
+      ],
+      "cadrage_css": "48% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 24.9,
+        "bruit": 0.09,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "400 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0223274527373101",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-40.gif",
+      "nom": "auberge-steinlebach-40",
+      "drapeau": "autre",
+      "largeur": 2183,
+      "hauteur": 1466,
+      "ratio": "3:2",
+      "ratio_valeur": 1.489,
+      "orientation": "paysage",
+      "format": "gif",
+      "poids": 58466,
+      "transparence": true,
+      "sujet": {
+        "x": 7.7,
+        "y": 16.2,
+        "l": 72.3,
+        "h": 83.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        60
+      ],
+      "cadrage_css": "46% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 41,
+        "bruit": 0.08,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Ferme Heinrich",
+        "blocs": 1,
+        "surface": 15.1,
+        "details": [
+          {
+            "texte": "Ferme Heinrich",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "36162f2b2b2b6527",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-41.jpg",
+      "nom": "auberge-steinlebach-41",
+      "drapeau": "autre",
+      "largeur": 800,
+      "hauteur": 800,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 130815,
+      "transparence": false,
+      "sujet": {
+        "x": 1.3,
+        "y": 5.5,
+        "l": 94.9,
+        "h": 88.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        }
+      ],
+      "qualite": {
+        "nettete": 58.5,
+        "bruit": 0.58,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "800 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0f1d36169e075133",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-42.png",
+      "nom": "auberge-steinlebach-42",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 600,
+      "ratio": "1.67",
+      "ratio_valeur": 1.667,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 90078,
+      "transparence": false,
+      "sujet": {
+        "x": 7.1,
+        "y": 11.9,
+        "l": 85.2,
+        "h": 71.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        41
+      ],
+      "cadrage_css": "39% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 26.2,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "plaisir de Randonner · Côte vosges",
+        "blocs": 2,
+        "surface": 40.4,
+        "details": [
+          {
+            "texte": "plaisir de Randonner",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Côte vosges",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6467797173321420",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "auberge-steinlebach-43.jpg",
+      "nom": "auberge-steinlebach-43",
+      "drapeau": "autre",
+      "largeur": 500,
+      "hauteur": 233,
+      "ratio": "2.15",
+      "ratio_valeur": 2.146,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 49741,
+      "transparence": false,
+      "sujet": {
+        "x": 23.3,
+        "y": 10.7,
+        "l": 32.5,
+        "h": 46.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        46
+      ],
+      "cadrage_css": "40% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 50.3,
+        "bruit": 0.43,
+        "compression": 0.94,
+        "faible": true,
+        "raisons": [
+          "500 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Markstein Grand-Ballon · HAUTES VOSGES D'ALSACE",
+        "blocs": 2,
+        "surface": 10.5,
+        "details": [
+          {
+            "texte": "Markstein Grand-Ballon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HAUTES VOSGES D'ALSACE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "12933b0b16330700",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    }
+  ]
+}

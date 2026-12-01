@@ -1,0 +1,650 @@
+/* Auberge du Steinlebach : direction « Au-dessus des nuages ».
+   Neige #F6F3EC (fond dominant), sapin #183329 (bandes, appel, pied), rouge balcon #B02A2F (boutons, un mot par titre),
+   encre #1B2420. Fraunces pour les titres, Figtree pour le texte. Le socle (socle.css) donne les règles communes. */
+
+@font-face { font-family: 'Fraunces'; src: url('/assets/polices/fraunces.woff2') format('woff2'); font-weight: 300 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Fraunces'; src: url('/assets/polices/fraunces-italique.woff2') format('woff2'); font-weight: 300 900; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Figtree'; src: url('/assets/polices/figtree-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Figtree'; src: url('/assets/polices/figtree-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Figtree'; src: url('/assets/polices/figtree-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+/* Espaces fines insécables (typographie française) : absentes de Fraunces et de Figtree, prises dans une police système. */
+@font-face { font-family: 'Espaces'; src: local('Arial'), local('Helvetica'), local('Liberation Sans'), local('DejaVu Sans'); unicode-range: U+2009, U+202F, U+2011; }
+/* Polices de secours ajustées : le texte ne saute pas à l'arrivée des vraies polices. */
+@font-face { font-family: 'Fraunces secours'; src: local('Times New Roman'), local('Times'), local('Liberation Serif'); size-adjust: 92.5%; ascent-override: 98%; descent-override: 26%; line-gap-override: 0%; }
+@font-face { font-family: 'Figtree secours'; src: local('Arial'), local('Helvetica'), local('Liberation Sans'); size-adjust: 96%; ascent-override: 98%; descent-override: 26%; line-gap-override: 0%; }
+
+:root {
+  --neige: #F6F3EC; --sapin: #183329; --sapin-2: #22443A; --accent: #B02A2F; --encre: #1B2420;
+  --accent-sur-sapin: #F2A9A1; --neige-sur-sapin: #F6F3EC;
+  --carte: #FFFFFF;
+  --police-titres: 'Espaces', 'Fraunces', 'Fraunces secours', serif;
+  --police-texte: 'Espaces', 'Figtree', 'Figtree secours', Arial, sans-serif;
+  --texte-doux: #4A5450;
+  --ligne: color-mix(in srgb, var(--texte) 16%, var(--fond));
+  --rayon: 18px;
+  --ombre: 0 22px 44px -28px rgba(24, 51, 41, .45);
+  --espace: clamp(72px, 10vw, 140px);
+}
+
+body { font-size: clamp(1rem, .97rem + .18vw, 1.125rem); }
+h1, h2, h3 { font-family: var(--police-titres); font-weight: 620; letter-spacing: -.012em; font-optical-sizing: auto; }
+h1 em, h2 em, h3 em { font-style: italic; font-weight: 480; color: var(--accent); }
+h2 { font-size: clamp(2.1rem, 1.5rem + 3vw, 4.2rem); line-height: 1.04; }
+h3 { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.6rem); line-height: 1.15; }
+.surtitre { margin: 0 0 .9rem; font-weight: 700; font-size: .95rem; color: var(--accent); }
+.petit { font-size: .95rem; color: var(--texte-doux); }
+.actions, .ouv-actions, .table-actions, .appel-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.bouton { box-shadow: 0 10px 24px -14px rgba(176, 42, 47, .9); }
+.bouton--contour { box-shadow: inset 0 0 0 2px currentColor; }
+.bouton--clair { background: var(--neige); color: var(--sapin); box-shadow: none; }
+.bouton:hover { filter: brightness(1.06); }
+.lien-fleche { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: none; color: var(--accent); }
+.lien-fleche::after { content: '→'; margin-left: .45em; transition: transform .3s var(--courbe); }
+.lien-fleche:hover::after { transform: translateX(4px); }
+.media { border-radius: var(--rayon); }
+.liste-coches { list-style: none; padding: 0; margin: 0 0 1.4em; display: grid; gap: .55em; }
+.liste-coches li { position: relative; padding-left: 1.7em; }
+.liste-coches li::before { content: ''; position: absolute; left: 0; top: .3em; width: 1.1em; height: 1.1em; border-radius: 50%; background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.4l2.6 2.6L12 5.6' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 78% no-repeat; }
+.encart { padding: 14px 18px; border-radius: 14px; background: var(--carte); box-shadow: var(--ombre); font-weight: 600; }
+
+/* Saisons : html[data-saison] posé avant le premier affichage (gabarit commun). Sans JavaScript, les deux saisons
+   restent lisibles, sauf la photo d'ouverture (hiver). */
+html[data-saison="ete"] .saison-hiver, html[data-saison="hiver"] .saison-ete { display: none !important; }
+html:not([data-saison]) .ouv-photo .saison-ete { display: none; }
+
+/* En-tête : logo du client, nom, liens, bouton. */
+[data-entete] { background: var(--neige); }
+.entete-logo img { width: auto; height: 46px; }
+.entete-logo span { font-family: var(--police-titres); font-weight: 620; font-size: 1.12rem; letter-spacing: -.01em; }
+[data-nav] a { font-weight: 600; font-size: .98rem; }
+[data-nav] a[aria-current] { color: var(--accent); }
+[data-menu-bouton] { background: var(--sapin); }
+@media (max-width: 420px) { .entete-logo span { font-size: 1rem; } }
+@media (max-width: 359px) { .entete-logo span { display: none; } }
+.menu-actions .bouton { width: 100%; max-width: 420px; }
+.menu-regle { color: var(--texte-doux); max-width: 32em; }
+
+/* Intro : panneau neige, le médaillon au centre, puis il glisse jusqu'à l'ouverture (versObjet). */
+.ouverture-panneau { gap: 14px; color: var(--sapin); padding: var(--gouttiere); }
+.ouverture-medaillon { display: grid; place-items: center; width: 150px; height: 150px; border-radius: 50%; background: #fff; box-shadow: 0 18px 40px -22px rgba(24, 51, 41, .6); }
+.ouverture-medaillon img { width: 78%; height: auto; }
+.ouverture-nom { margin: 8px 0 0; font-family: var(--police-titres); font-weight: 620; font-size: clamp(1.8rem, 4.6vw, 3.4rem); line-height: 1.05; }
+.ouverture-ligne { margin: 0; font-weight: 600; color: var(--accent); }
+
+/* Voile : sapin, médaillon et nom de la page. */
+.voile-medaillon { display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%; background: #fff; }
+.voile-medaillon img { width: 78%; height: auto; }
+.voile-contenu img { width: 78%; height: auto; }
+[data-voile-libelle] { font-weight: 620; }
+
+/* Médaillon : disque blanc et anneau de texte qui tourne (boucle arrêtée hors de l'écran). */
+.medaillon { position: relative; width: var(--m, 150px); height: var(--m, 150px); border-radius: 50%; overflow: clip; flex: none; }
+.medaillon-anneau { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--sapin); font: 700 15.5px var(--police-texte); letter-spacing: .14em; }
+.medaillon-disque { position: absolute; inset: 15%; display: grid; place-items: center; border-radius: 50%; background: #fff; box-shadow: 0 14px 30px -18px rgba(24, 51, 41, .7); }
+.medaillon-disque img { width: 80%; height: auto; }
+
+/* ——— Ouverture de l'accueil : la photo de la saison, la mer de nuages, le titre posé dans les nuages. ——— */
+.ouv { position: relative; padding: 0; overflow: clip; background: var(--neige); justify-content: flex-end; min-height: 100svh; }
+.ouv-photo { position: absolute; inset: 0 0 auto; height: 70%; }
+.ouv-photo > div, .ouv-media { position: absolute; inset: 0; border-radius: 0; }
+.ouv-media img { object-position: var(--cadrage); }
+.neige { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+html[data-saison="ete"] .neige { display: none; }
+.nuages { position: absolute; left: -20%; right: -20%; top: 38%; height: 52%; pointer-events: none; }
+.nuages::after { content: ''; position: absolute; inset: 52% 0 -2px; background: linear-gradient(180deg, rgba(246, 243, 236, 0), var(--neige) 55%); }
+.banc-couche { position: absolute; left: 0; width: 100%; will-change: transform; }
+.banc { display: block; width: 100%; height: auto; max-width: none; will-change: transform; }
+.banc-couche--fond { top: -6%; opacity: .78; }
+.banc-couche--milieu { top: 14%; opacity: .92; }
+.banc-couche--avant { top: 34%; }
+.medaillon--ouv { transform: translate3d(0, var(--m-dy, 0px), 0); position: absolute; z-index: 3; right: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); top: calc(70% - 120px); --m: clamp(118px, 13vw, 176px); }
+.ouv-contenu { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr); gap: clamp(20px, 4vw, 64px); align-items: end; padding-bottom: calc(var(--barres-h) + clamp(28px, 5vh, 56px)); }
+.ouv-titre { font-size: clamp(2.7rem, min(7vw, 11.5vh), 7.2rem); line-height: .98; margin: 0; letter-spacing: -.02em; }
+.ligne-masque { display: block; clip-path: inset(-.45em -.6em -.22em -.6em); }
+.ouv-ligne { display: block; }
+.ouv-texte { font-size: clamp(1.05rem, 1rem + .3vw, 1.25rem); max-width: 30em; }
+.ouv-info { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 14px 0 0; font-weight: 600; font-size: .98rem; }
+.pastille-saison { width: 10px; height: 10px; border-radius: 50%; background: #2F7D4F; box-shadow: 0 0 0 4px rgba(47, 125, 79, .18); }
+.lien-saison { min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: .22em; }
+.ouv-fermeture { margin: 6px 0 0; font-weight: 700; color: var(--accent); }
+/* États de départ de l'intro et de l'arrivée sous le voile (posés avant le premier affichage). */
+html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .ouv-ligne { transform: translate3d(0, 135%, 0); }
+html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .ouv-anime { opacity: 0; transform: translate3d(0, 18px, 0); }
+html.js:not(.secours)[data-arrivee="intro"] .banc--fond { transform: translate3d(-6%, -38%, 0) scale(1.25); }
+html.js:not(.secours)[data-arrivee="intro"] .banc--milieu { transform: translate3d(8%, -46%, 0) scale(1.3); }
+html.js:not(.secours)[data-arrivee="intro"] .banc--avant { transform: translate3d(0, -40%, 0) scale(1.3); }
+
+@media (max-width: 760px) {
+  .ouv { justify-content: flex-start; }
+  .ouv-photo { position: relative; flex: none; height: 40svh; }
+  .nuages { top: calc(40svh * .48); height: 26svh; left: -70%; right: -70%; }
+  .ouv-contenu { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: -6svh; padding-top: 0; }
+  .medaillon--ouv { top: calc(40svh - 150px); right: 14px; --m: 100px; }
+  .ouv-titre { font-size: clamp(2.5rem, 12vw, 3.6rem); }
+  .ouv-texte { font-size: 1rem; margin-bottom: .6em; }
+  .ouv-actions { gap: 8px; }
+  .ouv-info { margin-top: 8px; font-size: .94rem; }
+  .ouv-actions .bouton { flex: 1 1 auto; }
+  .masque-etroit { display: none; }
+}
+@media (max-width: 760px) and (max-height: 700px) { .ouv-texte, .ouv .surtitre { display: none; } .ouv-photo { height: 38svh; } .nuages { top: calc(38svh * .5); } .medaillon--ouv { top: calc(38svh - 92px); --m: 86px; } }
+@media (max-height: 820px) and (min-width: 761px) { .ouv-titre { font-size: clamp(2.6rem, min(6.2vw, 11vh), 6rem); } .ouv-photo { height: 66%; } .medaillon--ouv { top: calc(66% - 110px); --m: 132px; } }
+@media (max-height: 500px) and (min-width: 561px) {
+  .ouv-photo { height: 100%; }
+  .nuages { top: 30%; height: 70%; }
+  .ouv-contenu { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-bottom: calc(var(--barres-h) + 14px); }
+  .ouv-titre { font-size: clamp(2rem, 9.5vh, 3rem); }
+  .medaillon--ouv { top: calc(var(--entete-h) + 10px); --m: 86px; }
+  .ouv-actions .bouton { min-height: 44px; padding-block: .5em; }
+  .ouv-info { margin-top: 6px; }
+}
+html:not(.js) .ouv { min-height: calc(100svh - 120px); }
+
+/* ——— L'auberge ——— */
+.lieu { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); align-items: center; padding-block: var(--espace) calc(var(--espace) * .6); }
+.lieu-texte p:not(.surtitre) { max-width: 34em; }
+.lieu-images { position: relative; padding: 0 0 12% 0; }
+.lieu-chalet { aspect-ratio: 4 / 5; width: 78%; margin-left: auto; box-shadow: var(--ombre); }
+.lieu-coucher { position: absolute; left: 0; bottom: 0; width: 46%; aspect-ratio: 4 / 3; box-shadow: var(--ombre); border: 6px solid var(--neige); }
+.chiffres { list-style: none; margin: 0; padding: 0; font-variant-numeric: tabular-nums; }
+.chiffre { display: block; font-family: var(--police-titres); font-weight: 560; font-size: clamp(2.6rem, 2rem + 3vw, 4.6rem); line-height: 1; color: var(--sapin); letter-spacing: -.02em; }
+.lieu-chiffres { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; padding-top: clamp(24px, 4vw, 48px); border-top: 1px solid var(--ligne); }
+.lieu-chiffres span, .groupes-chiffres span { display: block; margin-top: .4em; color: var(--texte-doux); font-weight: 600; font-size: .98rem; max-width: 14em; }
+@media (max-width: 760px) {
+  .lieu { grid-template-columns: minmax(0, 1fr); }
+  .lieu-chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .masque-etroit-p { display: none; }
+}
+
+/* ——— La table : rangée d'assiettes rondes qui glisse au défilement. ——— */
+.table-accueil { padding-block: calc(var(--espace) * .6) var(--espace); overflow: clip; }
+.table-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 6vw, 96px); align-items: end; margin-bottom: clamp(28px, 4vw, 56px); }
+.table-marcaire { padding-left: 16px; border-left: 3px solid var(--accent); font-weight: 600; }
+.assiettes { overflow: clip; padding-block: 10px 24px; }
+.assiettes-rang { display: flex; gap: clamp(14px, 2vw, 28px); list-style: none; margin: 0; padding: 0 var(--gouttiere); width: max-content; will-change: transform; }
+.assiette { position: relative; flex: none; width: clamp(180px, 22vw, 320px); }
+.assiette-media { border-radius: 50%; aspect-ratio: 1; box-shadow: 0 26px 40px -28px rgba(24, 51, 41, .8), 0 0 0 8px #fff; }
+.assiette-nom { display: block; margin-top: 14px; text-align: center; font-weight: 700; font-size: .98rem; }
+.table-pied { display: grid; gap: 4px; margin-top: clamp(20px, 3vw, 40px); }
+.table-voisins { font-size: 1.05rem; }
+@media (max-width: 760px) {
+  .table-tete { grid-template-columns: minmax(0, 1fr); }
+  .assiette { width: 46vw; }
+}
+
+/* ——— Bandes vert sapin ——— */
+.bande-sapin { background: var(--sapin); color: var(--neige-sur-sapin); --texte: #F6F3EC; --fond: #183329; --ligne: rgba(246, 243, 236, .2); --texte-doux: #C9D3CE; }
+.bande-sapin h2 em, .bande-sapin h3 em { color: var(--accent-sur-sapin); }
+.bande-sapin .surtitre { color: var(--accent-sur-sapin); }
+.bande-sapin .bouton:not(.bouton--clair) { background: var(--accent); color: #fff; }
+
+/* ——— Séjours de l'accueil ——— */
+.sejours-accueil { padding-block: var(--espace); }
+.sejours-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 6vw, 96px); align-items: end; margin-bottom: clamp(28px, 4vw, 56px); }
+.compte-rebours { display: inline-flex; flex-wrap: wrap; gap: 4px 8px; padding: 10px 16px; border-radius: 999px; background: rgba(246, 243, 236, .1); font-weight: 600; }
+.compte-libelle { color: var(--accent-sur-sapin); font-weight: 700; }
+.sejours-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
+.sejours-lien { margin-top: clamp(28px, 4vw, 48px); }
+@media (max-width: 960px) { .sejours-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .sejours-tete { grid-template-columns: minmax(0, 1fr); } .sejours-grille { grid-template-columns: minmax(0, 1fr); } }
+
+/* Carte d'une date ou d'une sortie : prix toujours visible au recto. */
+.carte-sejour { position: relative; display: flex; flex-direction: column; border-radius: var(--rayon); background: var(--carte); color: var(--encre); box-shadow: var(--ombre); overflow: hidden; --texte: #1B2420; --texte-doux: #4A5450; }
+.carte-sejour[hidden] { display: none !important; }
+.carte-sejour-media { border-radius: 0; }
+.carte-sejour-date { display: grid; place-content: center; justify-items: center; aspect-ratio: 4 / 3; background: linear-gradient(160deg, #E9EEF0, #F6F3EC); color: var(--sapin); }
+.carte-sejour-date span { font-family: var(--police-titres); font-size: clamp(3.6rem, 6vw, 5.6rem); font-weight: 560; line-height: 1.15; }
+.carte-sejour-date small { display: block; margin-top: .5em; font-weight: 700; font-size: 1.05rem; line-height: 1.3; color: var(--accent); }
+.carte-sejour-corps { display: grid; gap: 6px; padding: 20px 22px 18px; flex: 1; align-content: start; }
+.carte-sejour-quand { margin: 0; font-weight: 600; font-size: .95rem; color: var(--texte-doux); }
+.carte-sejour h3 { margin: 0; }
+.carte-sejour-prix { margin: 4px 0 0; color: var(--texte-doux); }
+.carte-sejour-prix strong { font-family: var(--police-titres); font-size: 1.9rem; font-weight: 600; color: var(--accent); margin-right: .15em; }
+.carte-sejour-lien { margin: 0; }
+
+/* ——— Dormir ——— */
+.dormir-accueil { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); align-items: center; padding-block: var(--espace); }
+.dormir-images { position: relative; padding-bottom: 18%; }
+.dormir-a { width: 86%; box-shadow: var(--ombre); }
+.dormir-b { position: absolute; right: 0; bottom: 0; width: 54%; box-shadow: var(--ombre); border: 6px solid var(--neige); }
+@media (max-width: 760px) { .dormir-accueil { grid-template-columns: minmax(0, 1fr); } .dormir-images { order: 2; } }
+
+/* ——— Groupes ——— */
+.groupes-accueil { padding-block: calc(var(--espace) * .4) var(--espace); }
+.groupes-grille { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
+.groupes-chiffres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 8px 0 26px; }
+.groupes-chiffres .chiffre { color: var(--accent); }
+.groupes-occasions { font-weight: 600; color: var(--texte-doux); }
+.groupes-images { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px; align-items: end; }
+.groupes-barbecue { margin-bottom: 18%; }
+@media (max-width: 760px) { .groupes-grille { grid-template-columns: minmax(0, 1fr); } .groupes-chiffres { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; } .groupes-chiffres span { font-size: .9rem; } }
+
+/* ——— Autour de l'auberge : rangée qui défile au doigt, onglets de saison. ——— */
+.autour { padding-block: var(--espace); background: #EDE9DF; }
+.autour-tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: clamp(24px, 3vw, 40px); }
+.autour-tete h2 { margin: 0; }
+.onglets-saison { display: inline-flex; padding: 5px; border-radius: 999px; background: var(--carte); box-shadow: var(--ombre); }
+.onglet-saison { min-height: 44px; min-width: 88px; padding: 0 20px; border: 0; border-radius: 999px; background: transparent; font-weight: 700; color: var(--sapin); }
+html[data-saison="hiver"] [data-choisir-saison="hiver"], html[data-saison="ete"] [data-choisir-saison="ete"] { background: var(--sapin); color: var(--neige); }
+.activites-rail { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gouttiere); scrollbar-width: thin; }
+.activites { display: flex; gap: clamp(14px, 2vw, 24px); list-style: none; margin: 0; padding: 6px var(--gouttiere) 20px; width: max-content; }
+.activite { position: relative; flex: 0 0 clamp(240px, 24vw, 320px); scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px; padding: 12px 12px 20px; border-radius: calc(var(--rayon) + 6px); background: var(--carte); box-shadow: var(--ombre); }
+.activite-media { aspect-ratio: 4 / 5; margin-bottom: 8px; }
+.activite-chiffre { display: grid; place-items: center; aspect-ratio: 4 / 5; margin-bottom: 8px; border-radius: var(--rayon); background: var(--sapin); color: var(--neige); text-align: center; padding: 16px; }
+.activite-chiffre span { font-family: var(--police-titres); font-weight: 560; font-size: clamp(1.9rem, 2.6vw, 2.6rem); line-height: 1.02; }
+.activite:nth-child(3n) .activite-chiffre { background: var(--accent); }
+.activite h3, .activite p { margin: 0; padding-inline: 8px; }
+.activite-cle { font-weight: 700; color: var(--accent); }
+.activite p:last-child { color: var(--texte-doux); font-size: .97rem; }
+.glisser { margin-top: 4px; font-weight: 600; color: var(--texte-doux); }
+@media (hover: hover) and (pointer: fine) { .glisser { display: none; } }
+
+/* ——— Venir ——— */
+.venir-accueil { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 6vw, 96px); align-items: center; padding-block: var(--espace); }
+@media (max-width: 760px) { .venir-accueil { grid-template-columns: minmax(0, 1fr); } }
+
+/* Plan schématique de l'accès. */
+.plan { overflow: clip; margin: 0; padding: clamp(10px, 2vw, 20px); border-radius: calc(var(--rayon) + 6px); background: var(--carte); box-shadow: var(--ombre); }
+.plan svg { width: 100%; height: auto; overflow: visible; font-family: var(--police-texte); }
+.plan-courbes { stroke: #DCE3DE; }
+.plan-route { stroke: #9AA6A0; stroke-width: 5; stroke-linecap: round; }
+.plan-route--ballon { stroke-dasharray: 2 0; }
+.plan-gr { stroke: var(--accent); stroke-width: 5; stroke-linecap: butt; }
+.plan-gr--blanc { stroke: #fff; stroke-width: 5; stroke-dasharray: 14 14; }
+.plan-chemin { stroke: var(--sapin); stroke-width: 4.5; stroke-linecap: round; stroke-dasharray: 2 10; }
+.plan-station circle { fill: var(--sapin); }
+.plan-auberge circle { fill: #fff; stroke: var(--accent); stroke-width: 4; }
+.plan-auberge .plan-auberge-coeur { fill: var(--accent); stroke: none; }
+.plan text { font-size: 19px; font-weight: 700; fill: var(--encre); paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
+.plan .plan-sous { font-size: 16px; font-weight: 600; fill: var(--texte-doux); }
+.plan-etiquette { font-size: 16px !important; font-weight: 600 !important; fill: #4A5450 !important; }
+.plan-etiquette--gr { fill: var(--accent) !important; font-weight: 800 !important; }
+.plan-etiquette--chemin { fill: var(--sapin) !important; font-style: italic; }
+.plan-marcheur { fill: var(--accent); stroke: #fff; stroke-width: 3; }
+.plan figcaption { margin-top: 6px; font-size: .9rem; color: var(--texte-doux); text-align: right; }
+
+/* ——— Appel final : la mer de nuages au lever du soleil. ——— */
+.appel { position: relative; display: grid; align-items: start; min-height: clamp(560px, 92svh, 900px); background-color: var(--neige); overflow: clip; }
+.appel-media { position: absolute; inset: 0; border-radius: 0; }
+.appel-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(246, 243, 236, .96) 0%, rgba(246, 243, 236, .82) 34%, rgba(246, 243, 236, 0) 62%); pointer-events: none; }
+.appel-contenu { position: relative; z-index: 2; display: grid; justify-items: center; text-align: center; padding-block: clamp(56px, 9vw, 110px) 0; }
+.appel-contenu h2 { max-width: 15em; }
+.appel-contenu p { max-width: 36em; }
+.appel-actions { justify-content: center; }
+.medaillon--appel { --m: 120px; margin-bottom: 18px; }
+@media (max-width: 760px) { .appel { min-height: 640px; } .appel-actions .bouton { width: 100%; } }
+
+/* ——— Pied de page ——— */
+.pied { background: var(--sapin); color: var(--neige); border: 0; --texte: #F6F3EC; --fond: #183329; --texte-doux: #C9D3CE; --ligne: rgba(246, 243, 236, .18); }
+.pied a { color: var(--neige); }
+.pied-grille { grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); }
+.pied-marque img { width: 120px; height: auto; margin-bottom: 12px; }
+.pied-titre { font-family: var(--police-titres); font-weight: 600; font-size: 1.2rem; margin-bottom: .4em; }
+.pied-regle, .pied-petit { color: var(--texte-doux); font-size: .95rem; }
+.pied-email { user-select: all; overflow-wrap: anywhere; }
+.pied-soutien { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 36px; padding: 16px 20px; border-radius: 14px; background: #fff; color: var(--encre); width: fit-content; max-width: calc(100% - 2 * var(--gouttiere)); margin-inline: max(var(--gouttiere), calc((100% - var(--largeur)) / 2)); }
+.pied-soutien img { height: 44px; width: auto; }
+.pied-soutien p { margin: 0; font-weight: 600; font-size: .95rem; }
+.pied-bas { border-top: 1px solid var(--ligne); padding-top: 18px; }
+@media (max-width: 900px) { .pied-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .pied-grille { grid-template-columns: minmax(0, 1fr); } }
+
+/* Barre fixe du téléphone. */
+[data-barre-fixe] { background: var(--neige); }
+[data-barre-fixe] .bouton--contour { color: var(--sapin); }
+
+/* ——— Pages intérieures : même système, une ouverture propre à chaque page ——— */
+.ouv-page { position: relative; padding-top: calc(var(--entete-h) + clamp(24px, 4vw, 56px)); padding-bottom: clamp(40px, 6vw, 80px); overflow: clip; }
+.ouv-page-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: center; min-height: calc(100svh - var(--entete-h) - 120px); }
+.ouv-page .ouv-titre { font-size: clamp(2.6rem, min(6vw, 10vh), 6rem); margin-bottom: .3em; }
+.ouv-page .ouv-texte { max-width: 32em; }
+@media (max-width: 760px) {
+  .ouv-page-grille { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 28px; }
+  .ouv-page .ouv-titre { font-size: clamp(2.4rem, 11vw, 3.4rem); }
+}
+@media (max-height: 820px) and (min-width: 761px) { .ouv-page .ouv-titre { font-size: clamp(2.4rem, min(5.4vw, 9.5vh), 5rem); } .ouv-page-grille { min-height: calc(100svh - var(--entete-h) - 80px); } }
+@media (max-height: 500px) and (min-width: 561px) {
+  .ouv-page { padding-top: calc(var(--entete-h) + 12px); padding-bottom: calc(var(--barres-h) + 12px); }
+  .ouv-page-grille { min-height: 0; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+  .ouv-page .ouv-titre { font-size: clamp(1.9rem, 10vh, 2.8rem); }
+  .ouv-page .ouv-actions .bouton { min-height: 44px; padding-block: .5em; }
+}
+
+/* La table : éventail de trois assiettes. */
+.eventail { position: relative; aspect-ratio: 1 / .9; width: 100%; max-width: 640px; justify-self: center; }
+.eventail-assiette { position: absolute; width: 56%; aspect-ratio: 1; border-radius: 50%; box-shadow: 0 30px 50px -30px rgba(24, 51, 41, .8), 0 0 0 10px #fff; }
+.eventail-assiette--1 { left: 22%; top: 2%; z-index: 3; }
+.eventail-assiette--2 { left: 0; top: 34%; z-index: 2; }
+.eventail-assiette--3 { right: 0; top: 30%; z-index: 1; }
+@media (max-width: 760px) { .eventail { max-width: 420px; aspect-ratio: 1 / .78; } .eventail-assiette { width: 52%; } }
+@media (max-height: 500px) and (min-width: 561px) { .eventail { max-width: 300px; } }
+.table-cuisine { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 80px); align-items: start; padding-block: var(--espace) calc(var(--espace) * .6); }
+.table-galerie { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.table-galerie li span { display: block; margin-top: 8px; font-weight: 700; font-size: .95rem; }
+.table-galerie-media { border-radius: 50%; box-shadow: 0 0 0 6px #fff, var(--ombre); }
+.table-galerie-note { grid-column: 2; }
+.table-marcaire-bande { padding-block: var(--espace); }
+.table-marcaire-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.table-voisins-section { padding-block: var(--espace) calc(var(--espace) * .5); }
+.table-voisins-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 32px; }
+.voisins { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+.voisin { padding: 26px 24px; border-radius: var(--rayon); background: var(--carte); box-shadow: var(--ombre); }
+.voisin-icone { display: block; width: 120px; margin-bottom: 14px; color: var(--accent); }
+.voisin-icone svg { width: 100%; height: auto; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.voisin h3 { margin-bottom: .3em; }
+.voisin p { margin: 0; color: var(--texte-doux); }
+.table-salles { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 80px); align-items: center; padding-block: calc(var(--espace) * .6) var(--espace); }
+.table-salles-media { max-width: 460px; justify-self: end; width: 100%; }
+.table-salles h2 em { font-variant-numeric: tabular-nums; }
+.media-legende { position: absolute; left: 10px; bottom: 10px; right: 10px; padding: 8px 12px; border-radius: 10px; background: rgba(24, 51, 41, .88); color: #fff; font-size: .92rem; font-weight: 600; }
+@media (max-width: 760px) {
+  .table-cuisine, .table-marcaire-grille, .table-voisins-tete, .table-salles { grid-template-columns: minmax(0, 1fr); }
+  .table-galerie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .table-galerie-note { grid-column: auto; }
+  .voisins { grid-template-columns: minmax(0, 1fr); }
+  .table-salles-media { justify-self: stretch; }
+}
+
+/* Dormir : la fenêtre et ses volets verts. */
+.fenetre { position: relative; aspect-ratio: 16 / 11; width: 100%; border-radius: var(--rayon); overflow: hidden; box-shadow: var(--ombre); perspective: 1600px; background: #2E5E3E; }
+.fenetre-media { position: absolute; inset: 0; border-radius: 0; }
+.volet { position: absolute; top: 0; bottom: 0; width: 50%; z-index: 2; background:
+  repeating-linear-gradient(180deg, #2F7A47 0 22px, #24633A 22px 26px), #2F7A47; box-shadow: inset 0 0 0 10px #24633A; }
+.volet--g { left: 0; transform-origin: 0 50%; }
+.volet--d { right: 0; transform-origin: 100% 50%; }
+html:not(.js) .volet, html.secours .volet, html[data-arrivee="retour"] .volet { display: none; }
+@media (max-width: 760px) { .fenetre { aspect-ratio: 4 / 5; } }
+@media (max-height: 500px) and (min-width: 561px) { .fenetre { aspect-ratio: 16 / 9; } }
+.dormir-chambres { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; padding-block: var(--espace) calc(var(--espace) * .6); }
+.dormir-chambres-images { position: relative; padding-bottom: 20%; }
+.dc-a { width: 84%; box-shadow: var(--ombre); }
+.dc-b { position: absolute; right: 0; bottom: 0; width: 52%; box-shadow: var(--ombre); border: 6px solid var(--neige); }
+.dormir-h2-2 { margin-top: 1.2em; }
+.dormir-dortoir { padding-block: calc(var(--espace) * .4) var(--espace); }
+.dormir-dortoir-grille { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.sac { padding: clamp(24px, 3vw, 40px); border-radius: var(--rayon); background: var(--carte); box-shadow: var(--ombre); }
+.dormir-equestre { padding-block: var(--espace); }
+.dormir-equestre-grille { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.dormir-equestre-media { max-width: 480px; justify-self: end; width: 100%; }
+.badge-label { display: inline-flex; align-items: center; gap: 12px; padding: 10px 18px 10px 10px; border-radius: 999px; background: rgba(246, 243, 236, .1); font-weight: 600; }
+.badge-label strong { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--neige); color: var(--sapin); font-family: var(--police-titres); font-size: 1.3rem; }
+.dormir-classes { padding-block: var(--espace) calc(var(--espace) * .5); }
+.cartes-deux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+.carte-info { padding: clamp(22px, 3vw, 36px); border-radius: var(--rayon); background: var(--carte); box-shadow: var(--ombre); }
+.carte-info h3 { margin-bottom: .4em; }
+.carte-info p:last-child { margin-bottom: 0; }
+.carte-info--accent { background: var(--accent); color: #fff; --texte-doux: #fff; }
+.lien-fleche--clair { color: #fff; }
+.dormir-reserver { padding-block: calc(var(--espace) * .4) var(--espace); }
+.dormir-reserver-carte { padding: clamp(28px, 4vw, 56px); border-radius: calc(var(--rayon) + 8px); background: var(--carte); box-shadow: var(--ombre); }
+.etapes { list-style: none; counter-reset: e; margin: 0 0 28px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px; }
+.etapes li { counter-increment: e; position: relative; padding-left: 3.2em; min-height: 2.6em; }
+.etapes li::before { content: counter(e); position: absolute; left: 0; top: -.1em; display: grid; place-items: center; width: 2.3em; height: 2.3em; border-radius: 50%; background: var(--sapin); color: var(--neige); font-family: var(--police-titres); font-weight: 600; }
+@media (max-width: 760px) {
+  .dormir-chambres, .dormir-dortoir-grille, .dormir-equestre-grille { grid-template-columns: minmax(0, 1fr); }
+  .dormir-chambres-images { order: 2; }
+  .cartes-deux, .etapes { grid-template-columns: minmax(0, 1fr); }
+  .dormir-equestre-media { justify-self: stretch; }
+}
+
+/* Séjours : la prochaine date en très grand sur la sortie à la frontale. */
+.ouv-sejours { min-height: 100svh; display: flex; align-items: flex-end; background-color: #13213A; color: #fff; }
+.ouv-page-fond { position: absolute; inset: 0; border-radius: 0; }
+.ouv-page-fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12, 22, 40, .86) 0%, rgba(12, 22, 40, .55) 45%, rgba(12, 22, 40, 0) 75%), linear-gradient(0deg, rgba(12, 22, 40, .6), rgba(12, 22, 40, 0) 40%); pointer-events: none; }
+.ouv-sejours-contenu { position: relative; z-index: 2; }
+.ouv-sejours .surtitre { color: #F2A9A1; }
+.ouv-sejours .ouv-titre { font-size: clamp(2rem, min(4vw, 7vh), 3.6rem); margin: 0; }
+.grande-date { display: flex; align-items: baseline; margin: .12em 0 .22em; font-family: var(--police-titres); font-weight: 560; font-size: clamp(5rem, min(15vw, 22vh), 14rem); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.gd-chiffres { display: inline-block; }
+.gd-point { color: #F2A9A1; }
+.ouv-sejours-titre { font-family: var(--police-titres); font-size: clamp(1.3rem, 1rem + 1vw, 2rem); font-weight: 600; margin-bottom: .4em; }
+.ouv-sejours-titre [data-prix] { color: #F6D2CD; white-space: nowrap; }
+.ouv-sejours .ouv-texte { color: #E7ECF3; }
+.ouv-sejours .ouv-info { color: #fff; }
+.ouv-sejours .mention-ia { bottom: 12px; }
+@media (max-width: 760px) { .ouv-page-fond::after { background: linear-gradient(0deg, rgba(12, 22, 40, .9) 0%, rgba(12, 22, 40, .7) 55%, rgba(12, 22, 40, .15) 100%); } }
+@media (max-height: 500px) and (min-width: 561px) { .grande-date { font-size: clamp(3rem, 24vh, 6rem); } .ouv-sejours .ouv-titre { font-size: 1.6rem; } }
+
+/* Module agenda-des-dates de la bibliothèque (repris tel quel). */
+/* Agenda des dates : liste par mois, pastille de date, statut, actions ; dates passées repliées.
+   Identité uniquement par variables ; --agd-pastille règle la taille de la pastille de date. */
+.agd { --agd-pastille: clamp(64px, 7vw, 88px); position: relative; padding-block: clamp(56px, 9vw, 128px); }
+.agd__tete { display: grid; gap: .8rem; max-width: 46rem; margin-bottom: clamp(20px, 3vw, 36px); }
+.agd__h2 { font-size: clamp(2rem, 5vw, 3.6rem); }
+.agd__intro { color: var(--couleur-texte-doux); max-width: 38rem; }
+.agd__prochaine { font-family: var(--police-mono); font-size: max(13px, .88rem); letter-spacing: .04em; color: var(--couleur-accent); min-height: 1.5em; }
+
+/* Filtres par type et compteur */
+.agd__outils { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-bottom: clamp(12px, 2vw, 20px); }
+.agd__filtres { display: flex; gap: .4rem; flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; padding: 3px; margin: -3px; }
+.agd__filtres::-webkit-scrollbar { display: none; }
+.agd__filtre { flex: none; min-height: 44px; padding: 0 1.05rem; border-radius: 999px; border: 1px solid var(--couleur-ligne); background: transparent; font-size: max(13px, .9rem); white-space: nowrap; cursor: pointer; }
+.agd__filtre:hover { border-color: var(--couleur-texte-doux); }
+.agd__filtre[aria-pressed="true"] { background: var(--couleur-accent); color: var(--couleur-sur-accent); border-color: var(--couleur-accent); }
+.agd__compte { margin-left: auto; font-family: var(--police-mono); font-size: max(12px, .8rem); letter-spacing: .06em; color: var(--couleur-texte-doux); white-space: nowrap; }
+
+/* Mois */
+.agd__groupe { margin-top: clamp(28px, 4vw, 48px); }
+.agd__groupe-titre { font-family: var(--police-mono); font-weight: 500; font-size: max(12px, .8rem); letter-spacing: .14em; text-transform: uppercase; color: var(--couleur-texte-doux);
+  padding-bottom: .7rem; border-bottom: 1px solid var(--couleur-ligne); }
+
+/* Une date */
+.agd__liste { list-style: none; margin: 0; padding: 0; display: grid; }
+.agd__date { display: grid; gap: .4rem 1.2rem; padding: clamp(16px, 2.2vw, 26px) 0; border-bottom: 1px solid var(--couleur-ligne); }
+.agd__date--pret { grid-template-columns: var(--agd-pastille) minmax(0, 1fr); align-items: start; }
+.agd__pastille { position: relative; display: grid; place-content: center; justify-items: center; aspect-ratio: 1; border-radius: calc(var(--rayon) * .8);
+  background: var(--couleur-surface); border: 1px solid var(--couleur-ligne); line-height: 1; }
+.agd__num { font-family: var(--police-titres); font-size: calc(var(--agd-pastille) * .42); font-weight: 600; font-variant-numeric: tabular-nums; }
+.agd__mois { margin-top: .3em; font-family: var(--police-mono); font-size: max(12px, .74rem); letter-spacing: .12em; text-transform: uppercase; color: var(--couleur-texte-doux); }
+.agd__corps { display: grid; gap: .35rem; min-width: 0; }
+.agd__titre { font-size: clamp(1.2rem, 2.1vw, 1.65rem); }
+.agd__quand { font-size: max(14px, .95rem); }
+.agd__quand::first-letter { text-transform: uppercase; }
+.agd__lieu, .agd__texte { color: var(--couleur-texte-doux); }
+.agd__statut { justify-self: start; padding: .25em .75em; border-radius: 999px; font-family: var(--police-mono); font-size: max(12px, .74rem); letter-spacing: .08em; text-transform: uppercase;
+  background: var(--couleur-surface); border: 1px solid var(--couleur-ligne); }
+.agd__date[data-statut="bientot"] .agd__statut, .agd__date[data-statut="dernieres"] .agd__statut { background: var(--couleur-accent); color: var(--couleur-sur-accent); border-color: var(--couleur-accent); }
+.agd__date[data-statut="encours"] .agd__statut { background: var(--couleur-secondaire); color: var(--couleur-fond); border-color: var(--couleur-secondaire); }
+.agd__date[data-statut="complet"] .agd__pastille { opacity: .6; }
+.agd__date[data-statut="aconfirmer"] .agd__pastille { border-style: dashed; }
+.agd__actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .45rem; }
+.agd__actions .socle-bouton { font-size: max(14px, .92rem); }
+.agd__vide { color: var(--couleur-texte-doux); padding-block: 1.2rem; }
+
+/* Dates passées : repliées */
+.agd__passees { margin-top: clamp(28px, 4vw, 44px); border-top: 1px solid var(--couleur-ligne); }
+.agd__passees > summary { display: flex; align-items: center; min-height: 52px; cursor: pointer; font-family: var(--police-mono); font-size: max(12px, .82rem); letter-spacing: .1em; text-transform: uppercase; color: var(--couleur-texte-doux); list-style: none; }
+.agd__passees > summary::-webkit-details-marker { display: none; }
+.agd__passees > summary::before { content: '+'; display: inline-grid; place-items: center; width: 1.6em; margin-right: .4em; font-size: 1.2em; transition: transform .3s; }
+.agd__passees[open] > summary::before { transform: rotate(45deg); }
+.agd__liste--passees .agd__date { opacity: .72; }
+.agd__liste--passees .agd__pastille { filter: grayscale(1); }
+
+/* Retour physique de l'ajout à l'agenda : la pastille se tamponne « Ajouté ». */
+.agd__tampon { position: absolute; inset: auto -8% 8% auto; padding: .2em .45em; border: 2px solid var(--couleur-accent); border-radius: 6px; color: var(--couleur-accent);
+  background: color-mix(in oklab, var(--couleur-fond) 80%, transparent); font-family: var(--police-mono); font-size: max(12px, .7rem); letter-spacing: .08em; text-transform: uppercase;
+  transform: rotate(-12deg); opacity: 0; pointer-events: none; }
+.agd__date--ajoutee .agd__tampon { opacity: 1; animation: agd-tampon .45s cubic-bezier(.2, 1.4, .4, 1) both; }
+
+@keyframes agd-tampon { from { opacity: 0; transform: rotate(-24deg) scale(1.9); } to { opacity: 1; transform: rotate(-12deg) scale(1); } }
+
+.agd--anime .agd__date:not(.est-vu) { opacity: 0; transform: translateY(14px); }
+.agd--anime .agd__date { transition: opacity .55s ease, transform .55s cubic-bezier(.2, .7, .2, 1); }
+.agd__date--entre { animation: agd-entre .35s ease both; }
+
+@keyframes agd-entre { from { opacity: 0; transform: translateY(8px); } }
+
+.agd__date--pret > .agd__actions { grid-column: 2; }
+@media (min-width: 900px) {
+  .agd__date--pret { grid-template-columns: var(--agd-pastille) minmax(0, 1fr) auto; }
+  .agd__date--pret > .agd__actions { grid-column: 3; grid-row: 1; align-self: center; justify-content: flex-end; margin-top: 0; max-width: 22rem; }
+}
+@media (max-width: 520px) {
+  .agd { --agd-pastille: 58px; }
+  .agd__actions .socle-bouton { flex: 1 1 auto; }
+}
+
+/* Agenda (module agenda-des-dates de la bibliothèque) : variables reliées à celles du site. */
+.agd { --couleur-accent: var(--accent); --couleur-sur-accent: #fff; --couleur-fond: var(--fond); --couleur-ligne: var(--ligne); --couleur-secondaire: var(--sapin);
+  --couleur-surface: var(--carte); --couleur-texte-doux: var(--texte-doux); --police-mono: var(--police-texte); }
+.agd__prochaine { font-weight: 700; letter-spacing: 0; font-size: 1rem; }
+.agd__mois, .agd__statut, .agd__groupe-titre, .agd__compte, .agd__passees > summary { letter-spacing: .04em; }
+.agd__date { gap: .5rem 1.4rem; }
+.agd__pastille { background: var(--sapin); color: var(--neige); border: 0; }
+.agd__pastille .agd__mois { color: #F2A9A1; }
+.agd__prix strong { font-family: var(--police-titres); font-size: 1.7rem; font-weight: 600; color: var(--accent); margin-right: .15em; }
+.agd__prix { margin: .2em 0 0; }
+.agd__inclus { margin: .3em 0 0; padding-left: 1.1em; color: var(--texte-doux); }
+.agd__niveau { font-weight: 600; font-size: .95rem; }
+.socle-bouton { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .55em 1.2em; border-radius: 999px; border: 0; box-shadow: inset 0 0 0 2px currentColor; background: transparent; font-weight: 600; text-decoration: none; color: var(--sapin); }
+.socle-bouton--plein { background: var(--accent); color: #fff; box-shadow: none; }
+.sejours-demande { padding-block: var(--espace); }
+.sejours-demande-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: end; margin-bottom: clamp(24px, 3vw, 44px); }
+.sejours-grille--quatre { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.carte-sejour-groupe { margin: 0; font-weight: 700; font-size: .95rem; }
+.carte-sejour-texte { margin: 0; color: var(--texte-doux); font-size: .97rem; }
+.carte-sejour-esf { margin: .4em 0 0; padding: 10px 12px; border-radius: 10px; background: #EEF2EF; font-size: .92rem; font-weight: 600; overflow-wrap: anywhere; }
+.carte-sejour--demande.carte-sejour--sans-image .carte-sejour-corps { padding-top: 26px; border-top: 6px solid var(--accent); }
+.sejours-partenaires { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: center; padding-block: var(--espace); }
+.partenaires { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.partenaires li { display: grid; place-items: center; padding: 16px 20px; border-radius: 14px; background: #fff; box-shadow: var(--ombre); }
+.partenaires img { height: 64px; width: auto; }
+@media (max-width: 1100px) { .sejours-grille--quatre { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .sejours-demande-tete, .sejours-partenaires { grid-template-columns: minmax(0, 1fr); } .sejours-grille--quatre { grid-template-columns: minmax(0, 1fr); } }
+
+/* Groupes : le chiffre 35 en très grand, puis le groupe sur la crête. */
+.ouv-groupes { padding-bottom: 0; }
+.ouv-groupes-tete { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .8fr); gap: 12px clamp(24px, 5vw, 80px); align-items: end; }
+.ouv-groupes-tete .surtitre { grid-column: 1 / -1; margin: 0; }
+.ouv-groupes-titre { margin: 0; }
+.chiffre-geant { font-size: 1.4em; line-height: 1; font-variant-numeric: tabular-nums; }
+.ouv-groupes-titre { padding-top: .2em; }
+.ouv-groupes-media { height: clamp(260px, 44svh, 520px); margin-top: clamp(20px, 3vw, 40px); border-radius: 0; }
+@media (max-width: 760px) { .ouv-groupes-tete { grid-template-columns: minmax(0, 1fr); } .ouv-groupes-media { height: 32svh; } }
+@media (max-height: 820px) and (min-width: 761px) { .ouv-groupes-media { height: 34svh; } }
+@media (max-height: 500px) and (min-width: 561px) { .ouv-groupes-tete { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .ouv-groupes-media { height: 40svh; } .chiffre-geant { font-size: 1.3em; } }
+.groupes-fetes { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 80px); align-items: center; padding-block: var(--espace) calc(var(--espace) * .6); }
+.groupes-fetes-media { max-width: 460px; }
+.groupes-chiffres-bande { padding-block: clamp(48px, 7vw, 96px); }
+.groupes-chiffres-grille { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.groupes-chiffres-grille .chiffre { color: var(--neige); }
+.groupes-chiffres-grille span { display: block; margin-top: .4em; color: var(--texte-doux); font-weight: 600; }
+.chiffre--mot { font-style: italic; color: #F2A9A1 !important; }
+.groupes-equipes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: start; padding-block: var(--espace) calc(var(--espace) * .5); }
+.groupes-equipes-images { display: grid; gap: 18px; }
+.groupes-devis, .venir-demande-grille { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 80px); align-items: start; padding-block: calc(var(--espace) * .6) var(--espace); }
+.devis-intro { position: sticky; top: calc(var(--entete-h) + 24px); }
+.recap { margin-top: 24px; padding: 22px 24px; border-radius: var(--rayon); background: var(--sapin); color: var(--neige); --texte-doux: #C9D3CE; }
+.recap h3 { margin-bottom: .6em; }
+.recap dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 16px; margin: 0; }
+.recap dt { color: var(--texte-doux); font-weight: 600; }
+.recap dd { margin: 0; font-weight: 700; }
+.recap-note, .recap-privatisation, [data-recap-vide] { margin: 14px 0 0; color: var(--texte-doux); font-size: .95rem; }
+.recap-privatisation { color: #F2A9A1; font-weight: 700; }
+.carte-formulaire { padding: clamp(22px, 3vw, 40px); border-radius: calc(var(--rayon) + 6px); background: var(--carte); box-shadow: var(--ombre); }
+.champs-deux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+.champ input, .champ select, .champ textarea { background: #FBFAF7; font-size: 1rem; }
+.aide { margin: 0; font-size: .9rem; color: var(--texte-doux); }
+.cases { border: 0; padding: 0; margin: 0 0 18px; }
+.cases legend { font-weight: 600; margin-bottom: 8px; padding: 0; }
+.case { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin: 0 8px 8px 0; padding: 0 14px; border-radius: 999px; border: 1px solid var(--ligne); background: #FBFAF7; cursor: pointer; }
+.case input { width: 18px; height: 18px; accent-color: var(--accent); }
+@media (max-width: 900px) { .groupes-devis, .venir-demande-grille { grid-template-columns: minmax(0, 1fr); } .devis-intro { position: static; } }
+@media (max-width: 760px) {
+  .groupes-fetes, .groupes-equipes { grid-template-columns: minmax(0, 1fr); }
+  .groupes-chiffres-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .champs-deux { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Venir : écran partagé, chemin enneigé à gauche, titre à droite. */
+.ouv-venir { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 0; min-height: 100svh; }
+.ouv-venir-media { border-radius: 0; height: 100%; min-height: 100svh; }
+.ouv-venir-texte { display: flex; flex-direction: column; justify-content: center; padding: calc(var(--entete-h) + 32px) max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)) calc(var(--barres-h) + 40px) clamp(24px, 5vw, 80px); }
+@media (max-width: 760px) {
+  .ouv-venir { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .ouv-venir-media { min-height: 0; height: 36svh; margin-top: var(--entete-h); }
+  .ouv-venir-texte { padding: 24px var(--gouttiere) 40px; }
+}
+@media (max-height: 500px) and (min-width: 561px) { .ouv-venir-texte { padding-top: calc(var(--entete-h) + 10px); padding-bottom: calc(var(--barres-h) + 10px); } .ouv-venir .ouv-texte { display: none; } }
+.venir-acces { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; padding-block: var(--espace); }
+.saisons-deux { display: grid; gap: 16px; margin-bottom: 14px; }
+.carte-saison { position: relative; border-left: 6px solid var(--ligne); }
+html[data-saison="hiver"] .carte-saison--hiver, html[data-saison="ete"] .carte-saison--ete { border-left-color: var(--accent); }
+html[data-saison="hiver"] .carte-saison--hiver h3::after, html[data-saison="ete"] .carte-saison--ete h3::after { content: 'En ce moment'; margin-left: 10px; padding: 3px 10px; border-radius: 999px; background: var(--accent); color: #fff; font: 700 .8rem/1.4 var(--police-texte); vertical-align: middle; }
+.venir-acces .saison-hiver, .venir-acces .saison-ete { display: block !important; }
+.venir-demande { background: #EDE9DF; }
+.venir-table { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 32px); align-items: stretch; padding-block: var(--espace); }
+.carte-info--grande { background: var(--sapin); color: var(--neige); --texte-doux: #C9D3CE; }
+.carte-info--grande h2 em { color: #F2A9A1; }
+.coordonnees-titre { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); }
+.coordonnees dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; margin: 0 0 18px; }
+.coordonnees dt { font-weight: 700; }
+.coordonnees dd { margin: 0; }
+.coordonnees-media { margin-top: 8px; }
+@media (max-width: 760px) { .venir-acces, .venir-table { grid-template-columns: minmax(0, 1fr); } .coordonnees dl { grid-template-columns: minmax(0, 1fr); gap: 2px; } .coordonnees dd { margin-bottom: 8px; } }
+
+/* 404 : perdu dans la brume. */
+.ouv-page--plein { min-height: 100svh; display: flex; align-items: center; background-color: var(--neige); }
+.ouv-page-media { position: absolute; inset: 0; border-radius: 0; }
+.ouv-page-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(246, 243, 236, .94) 0%, rgba(246, 243, 236, .72) 42%, rgba(246, 243, 236, 0) 70%); }
+.ouv-page-contenu { position: relative; z-index: 2; max-width: 38rem; margin-left: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); }
+.introuvable h1 { font-size: clamp(2.8rem, min(7vw, 12vh), 6rem); }
+.nuages--page { top: 62%; height: 46%; }
+@media (max-width: 760px) { .ouv-page-media::after { background: linear-gradient(0deg, rgba(246, 243, 236, .96) 30%, rgba(246, 243, 236, .4) 70%); } .ouv-page--plein { align-items: flex-end; padding-bottom: calc(var(--barres-h) + 40px); } }
+
+/* Éventail : état final par défaut (retour, secours, sans JavaScript), état de départ posé avant le premier affichage. */
+.eventail-assiette--1 { transform: rotate(-4deg); }
+.eventail-assiette--2 { transform: rotate(-14deg); }
+.eventail-assiette--3 { transform: rotate(12deg); }
+html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .eventail-assiette--1 { transform: translate(0, 18%) scale(.86); }
+html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .eventail-assiette--2 { transform: translate(40%, -10%) scale(.86); }
+html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .eventail-assiette--3 { transform: translate(-40%, -10%) scale(.86); }
+
+/* Mention des illustrations générées en haut des ouvertures plein cadre (jamais sous la barre du téléphone). */
+.ouv-page-fond .mention-ia, .ouv-page-media .mention-ia { top: calc(var(--entete-h) + 12px); bottom: auto; }
+@media (max-width: 760px) {
+  .grande-date { font-size: clamp(4.4rem, 24vw, 6.4rem); }
+  .ouv-sejours .ouv-texte { display: none; }
+  .ouv-sejours-titre { font-size: 1.2rem; }
+}
+
+/* Corrections de l'audit (v1). */
+.mention-ia { font-size: 13px; }
+.agd__compte, .agd__groupe-titre, .agd__mois, .agd__statut { font-size: max(13px, .82rem); }
+.coordonnees a, .pied a[href^="tel"] { display: inline-flex; align-items: center; min-height: 44px; }
+.dormir-dortoir-media { max-width: 560px; justify-self: end; width: 100%; }
+@media (max-width: 760px) { .table-salles-media, .dormir-equestre-media, .groupes-fetes-media { max-width: 78%; justify-self: center; } }
+/* Sans JavaScript : la saison d'hiver dans les ouvertures, pas de bouton de saison (il ne peut pas servir). */
+html:not([data-saison]) :is(.ouv, .ouv-venir) .saison-ete { display: none; }
+html:not(.js) :is(.lien-saison, .onglets-saison) { display: none; }
+/* Sans JavaScript, l'en-tête reste dans le flux : les ouvertures plein écran laissent sa place. */
+html:not(.js) :is(.ouv-sejours, .ouv-page--plein) { min-height: calc(100svh - 120px); }
+.ouv-sejours { padding-bottom: calc(var(--barres-h) + clamp(24px, 4vw, 56px)); }
+/* Petits téléphones (320×568) : le titre, le bouton et l'information clé restent dans le premier écran. */
+@media (max-width: 760px) and (max-height: 700px) {
+  .ouv-page .ouv-texte, .ouv-page .surtitre, .ouv-page .ouv-actions .bouton--contour, .ouv .ouv-actions .bouton--contour { display: none; }
+  .ouv-venir-media { height: 26svh; }
+  .ouv-groupes-media { height: 24svh; }
+  .ouv-page .ouv-titre { font-size: clamp(2.1rem, 10vw, 2.6rem); }
+  .ouv-titre { font-size: clamp(2.2rem, 11vw, 2.8rem); }
+  .grande-date { font-size: 4.2rem; }
+  .ouv-page { padding-top: calc(var(--entete-h) + 14px); }
+  .eventail { max-width: 300px; }
+  .fenetre { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 760px) { .ouv-page--plein { padding-bottom: calc(var(--barres-h) + 24px); } }
+
+.ouv-venir-media { contain: paint; }
+/* Plan : étiquettes écartées les unes des autres. */
+.coordonnees dl { grid-template-columns: minmax(0, 1fr) !important; gap: 0 !important; }
+.coordonnees dd { margin: 0 0 10px !important; }
+.coordonnees a { white-space: nowrap; }
+.ouv-sejours .ouv-titre { line-height: 1.15; margin-bottom: .15em; }
+.grande-date { padding-top: .12em; line-height: 1.05; }
+@media (max-width: 760px) { .ouv-page-fond .mention-ia, .ouv-page-media .mention-ia { top: auto; bottom: 8px; } }
+@media (max-height: 500px) and (min-width: 561px) { .ouv-sejours .surtitre, .ouv-sejours-titre { display: none; } .ouv-sejours { padding-top: calc(var(--entete-h) + 6px); } }
+@media (max-width: 760px) { html:not(.js) .ouv-photo { height: 30svh; } html:not(.js) .ouv-texte { display: none; } }
+/* Sans JavaScript : le médaillon (objet de l'intro et du voile) n'a pas de rôle, il ne gêne pas le texte. */
+html:not(.js) .medaillon--ouv { display: none; }
+@media (min-width: 761px) { html:not(.js) .ouv-venir, html:not(.js) .ouv-venir-media { min-height: calc(100svh - 120px); } }
+@media (max-height: 600px) and (min-width: 761px) { .ouv-venir .ouv-texte { display: none; } .ouv-venir-texte { padding-top: calc(var(--entete-h) + 16px); padding-bottom: calc(var(--barres-h) + 16px); } }

@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["Restaurant", "LodgingBusiness"],
+  "name": "Auberge du Steinlebach",
+  "url": "https://auberge-steinlebach-maquette.vercel.app/",
+  "telephone": "+33389826187",
+  "email": "contact@auberge-steinlebach.com",
+  "address": { "@type": "PostalAddress", "streetAddress": "Route des Crêtes", "postalCode": "68610", "addressLocality": "Markstein", "addressRegion": "Haut-Rhin", "addressCountry": "FR" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 47.93624, "longitude": 7.0305 },
+  "servesCuisine": "Alsacienne, produits de saison",
+  "petsAllowed": true,
+  "description": "Ferme-auberge de montagne à 1 150 m d'altitude, sur la route des Crêtes, près de la station du Markstein : restauration de saison, chambres et dortoirs jusqu'à 64 personnes, groupes et séjours.",
+  "sameAs": ["https://www.facebook.com/Auberge-Du-Steinlebach-104936636312973/"]
+}

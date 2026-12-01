@@ -1,0 +1,204 @@
+{
+  "client": "Auberge du Steinlebach",
+  "activite": "tourisme",
+  "direction": "Au-dessus des nuages",
+  "date": "2026-11-30T18:09:23.928Z",
+  "images": [
+    {
+      "nom": "sejours-ouverture",
+      "fichier": "sejours-ouverture.jpg",
+      "page": "sejours",
+      "emplacement": "Ouverture de la page Séjours et sorties (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A line of five snowshoe hikers seen from behind, small in the frame, walking up a gentle snowy ridge at blue hour, each with a warm headlamp glow, fresh snow, a few frosted fir trees, deep blue sky with the first stars, the rounded summits of the Vosges mountains behind, faces never visible, no buildings, no text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. The rounded summits, high pastures and fir forests of the Vosges mountains in Alsace landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "sejours-ouverture",
+      "fichier": "sejours-ouverture-mobile.jpg",
+      "page": "sejours",
+      "emplacement": "Ouverture de la page Séjours et sorties (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A line of five snowshoe hikers seen from behind, small in the frame, walking up a gentle snowy ridge at blue hour, each with a warm headlamp glow, fresh snow, a few frosted fir trees, deep blue sky with the first stars, the rounded summits of the Vosges mountains behind, faces never visible, no buildings, no text. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. The rounded summits, high pastures and fir forests of the Vosges mountains in Alsace landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "dormir-ouverture",
+      "fichier": "dormir-ouverture.jpg",
+      "page": "dormir",
+      "emplacement": "Ouverture de la page Dormir (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "View through an open simple wooden window of a modest mountain inn room at first light, a red-and-white checked cotton curtain gathered on one side, white painted window frame, outside rounded snowy summits of the Vosges and a soft sea of clouds below, pale pink and gold sunrise, calm and simple, no person, no text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. The rounded summits, high pastures and fir forests of the Vosges mountains in Alsace landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "dormir-ouverture",
+      "fichier": "dormir-ouverture-mobile.jpg",
+      "page": "dormir",
+      "emplacement": "Ouverture de la page Dormir (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "View through an open simple wooden window of a modest mountain inn room at first light, a red-and-white checked cotton curtain gathered on one side, white painted window frame, outside rounded snowy summits of the Vosges and a soft sea of clouds below, pale pink and gold sunrise, calm and simple, no person, no text. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. The rounded summits, high pastures and fir forests of the Vosges mountains in Alsace landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "groupes-ouverture",
+      "fichier": "groupes-ouverture.jpg",
+      "page": "groupes",
+      "emplacement": "Ouverture de la page Groupes et fêtes (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "visages",
+        "paysage qui dérive"
+      ],
+      "consigne": "A group of about twelve friends seen from behind, walking together along a grassy summer ridge path in the Vosges mountains, rounded green summits and fir forests, late afternoon golden light, long shadows, relaxed and joyful, small figures in a wide landscape, faces never visible, no text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. The rounded summits, high pastures and fir forests of the Vosges mountains in Alsace landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "groupes-ouverture",
+      "fichier": "groupes-ouverture-mobile.jpg",
+      "page": "groupes",
+      "emplacement": "Ouverture de la page Groupes et fêtes (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "visages",
+        "paysage qui dérive"
+      ],
+      "consigne": "A group of about twelve friends seen from behind, walking together along a grassy summer ridge path in the Vosges mountains, rounded green summits and fir forests, late afternoon golden light, long shadows, relaxed and joyful, small figures in a wide landscape, faces never visible, no text. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. The rounded summits, high pastures and fir forests of the Vosges mountains in Alsace landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "venir-ouverture",
+      "fichier": "venir-ouverture.jpg",
+      "page": "venir",
+      "emplacement": "Ouverture de la page Venir et réserver (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A snowy footpath marked by fresh ski tracks and snowshoe prints winding over a rounded white high pasture, a line of weathered wooden fence posts, frosted fir trees, deep blue winter sky, bright low sun, no building, no person, no text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "venir-ouverture",
+      "fichier": "venir-ouverture-mobile.jpg",
+      "page": "venir",
+      "emplacement": "Ouverture de la page Venir et réserver (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A snowy footpath marked by fresh ski tracks and snowshoe prints winding over a rounded white high pasture, a line of weathered wooden fence posts, frosted fir trees, deep blue winter sky, bright low sun, no building, no person, no text. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "appel-nuages",
+      "fichier": "appel-nuages.jpg",
+      "page": "accueil",
+      "emplacement": "Fond de l'appel final (toutes les pages) (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A wide sea of clouds at sunrise filling the valleys below the dark rounded forested ridges of the Vosges mountains, soft pink and gold light on the cloud tops, a few distant summits emerging, calm empty upper sky, no building, no person, no text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "appel-nuages",
+      "fichier": "appel-nuages-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Fond de l'appel final (toutes les pages) (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A wide sea of clouds at sunrise filling the valleys below the dark rounded forested ridges of the Vosges mountains, soft pink and gold light on the cloud tops, a few distant summits emerging, calm empty upper sky, no building, no person, no text. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "brume-404",
+      "fichier": "brume-404.jpg",
+      "page": "404",
+      "emplacement": "Page 404 (ordinateur)",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "Dense white fog over a mountain pasture, a single weathered wooden signpost with blank unpainted boards fading into the mist, a few fir silhouettes, quiet and slightly humorous, no text on the signs, no person. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "brume-404",
+      "fichier": "brume-404-mobile.jpg",
+      "page": "404",
+      "emplacement": "Page 404 (téléphone)",
+      "role": "404",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "Dense white fog over a mountain pasture, a single weathered wooden signpost with blank unpainted boards fading into the mist, a few fir silhouettes, quiet and slightly humorous, no text on the signs, no person. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "raclette",
+      "fichier": "raclette.jpg",
+      "page": "sejours",
+      "emplacement": "Carte des sorties du soir (raclette à volonté)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close-up of a half wheel of raclette cheese melting under warm light, the golden melted layer just starting to be scraped with a wooden scraper, a few small potatoes in their skins on a wooden board beside it, candlelight, dark wooden table, steam, no plate setting, no hands, no text. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "raquettes",
+      "fichier": "raquettes.jpg",
+      "page": "sejours",
+      "emplacement": "Carte des week-ends raquettes",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Two pairs of snowshoes and trekking poles planted upright in fresh powder snow at blue hour, frosted fir trees behind, soft warm glow of a headlamp lying on the snow, first stars, no person, no brand, no text. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, fresh and warm high-mountain mood, palette of snow white, deep fir green, warm wood and a touch of balcony red, natural mountain light as described in the scene, tactile snow, frost, weathered wood, wool, short pasture grass, set in the rounded summits, high pastures and fir forests of the Vosges mountains in Alsace on the season and time of day described in the scene, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

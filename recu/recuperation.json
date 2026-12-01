@@ -1,0 +1,1953 @@
+{
+  "site": "https://www.auberge-steinlebach.com/",
+  "date": "2026-11-30T17:57:59.170Z",
+  "pages": [
+    "https://www.auberge-steinlebach.com/",
+    "https://www.auberge-steinlebach.com/activites",
+    "https://www.auberge-steinlebach.com/evenement-a-venir",
+    "https://www.auberge-steinlebach.com/restauration",
+    "https://www.auberge-steinlebach.com/hebergement",
+    "https://www.auberge-steinlebach.com/livre-d-or",
+    "https://www.auberge-steinlebach.com/entreprises",
+    "https://www.auberge-steinlebach.com/anniversaire",
+    "https://www.auberge-steinlebach.com/contact-1",
+    "https://www.auberge-steinlebach.com/webcams",
+    "https://www.auberge-steinlebach.com/acces",
+    "https://www.auberge-steinlebach.com/about-us",
+    "https://www.auberge-steinlebach.com/popup-nadf7",
+    "https://www.auberge-steinlebach.com/balades",
+    "https://www.auberge-steinlebach.com/partenaire",
+    "https://www.auberge-steinlebach.com/rgpd"
+  ],
+  "images": [
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "origine": "https://static.wixstatic.com/media/ae27e0_4a57e299d2694347b5776f88f4471065.png",
+      "page": "https://www.auberge-steinlebach.com/",
+      "pages": 16,
+      "emplacement": "img (entete)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 609,
+      "hauteur": 415,
+      "poids": 214217,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "principale"
+    },
+    {
+      "fichier": "logo-clair-2.png",
+      "nom": "logo-clair-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_5a64ffb681ec43ff9e74e410916d9b1a~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1141,
+      "hauteur": 366,
+      "poids": 157935,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "origine": "https://static.wixstatic.com/media/ae27e0_10f5141db37c40968050fa0d7324a8ef~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Ces sorties s'adressent aux PETITS et aux GRANDS.",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 800,
+      "hauteur": 600,
+      "poids": 36065,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "auberge-steinlebach.jpg",
+      "nom": "auberge-steinlebach",
+      "origine": "https://static.wixstatic.com/media/ae27e0_15c733fa352f42ec92fb1583f1578d08.jpg",
+      "page": "https://www.auberge-steinlebach.com/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 5184,
+      "hauteur_origine": 3456,
+      "poids": 486862,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-2.jpg",
+      "nom": "auberge-steinlebach-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_d7e26989e4a946b990363f17fa6a667d.jpg",
+      "page": "https://www.auberge-steinlebach.com/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1328,
+      "largeur_origine": 4288,
+      "hauteur_origine": 2848,
+      "poids": 382107,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-3.jpg",
+      "nom": "auberge-steinlebach-3",
+      "origine": "https://static.wixstatic.com/media/ae27e0_52960b963c7540d7893f5565e858c553.jpg",
+      "page": "https://www.auberge-steinlebach.com/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1328,
+      "largeur_origine": 4288,
+      "hauteur_origine": 2848,
+      "poids": 576567,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-4.jpg",
+      "nom": "auberge-steinlebach-4",
+      "origine": "https://static.wixstatic.com/media/ae27e0_e3670249728349feaa47a208d1ca1038.jpg",
+      "page": "https://www.auberge-steinlebach.com/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 407470,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-5.jpg",
+      "nom": "auberge-steinlebach-5",
+      "origine": "https://static.wixstatic.com/media/ae27e0_c94820dbca084588834d87fb8d3afe3c.jpg",
+      "page": "https://www.auberge-steinlebach.com/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 747211,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "vttae-neige.jpg",
+      "nom": "vttae-neige",
+      "origine": "https://static.wixstatic.com/media/ae27e0_6a26d5af23ec462eb304e736ec76feef~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "VTTAE sur neige",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3429,
+      "hauteur_origine": 2571,
+      "poids": 720480,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "parcours-s-adressent-tous.jpg",
+      "nom": "parcours-s-adressent-tous",
+      "origine": "https://static.wixstatic.com/media/ae27e0_09583eb1d702419da92e45896ca18771.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Les parcours s'adressent à tous, débutants ou confirmés qui souhaitent allier l'effort physique à la découverte des beautés des paysages vos",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 3456,
+      "hauteur_origine": 2304,
+      "poids": 807382,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "raquettes-neige-batons-fournis.jpg",
+      "nom": "raquettes-neige-batons-fournis",
+      "origine": "https://static.wixstatic.com/media/ae27e0_b049973a7ea24364959e0eed76b9a1b4~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Raquettes à neige et bâtons fournis : laisser-vous guider par un professionnel de la montagne en mode trappeur-randonneur pour explorer les ",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1280,
+      "hauteur": 852,
+      "poids": 506663,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "venez-tester-mini-golf.jpg",
+      "nom": "venez-tester-mini-golf",
+      "origine": "https://static.wixstatic.com/media/ae27e0_b1d1e819b5f94d7692067dba976ab442.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Venez tester le mini-golf 12 trous avec obstacles de la station du Marsktein.",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1200,
+      "hauteur": 900,
+      "poids": 282877,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "parcours-s-adressent-tous-2.jpg",
+      "nom": "parcours-s-adressent-tous-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_eb8a183350cc4bd9a0a0a96f91e6d16c.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Les parcours s'adressent à tous, débutants ou confirmés qui souhaitent allier l'effort physique à la découverte des beautés des paysages vos",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 960,
+      "hauteur": 720,
+      "poids": 87187,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "venez-tester-mini-golf-2.jpg",
+      "nom": "venez-tester-mini-golf-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_abd848cf72b64254b98991c9c7eaca17.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Venez tester le mini-golf 12 trous avec obstacles de la station du Marsktein.",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 680,
+      "hauteur": 452,
+      "poids": 162806,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "vttae-neige-2.jpg",
+      "nom": "vttae-neige-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_590f13c9cd2d400995c3b847c73d792a.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "VTTAE sur neige",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 500,
+      "hauteur": 333,
+      "poids": 84788,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "parcours-s-adressent-tous-3.jpg",
+      "nom": "parcours-s-adressent-tous-3",
+      "origine": "https://static.wixstatic.com/media/ae27e0_14e3e29672d240dbb041b97c205c05c9.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Les parcours s'adressent à tous, débutants ou confirmés qui souhaitent allier l'effort physique à la découverte des beautés des paysages vos",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 480,
+      "hauteur": 320,
+      "poids": 45830,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "raquettes-neige-batons-fournis-2.jpg",
+      "nom": "raquettes-neige-batons-fournis-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_fdd1aaa835454ac2acbd44ac8f7f7865~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/activites",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Raquettes à neige et bâtons fournis : laisser-vous guider par un professionnel de la montagne en mode trappeur-randonneur pour explorer les ",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 413,
+      "hauteur": 309,
+      "poids": 26424,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "ete.jpg",
+      "nom": "ete",
+      "origine": "https://static.wixstatic.com/media/ae27e0_01f0d476a5124f26a5678a8561c6bdb9~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Ete:",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "largeur_origine": 2245,
+      "hauteur_origine": 1587,
+      "poids": 346958,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "ete-2.jpg",
+      "nom": "ete-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_59a3f116243049c0b0a60d37031ffb62~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Ete:",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "largeur_origine": 2245,
+      "hauteur_origine": 1587,
+      "poids": 412053,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "hiver.jpg",
+      "nom": "hiver",
+      "origine": "https://static.wixstatic.com/media/ae27e0_4363c20f8c5d45aaa9ac1174e50c6897~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Hiver :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1240,
+      "hauteur": 1754,
+      "poids": 375421,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "ete-3.jpg",
+      "nom": "ete-3",
+      "origine": "https://static.wixstatic.com/media/ae27e0_24584a50016847aaaaeb68ebad873215~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Ete:",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1240,
+      "hauteur": 1754,
+      "poids": 362855,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "hiver-2.png",
+      "nom": "hiver-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_f23652db3029402b8b7d1e9375229b73~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Hiver :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1536,
+      "poids": 2676708,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "hiver-3.png",
+      "nom": "hiver-3",
+      "origine": "https://static.wixstatic.com/media/ae27e0_680715abdabb48809339561e4176270c~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Hiver :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1536,
+      "poids": 2865150,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "hiver-4.png",
+      "nom": "hiver-4",
+      "origine": "https://static.wixstatic.com/media/ae27e0_2d0129ccef3d4e179aca0263eb011d56~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Hiver :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1536,
+      "poids": 2251853,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "ete-4.png",
+      "nom": "ete-4",
+      "origine": "https://static.wixstatic.com/media/ae27e0_2fe88e4b55ec4629bc01e399c60044f7~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Ete:",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1536,
+      "poids": 4215601,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "hiver-5.png",
+      "nom": "hiver-5",
+      "origine": "https://static.wixstatic.com/media/ae27e0_9c63d99deef547058d170d1a9b05561b~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Hiver :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1023,
+      "hauteur": 1537,
+      "poids": 2545631,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "hiver-6.png",
+      "nom": "hiver-6",
+      "origine": "https://static.wixstatic.com/media/ae27e0_46088d4dc12041d2807b3e7508f95a30~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Hiver :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1489,
+      "poids": 2852339,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "hiver-7.jpg",
+      "nom": "hiver-7",
+      "origine": "https://static.wixstatic.com/media/ae27e0_7c939c754ca942fb8c40ed0c4501e1e6~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Hiver :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1000,
+      "hauteur": 1000,
+      "poids": 208173,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "ete-5.png",
+      "nom": "ete-5",
+      "origine": "https://static.wixstatic.com/media/ae27e0_bf7c33700ace44a887f4e8371f1af641~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/evenement-a-venir",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Ete:",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 668,
+      "hauteur": 942,
+      "poids": 331570,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-6.jpg",
+      "nom": "auberge-steinlebach-6",
+      "origine": "https://static.wixstatic.com/media/ae27e0_092a3a4b922d4f9f817db138dd08ae53~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 4032,
+      "hauteur_origine": 3024,
+      "poids": 473761,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-7.jpg",
+      "nom": "auberge-steinlebach-7",
+      "origine": "https://static.wixstatic.com/media/ae27e0_50a2171e835c4f4486a60d1cdf5ce5b4~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 4032,
+      "hauteur_origine": 3024,
+      "poids": 414533,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-8.jpg",
+      "nom": "auberge-steinlebach-8",
+      "origine": "https://static.wixstatic.com/media/ae27e0_dc619dd92bd742f7a828b2c1302ba0e1~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1921,
+      "hauteur": 2000,
+      "largeur_origine": 2983,
+      "hauteur_origine": 3106,
+      "poids": 795224,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-9.jpg",
+      "nom": "auberge-steinlebach-9",
+      "origine": "https://static.wixstatic.com/media/ae27e0_0089be3bb8f24d418da033ec07acf8b5.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 364741,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-10.jpg",
+      "nom": "auberge-steinlebach-10",
+      "origine": "https://static.wixstatic.com/media/ae27e0_23a4dd3043d6405f94640fc30e09c698.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 416476,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-11.jpg",
+      "nom": "auberge-steinlebach-11",
+      "origine": "https://static.wixstatic.com/media/ae27e0_6a67b1c68b414fcd855428d39af0e62a.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 378102,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-12.jpg",
+      "nom": "auberge-steinlebach-12",
+      "origine": "https://static.wixstatic.com/media/ae27e0_06294ef3e88b48ddb874cfea0e479cae~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 527836,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-13.jpg",
+      "nom": "auberge-steinlebach-13",
+      "origine": "https://static.wixstatic.com/media/ae27e0_9e1350517e534539a37c27b6374363c2~mv2_d_2448_3264_s_4_2.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1500,
+      "hauteur": 2000,
+      "largeur_origine": 2448,
+      "hauteur_origine": 3264,
+      "poids": 312015,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-14.jpg",
+      "nom": "auberge-steinlebach-14",
+      "origine": "https://static.wixstatic.com/media/ae27e0_81a766b771fd4932bb8a5560ccd530ed~mv2_d_3264_2448_s_4_2.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 438825,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-15.jpg",
+      "nom": "auberge-steinlebach-15",
+      "origine": "https://static.wixstatic.com/media/ae27e0_d6fc1a66af9f452b97bb5e07583d4af2.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 444523,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-16.jpg",
+      "nom": "auberge-steinlebach-16",
+      "origine": "https://static.wixstatic.com/media/ae27e0_2cd781df5fab44bcaa645f310db7a744~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/restauration",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 916,
+      "hauteur": 1632,
+      "poids": 549578,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-17.jpg",
+      "nom": "auberge-steinlebach-17",
+      "origine": "https://static.wixstatic.com/media/ae27e0_fe9f21b5a13a4271b3237dc77a4d46bf.jpg",
+      "page": "https://www.auberge-steinlebach.com/hebergement",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1328,
+      "largeur_origine": 4288,
+      "hauteur_origine": 2848,
+      "poids": 406002,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-18.jpg",
+      "nom": "auberge-steinlebach-18",
+      "origine": "https://static.wixstatic.com/media/ae27e0_16e28bcbff754766a93979bbdf4df6c2~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/hebergement",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 2856,
+      "hauteur_origine": 2142,
+      "poids": 464419,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-19.jpg",
+      "nom": "auberge-steinlebach-19",
+      "origine": "https://static.wixstatic.com/media/ae27e0_e30737846e1b475aa4c7812c3d8fe527.jpg",
+      "page": "https://www.auberge-steinlebach.com/hebergement",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 2592,
+      "hauteur_origine": 1944,
+      "poids": 557416,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-20.jpg",
+      "nom": "auberge-steinlebach-20",
+      "origine": "https://static.wixstatic.com/media/ae27e0_5e79f2a25b6e4622834a459dbaa389fe.jpg",
+      "page": "https://www.auberge-steinlebach.com/hebergement",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 2592,
+      "hauteur_origine": 1944,
+      "poids": 488835,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-21.jpg",
+      "nom": "auberge-steinlebach-21",
+      "origine": "https://static.wixstatic.com/media/ae27e0_921547cbe06a4cb7b0a85ccbd9fa4fea~mv2_d_1280_1280_s_2.jpg",
+      "page": "https://www.auberge-steinlebach.com/hebergement",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1280,
+      "hauteur": 1280,
+      "poids": 531040,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "prochainement.jpg",
+      "nom": "prochainement",
+      "origine": "https://static.wixstatic.com/media/ae27e0_9e38245f6ee84b78884651ad2e568576~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/livre-d-or",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Prochainement :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1500,
+      "hauteur": 2000,
+      "largeur_origine": 3024,
+      "hauteur_origine": 4032,
+      "poids": 619036,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-22.png",
+      "nom": "auberge-steinlebach-22",
+      "origine": "https://static.wixstatic.com/media/ae27e0_6c153dc7b0f2450c9ed8ee5f0eef542e~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/livre-d-or",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1080,
+      "hauteur": 1350,
+      "poids": 75953,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "prochainement-2.jpg",
+      "nom": "prochainement-2",
+      "origine": "https://static.wixstatic.com/media/ae27e0_913b6dd0be19445ab8d8aee067c7caa8~mv2.jpg",
+      "page": "https://www.auberge-steinlebach.com/livre-d-or",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Prochainement :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 960,
+      "hauteur": 720,
+      "poids": 145445,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "team-building.jpg",
+      "nom": "team-building",
+      "origine": "https://static.wixstatic.com/media/ae27e0_8859113c13124a98867aa477581bc229~mv2_d_2448_3264_s_4_2.jpg",
+      "page": "https://www.auberge-steinlebach.com/entreprises",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Team Building",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1500,
+      "hauteur": 2000,
+      "largeur_origine": 2448,
+      "hauteur_origine": 3264,
+      "poids": 457570,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "auberge-steinlebach-23.jpg",
+      "nom": "auberge-steinlebach-23",
+      "origine": "https://static.wixstatic.com/media/ae27e0_a2a44555827b4d2d8892c769cc120aea~mv2_d_3264_2448_s_4_2.jpg",
+      "page": "https://www.auberge-steinlebach.com/anniversaire",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 302736,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-24.jpg",
+      "nom": "auberge-steinlebach-24",
+      "origine": "https://static.wixstatic.com/media/ae27e0_41384165e9364595a092d58f7e917c15.jpg",
+      "page": "https://www.auberge-steinlebach.com/anniversaire",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 3264,
+      "hauteur_origine": 2448,
+      "poids": 246881,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "contactez-nous.png",
+      "nom": "contactez-nous",
+      "origine": "https://static.wixstatic.com/media/c7906695bf3e4017958535c86e4698eb.png",
+      "page": "https://www.auberge-steinlebach.com/contact-1",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Contactez-nous :",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 828,
+      "hauteur": 253,
+      "poids": 6804,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-25.png",
+      "nom": "auberge-steinlebach-25",
+      "origine": "https://static.wixstatic.com/media/ae27e0_7f772f0849cd4d6a9277f4fe3d125cf4.png",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1200,
+      "hauteur": 1200,
+      "poids": 53683,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-26.webp",
+      "nom": "auberge-steinlebach-26",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8512!3i5699!4i256!2m3!1e0!2sm!3i805571850!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=98853",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 18770,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-27.webp",
+      "nom": "auberge-steinlebach-27",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8512!3i5698!4i256!2m3!1e0!2sm!3i805571130!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=84700",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 8550,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-28.webp",
+      "nom": "auberge-steinlebach-28",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8511!3i5700!4i256!2m3!1e0!2sm!3i805571850!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=125104",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 10840,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-29.webp",
+      "nom": "auberge-steinlebach-29",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8512!3i5700!4i256!2m3!1e0!2sm!3i805571850!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=90504",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 10998,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-30.webp",
+      "nom": "auberge-steinlebach-30",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8510!3i5699!4i256!2m3!1e0!2sm!3i805572048!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=61874",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 7254,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-31.webp",
+      "nom": "auberge-steinlebach-31",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8513!3i5700!4i256!2m3!1e0!2sm!3i805571850!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=55904",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 6134,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-32.webp",
+      "nom": "auberge-steinlebach-32",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8510!3i5698!4i256!2m3!1e0!2sm!3i805571148!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=72663",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 8102,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-33.webp",
+      "nom": "auberge-steinlebach-33",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8513!3i5699!4i256!2m3!1e0!2sm!3i805571850!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=64253",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 18576,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-34.webp",
+      "nom": "auberge-steinlebach-34",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8511!3i5699!4i256!2m3!1e0!2sm!3i805571850!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=2382",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 7224,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-35.webp",
+      "nom": "auberge-steinlebach-35",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8511!3i5698!4i256!2m3!1e0!2sm!3i805571130!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=119300",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 31348,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-36.webp",
+      "nom": "auberge-steinlebach-36",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8513!3i5698!4i256!2m3!1e0!2sm!3i805571130!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=50100",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 5726,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-37.webp",
+      "nom": "auberge-steinlebach-37",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8510!3i5700!4i256!2m3!1e0!2sm!3i805572048!3m13!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=53525",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 8156,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-38.png",
+      "nom": "auberge-steinlebach-38",
+      "origine": "https://static.wixstatic.com/media/ae27e0_47e2dbd8a8144e3dbbe611eae083575d.png",
+      "page": "https://www.auberge-steinlebach.com/acces",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 500,
+      "hauteur": 500,
+      "poids": 11323,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "propos-auberge.jpg",
+      "nom": "propos-auberge",
+      "origine": "https://static.wixstatic.com/media/ae27e0_1faf0cbd1382418b8aa5303ece13a231.jpg",
+      "page": "https://www.auberge-steinlebach.com/about-us",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "À Propos de l'auberge ...",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1328,
+      "largeur_origine": 4288,
+      "hauteur_origine": 2848,
+      "poids": 554238,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-39.png",
+      "nom": "auberge-steinlebach-39",
+      "origine": "https://static.wixstatic.com/media/035244_516142e5fd21466aaf92b39e0883e66f~mv2.png",
+      "page": "https://www.auberge-steinlebach.com/popup-nadf7",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 400,
+      "hauteur": 282,
+      "poids": 10638,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-40.gif",
+      "nom": "auberge-steinlebach-40",
+      "origine": "https://static.wixstatic.com/media/ae27e0_6047dcb7fdcb4a559ee3e74a7575c1ec.gif",
+      "page": "https://www.auberge-steinlebach.com/partenaire",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 2183,
+      "hauteur": 1466,
+      "poids": 58466,
+      "format": "gif",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-41.jpg",
+      "nom": "auberge-steinlebach-41",
+      "origine": "https://static.wixstatic.com/media/ae27e0_2c4e4635766046fdb2a01e2b8514f59f.jpg",
+      "page": "https://www.auberge-steinlebach.com/partenaire",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 800,
+      "hauteur": 800,
+      "poids": 130815,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-42.png",
+      "nom": "auberge-steinlebach-42",
+      "origine": "https://static.wixstatic.com/media/ae27e0_3239d3e56dcf4f56a08119dd4d11c274.png",
+      "page": "https://www.auberge-steinlebach.com/partenaire",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 1000,
+      "hauteur": 600,
+      "poids": 90078,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "auberge-steinlebach-43.jpg",
+      "nom": "auberge-steinlebach-43",
+      "origine": "https://static.wixstatic.com/media/ae27e0_846f8c0df95d4f4b9c53580459d309ed.jpg",
+      "page": "https://www.auberge-steinlebach.com/partenaire",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Auberge du Steinlebach",
+        "page": "Auberge du Steinlebach",
+        "fichier_origine": ""
+      },
+      "largeur": 500,
+      "hauteur": 233,
+      "poids": 49741,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.auberge-steinlebach.com/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_2f942c680df24beca647135cdd49b9f3~mv2.jpg",
+      "raison": "repetee sur 14/16 pages"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_44824d277be94821b9b4e02b1ac28eb8~mv2.png",
+      "raison": "repetee sur 16/16 pages"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_ae646390272a46528f13b0dd9ed17c3b~mv2.jpg",
+      "raison": "repetee sur 16/16 pages"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/7355b116f509973815da125ab3ce4065.wix_mp",
+      "raison": "repetee sur 16/16 pages"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/52b5a40f3b0c4b6c9423b71489ba1bb0.png",
+      "raison": "repetee sur 16/16 pages"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_23907128d385438b82492c42743a477c.png",
+      "raison": "repetee sur 16/16 pages"
+    },
+    {
+      "url": "https://app.commentsplugin.com/images/emoji/heart_eyes.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://app.commentsplugin.com/images/emoji/grin.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://app.commentsplugin.com/images/emoji/heart.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://app.commentsplugin.com/images/emoji/thumbsup.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.parastorage.com/services/santa-resources/resources/editor/designPanel/panelTypes/default_pin_icon.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/transparent.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_4005151728f444ceb7696be176b3acee.png",
+      "raison": "278 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_87aae70edad94526a54d7d91680d935f~mv2.png",
+      "raison": "356 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_45e1d3f2fa914763bbe7cf518026f5f5~mv2.jpg",
+      "raison": "178 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_f7134e6263464f4eab6a4b802fb9ef89~mv2.jpg",
+      "raison": "269 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_f2381b1131ec46e8ba802ea80206ad42~mv2.png",
+      "raison": "110 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_69d65d2b5c4c4e188b88bc045fe64813~mv2.png",
+      "raison": "208 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_14a7d086dff2432c8cfd761624a28d55~mv2.png",
+      "raison": "132 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_00ca2a182bfa457b9a2d9418179af17d~mv2.png",
+      "raison": "167 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/882fb6aa6e6b5bc816eccaa3e77da35d.png",
+      "raison": "138 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_900b39f61bc54db18c55702772f7b1f2~mv2.png",
+      "raison": "220 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_49fecab42f3748ec9a40514d24bc4c21.png",
+      "raison": "100 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_3d9d64f00ecd445fa4ee4cfa448077d1.png",
+      "raison": "144 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_8883c75afc854dd1b58e6085d5ccef64.png",
+      "raison": "120 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_d7e6eba91e9748808861be425601f3cb.png",
+      "raison": "150 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_ec34c803302b4051b484e4294fe13902.png",
+      "raison": "150 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_ec22de3ab8aa4061960b797b23d18f01.gif",
+      "raison": "93 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_349b1ff4efc34d979aa765d45237d828.jpg",
+      "raison": "150 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_3e9faf228ecc4a009140cb1f5205b239.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_1212c00e103e45e2b515f6aed0cf7241.jpg",
+      "raison": "120 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ae27e0_f5f248831a90457bb8168e0c1f2c9319~mv2.jpg",
+      "raison": "264 px de large"
+    },
+    {
+      "url": "https://www.tripadvisor.fr/img/cdsi/img2/awards/CoE2016_WidgetAsset-14348-2.png",
+      "raison": "150 px de large"
+    },
+    {
+      "url": "https://www.tripadvisor.fr/img/cdsi/img2/awards/CoE2017_WidgetAsset-14348-2.png",
+      "raison": "152 px de large"
+    },
+    {
+      "url": "https://www.tripadvisor.fr/img/cdsi/img2/awards/v2/coe-14348-2.png",
+      "raison": "152 px de large"
+    },
+    {
+      "url": "https://app.webcam-hd.com/api/webcam-image/logo/markstein-maison-accueil-502.png?config=502",
+      "raison": "150 px de large"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/openhand_8_8.cur",
+      "raison": "echec : Input buffer contains unsupported image format"
+    },
+    {
+      "url": "https://api.mapbox.com/mapbox.js/plugins/leaflet-fullscreen/v1.0.1/fullscreen@2x.png",
+      "raison": "52 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/13/4256/2849.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/13/4254/2850.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://unpkg.com/leaflet@1.9.4/dist/images/layers-2x.png",
+      "raison": "52 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/13/4255/2849.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/13/4257/2850.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/13/4255/2850.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/13/4256/2850.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/14/8513/5699.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/13/4254/2849.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/13/4257/2849.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/14/8511/5699.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/14/8512/5700.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/14/8513/5700.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/14/8510/5699.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/14/8512/5699.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/14/8510/5700.png",
+      "raison": "256 px de large"
+    },
+    {
+      "url": "https://www.calculitineraires.fr/tiles/fr/14/8511/5700.png",
+      "raison": "256 px de large"
+    }
+  ]
+}

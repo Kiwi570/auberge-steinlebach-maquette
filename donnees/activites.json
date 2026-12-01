@@ -1,0 +1,104 @@
+{
+ "hiver": [
+  {
+   "titre": "Ski alpin",
+   "chiffre": "13 pistes",
+   "texte": "8 téléskis, de 9 h à 17 h. Nocturne le vendredi et le samedi de 18 h à 22 h, sur deux pistes éclairées. Un espace débutants.",
+   "image": "givre",
+   "imageAlt": "Branches couvertes de givre devant les pistes enneigées"
+  },
+  {
+   "titre": "Raquettes",
+   "chiffre": "6 circuits",
+   "texte": "De 1,5 à 8 km au départ du Markstein. Sorties accompagnées de 2 h, à la journée, au week-end ou en séjour.",
+   "image": "raquettes-groupe",
+   "imageAlt": "Groupe en raquettes sous les sapins enneigés"
+  },
+  {
+   "titre": "Ski de fond",
+   "chiffre": "40 km",
+   "texte": "De pistes balisées et damées chaque jour, entre 1 150 et 1 343 m, du Grand Ballon au Breitfirst.",
+   "image": "",
+   "imageAlt": ""
+  },
+  {
+   "titre": "VTT électrique sur neige",
+   "chiffre": "Vacances d'hiver",
+   "texte": "Tous les jours pendant les vacances scolaires d'hiver.",
+   "image": "fatbike",
+   "imageAlt": "Vélo électrique à gros pneus sur un chemin enneigé"
+  },
+  {
+   "titre": "Construire un igloo",
+   "chiffre": "1 h à 1 h 30",
+   "texte": "Une sortie en raquettes en forêt, puis l'igloo à bâtir, pour les enfants comme pour les adultes.",
+   "image": "",
+   "imageAlt": ""
+  },
+  {
+   "titre": "Biathlon laser",
+   "chiffre": "Dès 8 ans",
+   "texte": "Initiation à la carabine laser encadrée par l'ESF, avec ou sans neige.",
+   "image": "",
+   "imageAlt": ""
+  },
+  {
+   "titre": "Snowkite",
+   "chiffre": "Sur les chaumes",
+   "texte": "Sur les chaumes du Steinlebach, à pied ou par le téléski. Snowpark et boardercross à la station.",
+   "image": "",
+   "imageAlt": ""
+  }
+ ],
+ "ete": [
+  {
+   "titre": "Randonnée",
+   "chiffre": "GR 5 à moins de 1 km",
+   "texte": "Des circuits de toutes durées autour de l'auberge, le GR 532 et la traversée du massif des Vosges à VTT tout près.",
+   "image": "chaumes",
+   "imageAlt": "Les chaumes d'été autour de l'auberge, herbe verte et forêts"
+  },
+  {
+   "titre": "Vol libre",
+   "chiffre": "Treh-Markstein",
+   "texte": "Un site majeur du massif des Vosges. Baptêmes en biplace avec un partenaire.",
+   "image": "parapente",
+   "imageAlt": "Parapente orange au décollage au-dessus des vallées"
+  },
+  {
+   "titre": "Luge sur rail",
+   "chiffre": "1,2 km",
+   "texte": "13 virages, 40 km/h et 70 m de dénivelé, seul ou accompagné.",
+   "image": "",
+   "imageAlt": ""
+  },
+  {
+   "titre": "VTT",
+   "chiffre": "Tous niveaux",
+   "texte": "Des parcours pour débutants et confirmés ; renseignements auprès des offices de tourisme.",
+   "image": "vtt-ete",
+   "imageAlt": "Vététiste sur un sentier d'été face aux montagnes"
+  },
+  {
+   "titre": "Gîte équestre",
+   "chiffre": "Label 2015",
+   "texte": "Cavaliers et montures sont accueillis, avec des parcs clôturés et électrifiés pour une ou plusieurs nuits.",
+   "image": "chevaux",
+   "imageAlt": "Deux chevaux dans l'herbe haute dorée, derrière une clôture"
+  },
+  {
+   "titre": "Mini-golf",
+   "chiffre": "12 trous",
+   "texte": "Avec obstacles, à la station du Markstein.",
+   "image": "",
+   "imageAlt": ""
+  },
+  {
+   "titre": "Rallye GPS",
+   "chiffre": "En équipe",
+   "texte": "Un jeu de piste au GPS, avec des questions à chaque point sur la nature et le lieu.",
+   "image": "",
+   "imageAlt": ""
+  }
+ ]
+}

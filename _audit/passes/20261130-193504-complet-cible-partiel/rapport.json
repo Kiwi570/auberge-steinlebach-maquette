@@ -1,0 +1,162 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "premier écran : titre hors de l’écran",
+      "detail": "haut 551 px, bas 617 px, zone 65–490 px",
+      "etape": "mesures",
+      "page": "/venir",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.ouv-venir-texte > h1.ouv-titre « Monter jusqu'à l'auberge »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/venir",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.ouv-venir-texte > div.ouv-anime > p.ouv-actions:nth-of-type(2) > a.bouton:nth-of-type(1) « Demander un séjour »",
+      "lieux": [
+        "320×568 sansJs",
+        "375×667 sansJs",
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/venir",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.ouv-venir-texte > div.ouv-anime > p.ouv-info:nth-of-type(3) « GPS N 47.93624 · E 7.0305 »",
+      "lieux": [
+        "320×568 sansJs",
+        "375×667 sansJs",
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : titre hors de l’écran",
+      "detail": "haut 650 px, bas 724 px, zone 65–589 px",
+      "etape": "mesures",
+      "page": "/venir",
+      "taille": "375×667",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.ouv-venir-texte > h1.ouv-titre « Monter jusqu'à l'auberge »",
+      "lieux": [
+        "375×667 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : titre hors de l’écran",
+      "detail": "haut 852 px, bas 936 px, zone 65–765 px",
+      "etape": "mesures",
+      "page": "/venir",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.ouv-venir-texte > h1.ouv-titre « Monter jusqu'à l'auberge »",
+      "lieux": [
+        "390×844 sansJs"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "groupes.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "venir.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/venir",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#demande « Demander un séjour L'hébergement se réserve par éc »",
+      "lieux": [
+        "320×568 normal",
+        "375×667 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "1024×768 normal",
+        "1000×560 normal",
+        "1280×720 normal",
+        "1366×768 normal",
+        "1440×900 normal",
+        "1728×1000 normal",
+        "320×568 sansJs",
+        "1920×1080 normal",
+        "2560×1440 normal",
+        "375×667 sansJs",
+        "390×844 sansJs",
+        "320×568 sansWebgl",
+        "844×390 sansJs",
+        "375×667 sansWebgl",
+        "768×1024 sansJs",
+        "390×844 sansWebgl",
+        "1024×768 sansJs",
+        "844×390 sansWebgl",
+        "1000×560 sansJs",
+        "768×1024 sansWebgl",
+        "1280×720 sansJs",
+        "1024×768 sansWebgl",
+        "1366×768 sansJs",
+        "1000×560 sansWebgl",
+        "1440×900 sansJs",
+        "1280×720 sansWebgl",
+        "1728×1000 sansJs",
+        "1366×768 sansWebgl",
+        "1920×1080 sansJs",
+        "1440×900 sansWebgl",
+        "2560×1440 sansJs",
+        "1728×1000 sansWebgl",
+        "1920×1080 sansWebgl",
+        "2560×1440 sansWebgl"
+      ]
+    }
+  ],
+  "nonLances": [],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "mesures": 78,
+    "balayage": 2
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 4 étape(s) notée(s), 46 min de travail pour 110 min de budget, 8 min d’attente de l’utilisateur.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés."
+  ],
+  "grille": []
+}

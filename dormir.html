@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dormir : chambres et dortoirs à 1 150 m, Auberge du Steinlebach</title>
+<meta name="description" content="Jusqu&#39;à 64 personnes en chambres et dortoirs de 3 à 10 lits, gîte équestre labellisé, classes et périscolaires agréés.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://auberge-steinlebach-maquette.vercel.app/dormir">
+<style>:root{--fond:#F6F3EC;--texte:#1B2420;--voile-fond:#183329;--ouverture-fond:#F6F3EC;--menu-fond:#F6F3EC}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<script>(function(){var d=document.documentElement,m=new Date().getMonth()+1,h=[11,12,1,2,3],v=h.indexOf(m)>-1?'hiver':'ete',q=null,s=null;try{q=new URLSearchParams(location.search).get('saison');s=sessionStorage.getItem('saison')}catch(e){}if(q==='ete'||q==='hiver'){v=q;try{sessionStorage.setItem('saison',q)}catch(e){}}else if(s==='ete'||s==='hiver'){v=s}d.setAttribute('data-saison',v)})();</script>
+<link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/images/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Auberge du Steinlebach">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Dormir : chambres et dortoirs à 1 150 m, Auberge du Steinlebach">
+<meta property="og:description" content="Jusqu&#39;à 64 personnes en chambres et dortoirs de 3 à 10 lits, gîte équestre labellisé, classes et périscolaires agréés.">
+<meta property="og:url" content="https://auberge-steinlebach-maquette.vercel.app/dormir">
+<meta property="og:image" content="https://auberge-steinlebach-maquette.vercel.app/assets/partage/dormir-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Une fenêtre ouverte au lever du jour sur les crêtes">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Restaurant","LodgingBusiness"],"name":"Auberge du Steinlebach","url":"https://auberge-steinlebach-maquette.vercel.app/","telephone":"+33389826187","email":"contact@auberge-steinlebach.com","address":{"@type":"PostalAddress","streetAddress":"Route des Crêtes","postalCode":"68610","addressLocality":"Markstein","addressRegion":"Haut-Rhin","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":47.93624,"longitude":7.0305},"servesCuisine":"Alsacienne, produits de saison","petsAllowed":true,"description":"Ferme-auberge de montagne à 1 150 m d'altitude, sur la route des Crêtes, près de la station du Markstein : restauration de saison, chambres et dortoirs jusqu'à 64 personnes, groupes et séjours.","sameAs":["https://www.facebook.com/Auberge-Du-Steinlebach-104936636312973/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-medaillon"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span><span data-voile-libelle>Dormir</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-medaillon" data-ouverture-objet><img src="/assets/images/logo-320.png" alt="" width="235" height="160"></span>
+  <p class="ouverture-nom">Auberge du Steinlebach</p>
+  <p class="ouverture-ligne">Ferme-auberge · Markstein · 1 150 m</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Auberge du Steinlebach, accueil">
+      <img src="/assets/images/logo-96.png" alt="" width="70" height="48"><span>Auberge du Steinlebach</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/la-table" data-libelle="La table">La table</a></li><li><a href="/dormir" data-libelle="Dormir" aria-current="page">Dormir</a></li><li><a href="/sejours" data-libelle="Séjours et sorties">Séjours et sorties</a></li><li><a href="/groupes" data-libelle="Groupes et fêtes">Groupes et fêtes</a></li><li><a href="/venir" data-libelle="Venir et réserver">Venir et réserver</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/venir#demande" data-libelle="Venir et réserver">Demander un séjour</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/la-table" class="menu-lien" data-libelle="La table">La table</a></li><li style="--i:2"><a href="/dormir" class="menu-lien" data-libelle="Dormir" aria-current="page">Dormir</a></li><li style="--i:3"><a href="/sejours" class="menu-lien" data-libelle="Séjours et sorties">Séjours et sorties</a></li><li style="--i:4"><a href="/groupes" class="menu-lien" data-libelle="Groupes et fêtes">Groupes et fêtes</a></li><li style="--i:5"><a href="/venir" class="menu-lien" data-libelle="Venir et réserver">Venir et réserver</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="tel:+33389826187">Réserver une table · 03 89 82 61 87</a></p>
+  <p class="menu-regle">Ouvert été comme hiver, tous les jours sur réservation. Fermé le dimanche soir, hors groupes.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-page ouv-dormir" id="debut">
+  <div class="conteneur ouv-page-grille">
+    <div class="ouv-page-texte">
+      <p class="surtitre ouv-anime" data-anime="gsap">Dormir à l&#39;auberge</p>
+      <h1 class="ouv-titre"><span class="ligne-masque"><span class="ouv-ligne">Se réveiller</span></span><span class="ligne-masque"><span class="ouv-ligne">au-dessus des <em>nuages</em></span></span></h1>
+      <div class="ouv-anime" data-anime="gsap">
+        <p class="ouv-texte masque-ecran-bas">Jusqu&#39;à 64 personnes en chambres et en dortoirs, deux personnes au minimum.</p>
+        <p class="ouv-actions"><a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-action-principale data-survol="magnetique">Demander un séjour</a></p>
+        <p class="ouv-info" data-info-cle><span class="pastille-saison" aria-hidden="true"></span>Tarifs donnés avec la réponse à votre demande</p>
+      </div>
+    </div>
+    <div class="fenetre" data-volets data-effet="volets" data-iris-centre>
+      <figure class="media fenetre-media" data-grok style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/dormir-ouverture-mobile-640.webp 640w, /assets/images/grok/dormir-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 48vw">
+    <img src="/assets/images/grok/dormir-ouverture-1280.webp" srcset="/assets/images/grok/dormir-ouverture-640.webp 640w, /assets/images/grok/dormir-ouverture-1280.webp 1280w, /assets/images/grok/dormir-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 48vw" alt="Une fenêtre ouverte au lever du jour sur les crêtes enneigées et la mer de nuages" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <span class="volet volet--g" aria-hidden="true"></span><span class="volet volet--d" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+<section class="dormir-chambres conteneur" id="chambres">
+  <div class="dormir-chambres-images">
+    <figure class="media dc-a" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-1024.webp" srcset="/assets/images/chambre-640.webp 640w, /assets/images/chambre-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 30vw" alt="Chambre double, couvre-lit à carreaux rouges, fenêtre sur la forêt" width="1024" height="768" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <figure class="media dc-b" data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-2-1024.webp" srcset="/assets/images/chambre-2-640.webp 640w, /assets/images/chambre-2-1024.webp 1024w" sizes="(max-width: 760px) 70vw, 22vw" alt="Chambre à deux lits avec lavabo" width="1024" height="768" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <div>
+    <h2 data-anime="lignes">Les chambres</h2>
+    <p data-anime>Chaque chambre a son lavabo et son armoire. Douches et toilettes sont sur le palier du premier étage. Prévoyez vos affaires de toilette.</p>
+    <h2 class="dormir-h2-2" data-anime="lignes">Les dortoirs</h2>
+    <p data-anime>De 3 à 10 lits, pour les familles, les bandes d&#39;amis et les groupes. Prévoyez un sac de couchage et vos affaires de toilette.</p>
+  </div>
+</section>
+<section class="dormir-dortoir" id="dortoirs">
+  <div class="conteneur dormir-dortoir-grille">
+    <div class="sac">
+      <h2 data-anime="lignes">Dans le sac</h2>
+      <ul class="liste-coches" data-anime="cascade"><li>Affaires de toilette</li><li>Sac de couchage pour les dortoirs</li><li>Chaussures de marche, et l&#39;hiver de quoi monter dans la neige</li><li>Le régime alimentaire, à signaler avant de venir</li></ul>
+    </div>
+    <figure class="media dormir-dortoir-media" data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/dortoir-1024.webp" srcset="/assets/images/dortoir-640.webp 640w, /assets/images/dortoir-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 50vw" alt="Dortoir sous les combles, lits superposés en bois" width="1024" height="768" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="bande-sapin dormir-equestre" id="equestre">
+  <div class="conteneur dormir-equestre-grille">
+    <div>
+      <h2 data-anime="lignes">Gîte <em>équestre</em></h2>
+      <p data-anime>L&#39;auberge accueille régulièrement des cavaliers et leurs montures. Des parcs clôturés et électrifiés sont installés chaque année, pour une ou plusieurs nuits. Le label « Gîte équestre » du CRTE Alsace a été obtenu en 2015.</p>
+      <p class="badge-label" data-anime><strong>2015</strong> label gîte équestre</p>
+    </div>
+    <figure class="media dormir-equestre-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/chevaux-1200.webp" srcset="/assets/images/chevaux-480.webp 480w, /assets/images/chevaux-800.webp 800w, /assets/images/chevaux-1200.webp 1200w" sizes="(max-width: 760px) 90vw, 40vw" alt="Deux chevaux dans l&#39;herbe haute dorée, derrière une clôture" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="dormir-classes conteneur" id="classes">
+  <h2 data-anime="lignes">Classes et périscolaires</h2>
+  <div class="cartes-deux" data-anime="cascade">
+    <article class="carte-info"><h3>Agrément Jeunesse et sports</h3><p>Des périscolaires de toute la France viennent chaque année, été comme hiver : sport, nature et saisons pour les projets pédagogiques.</p></article>
+    <article class="carte-info"><h3>Agrément Éducation nationale</h3><p>Des classes d&#39;une nuit à une semaine, avec une salle de classe à disposition si besoin.</p></article>
+  </div>
+</section>
+<section class="dormir-reserver conteneur" id="reserver">
+  <div class="dormir-reserver-carte">
+    <h2 data-anime="lignes">Comment réserver</h2>
+    <ol class="etapes" data-anime="cascade">
+      <li>Demande par écrit, avec les dates et le nombre de personnes ; réponse sous 48 heures, pensez à vos courriers indésirables.</li><li>Acompte de 50 % par virement pour confirmer ; le montant ou le mode peut varier selon les dates.</li><li>Solde sur place, par carte bancaire ou en espèces.</li><li>Les demandes non prévues ne sont pas garanties le jour même.</li>
+    </ol>
+    <p data-anime><a href="/venir#demande" class="bouton" data-libelle="Venir et réserver">Demander un séjour</a></p>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <figure class="media appel-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-nuages-mobile-640.webp 640w, /assets/images/grok/appel-nuages-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/appel-nuages-1280.webp" srcset="/assets/images/grok/appel-nuages-640.webp 640w, /assets/images/grok/appel-nuages-1280.webp 1280w, /assets/images/grok/appel-nuages-1920.webp 1920w" sizes="100vw" alt="Une mer de nuages au lever du soleil sous les crêtes des Vosges" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="appel-contenu conteneur">
+    <div class="medaillon medaillon--appel" data-effet="medaillon">
+  <svg class="medaillon-anneau" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anneau-dormir-medaillon--appel" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#anneau-dormir-medaillon--appel" textLength="508" lengthAdjust="spacing">Ferme-auberge · Markstein · 1 150 m ·</textPath></text></svg>
+  <span class="medaillon-disque"><img src="/assets/images/logo-192.png" alt="" width="141" height="96"></span>
+</div>
+    <h2 data-anime="lignes">Une table ou un lit,<br>au-dessus des <em>nuages</em></h2>
+    <p data-anime>La table se réserve par téléphone, l&#39;hébergement par une demande écrite : réponse sous 48 heures.</p>
+    <p class="appel-actions" data-anime>
+      <a href="/venir#demande" class="bouton" data-libelle="Venir et réserver" data-survol="magnetique">Demander un séjour</a>
+      <a class="bouton bouton--clair" href="tel:+33389826187" data-survol="magnetique">Réserver une table · 03 89 82 61 87</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-192.png" alt="" width="141" height="96" loading="lazy">
+      <p><strong>Auberge du Steinlebach</strong><br>Route des Crêtes, 68610 Markstein</p>
+      <p class="pied-regle">Ouvert été comme hiver, tous les jours sur réservation. Fermé le dimanche soir, hors groupes.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="tel:+33389826187">03 89 82 61 87</a><br><span class="pied-email">contact@auberge-steinlebach.com</span></p>
+      <p class="pied-petit">Table : 03 89 82 61 87<br>Hébergement : demande par e-mail</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/la-table" data-libelle="La table">La table</a></li><li><a href="/dormir" data-libelle="Dormir" aria-current="page">Dormir</a></li><li><a href="/sejours" data-libelle="Séjours et sorties">Séjours et sorties</a></li><li><a href="/groupes" data-libelle="Groupes et fêtes">Groupes et fêtes</a></li><li><a href="/venir" data-libelle="Venir et réserver">Venir et réserver</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre l&#39;auberge</p>
+      <ul>
+        <li><a href="https://www.facebook.com/Auberge-Du-Steinlebach-104936636312973/" target="_blank" rel="noopener">Facebook <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="https://www.tripadvisor.fr/Restaurant_Review-g1635202-d7619199-Reviews-Auberge_Le_Steinlebach-Markstein_Haut_Rhin_Alsace.html" target="_blank" rel="noopener">Avis sur Tripadvisor <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-soutien">
+    <img src="/assets/images/partenaires/haut-rhin.png" alt="Alsace, Conseil départemental du Haut-Rhin" width="299" height="96" loading="lazy">
+    <p>Avec le soutien du Conseil départemental du Haut-Rhin</p>
+  </div>
+  <div class="conteneur pied-bas">
+    <p id="confidentialite">Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de présentation : formulaires et réservations simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33389826187">Appeler</a>
+  <a class="bouton" href="/venir#demande" data-libelle="Venir et réserver">Demander un séjour</a>
+</div>
+</body>
+</html>

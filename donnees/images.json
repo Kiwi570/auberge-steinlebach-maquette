@@ -1,0 +1,2381 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-clair.png",
+    "role": "logo",
+    "alt": "Auberge du Steinlebach",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "07933241362ca45d",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 10618,
+      "logo-480.webp": 22796
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Auberge du Steinlebach\", sizes: '240px' })"
+  },
+  "ouverture-hiver": {
+    "nom": "ouverture-hiver",
+    "source": "recu/auberge-steinlebach.jpg",
+    "role": "ouverture",
+    "alt": "L'auberge sous la neige, au pied des pistes du Markstein, par grand ciel bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f04475b89a99dc22",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "41% 41%",
+    "sujet": {
+      "x": 13.2,
+      "y": 19.9,
+      "l": 54.4,
+      "h": 43.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 208,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ouverture-hiver-640.webp",
+      "ouverture-hiver-1280.webp",
+      "ouverture-hiver-1920.webp",
+      "ouverture-hiver-mobile-640.webp",
+      "ouverture-hiver-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-hiver-640.webp": 33090,
+      "ouverture-hiver-1280.webp": 117960,
+      "ouverture-hiver-1920.webp": 234882,
+      "ouverture-hiver-mobile-640.webp": 71458,
+      "ouverture-hiver-mobile-1080.webp": 134366
+    },
+    "media": "c.media({ nom: 'ouverture-hiver', alt: \"L'auberge sous la neige, au pied des pistes du Markstein, par grand ciel bleu\", cadrage: '41% 41%', cadrageMobile: '50% 50%', sizes: '100vw', priorite: true })"
+  },
+  "ouverture-ete": {
+    "nom": "ouverture-ete",
+    "source": "recu/propos-auberge.jpg",
+    "role": "ouverture",
+    "alt": "L'auberge vue d'en haut, posée dans les chaumes vertes entre les forêts",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d8e860d40be052ed",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 54%"
+    },
+    "cadrage": "45% 46%",
+    "sujet": {
+      "x": 28.8,
+      "y": 42.2,
+      "l": 30.5,
+      "h": 12.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.6,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 203,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1328
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ouverture-ete-640.webp",
+      "ouverture-ete-1280.webp",
+      "ouverture-ete-1920.webp",
+      "ouverture-ete-mobile-640.webp",
+      "ouverture-ete-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-ete-640.webp": 35296,
+      "ouverture-ete-1280.webp": 123334,
+      "ouverture-ete-1920.webp": 224602,
+      "ouverture-ete-mobile-640.webp": 90378,
+      "ouverture-ete-mobile-1080.webp": 168136
+    },
+    "media": "c.media({ nom: 'ouverture-ete', alt: \"L'auberge vue d'en haut, posée dans les chaumes vertes entre les forêts\", cadrage: '45% 46%', cadrageMobile: '50% 54%', sizes: '100vw', priorite: true })"
+  },
+  "chalet": {
+    "nom": "chalet",
+    "source": "recu/auberge-steinlebach-3.jpg",
+    "role": "galerie",
+    "alt": "La façade de l'auberge : bardeaux de bois, balcon rouge et volets verts",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "99fee298ad4070dd",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 10.2,
+      "l": 100,
+      "h": 68.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 709,
+      "top": 0,
+      "width": 1062,
+      "height": 1328,
+      "source": [
+        2000,
+        1328
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,22 fois (source de 1062 px après recadrage)"
+    ],
+    "fichiers": [
+      "chalet-640.webp",
+      "chalet-1024.webp",
+      "chalet-1300.webp"
+    ],
+    "poids": {
+      "chalet-640.webp": 90670,
+      "chalet-1024.webp": 190368,
+      "chalet-1300.webp": 237574
+    },
+    "media": "c.media({ nom: 'chalet', alt: \"La façade de l'auberge : bardeaux de bois, balcon rouge et volets verts\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "chaumes": {
+    "nom": "chaumes",
+    "source": "recu/auberge-steinlebach-5.jpg",
+    "role": "galerie",
+    "alt": "Les chaumes d'été autour de l'auberge, herbe verte et forêts sous un ciel de nuages",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e0369c40090d6a76",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 52%",
+    "sujet": {
+      "x": 29.4,
+      "y": 30.5,
+      "l": 45.6,
+      "h": 41.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chaumes-640.webp",
+      "chaumes-1024.webp",
+      "chaumes-1600.webp"
+    ],
+    "poids": {
+      "chaumes-640.webp": 59572,
+      "chaumes-1024.webp": 147422,
+      "chaumes-1600.webp": 271374
+    },
+    "media": "c.media({ nom: 'chaumes', alt: \"Les chaumes d'été autour de l'auberge, herbe verte et forêts sous un ciel de nuages\", cadrage: '51% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "coucher": {
+    "nom": "coucher",
+    "source": "recu/auberge-steinlebach-4.jpg",
+    "role": "vignette",
+    "alt": "Coucher de soleil doré sur la neige des crêtes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1aec6435c2488363",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "56% 57%",
+    "sujet": {
+      "x": 22.1,
+      "y": 30.9,
+      "l": 70.6,
+      "h": 48.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "coucher-640.webp",
+      "coucher-800.webp"
+    ],
+    "poids": {
+      "coucher-640.webp": 22010,
+      "coucher-800.webp": 33452
+    },
+    "media": "c.media({ nom: 'coucher', alt: \"Coucher de soleil doré sur la neige des crêtes\", cadrage: '56% 57%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "givre": {
+    "nom": "givre",
+    "source": "recu/prochainement-2.jpg",
+    "role": "vignette",
+    "alt": "Branches couvertes de givre devant les pistes enneigées",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7b0877f244a68aaf",
+    "ratio": "4:3",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "54% 55%",
+    "sujet": {
+      "x": 27.9,
+      "y": 36.8,
+      "l": 54.4,
+      "h": 33.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 960,
+      "height": 720,
+      "source": [
+        960,
+        720
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "960 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "givre-640.webp"
+    ],
+    "poids": {
+      "givre-640.webp": 48318
+    },
+    "media": "c.media({ nom: 'givre', alt: \"Branches couvertes de givre devant les pistes enneigées\", cadrage: '54% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "plat-choucroute": {
+    "nom": "plat-choucroute",
+    "source": "recu/auberge-steinlebach-11.jpg",
+    "role": "galerie",
+    "alt": "Assiette de choucroute garnie : saucisses, lard, pomme de terre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6ef5cc819b979992",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 6.3,
+      "l": 100,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 150,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-choucroute-480.webp",
+      "plat-choucroute-800.webp",
+      "plat-choucroute-1200.webp"
+    ],
+    "poids": {
+      "plat-choucroute-480.webp": 24638,
+      "plat-choucroute-800.webp": 52550,
+      "plat-choucroute-1200.webp": 92156
+    },
+    "media": "c.media({ nom: 'plat-choucroute', alt: \"Assiette de choucroute garnie : saucisses, lard, pomme de terre\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "plat-plateau": {
+    "nom": "plat-plateau",
+    "source": "recu/auberge-steinlebach-12.jpg",
+    "role": "galerie",
+    "alt": "Grand plateau de charcuteries, saucisses et pommes de terre pour un groupe",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f27b763e1734b9d6",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "49% 52%",
+    "sujet": {
+      "x": 0.7,
+      "y": 23.8,
+      "l": 97.7,
+      "h": 64.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-plateau-640.webp",
+      "plat-plateau-1024.webp"
+    ],
+    "poids": {
+      "plat-plateau-640.webp": 48218,
+      "plat-plateau-1024.webp": 99452
+    },
+    "media": "c.media({ nom: 'plat-plateau', alt: \"Grand plateau de charcuteries, saucisses et pommes de terre pour un groupe\", cadrage: '49% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "plat-chevre": {
+    "nom": "plat-chevre",
+    "source": "recu/auberge-steinlebach-6.jpg",
+    "role": "galerie",
+    "alt": "Salade de chèvre chaud sur toasts, herbes fraîches",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d5c79c2be34be588",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 5.1,
+      "l": 100,
+      "h": 86.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 190,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-chevre-480.webp",
+      "plat-chevre-800.webp",
+      "plat-chevre-1200.webp"
+    ],
+    "poids": {
+      "plat-chevre-480.webp": 33788,
+      "plat-chevre-800.webp": 72274,
+      "plat-chevre-1200.webp": 128480
+    },
+    "media": "c.media({ nom: 'plat-chevre', alt: \"Salade de chèvre chaud sur toasts, herbes fraîches\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "plat-fleischnacka": {
+    "nom": "plat-fleischnacka",
+    "source": "recu/auberge-steinlebach-7.jpg",
+    "role": "galerie",
+    "alt": "Fleischnacka dorés, roulés de pâte et de viande, filet de sauce",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9e3d2f0b20e1a114",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 35%",
+    "sujet": {
+      "x": 27.1,
+      "y": 16.2,
+      "l": 47.1,
+      "h": 35.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 270,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-fleischnacka-480.webp",
+      "plat-fleischnacka-800.webp",
+      "plat-fleischnacka-1200.webp"
+    ],
+    "poids": {
+      "plat-fleischnacka-480.webp": 28472,
+      "plat-fleischnacka-800.webp": 59992,
+      "plat-fleischnacka-1200.webp": 103608
+    },
+    "media": "c.media({ nom: 'plat-fleischnacka', alt: \"Fleischnacka dorés, roulés de pâte et de viande, filet de sauce\", cadrage: '50% 35%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "plat-tourte": {
+    "nom": "plat-tourte",
+    "source": "recu/auberge-steinlebach-9.jpg",
+    "role": "galerie",
+    "alt": "Part de tourte et sa sauce crémeuse, rondelle de citron",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a174c0d58b580fdc",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 10.5,
+      "l": 100,
+      "h": 79.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 230,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-tourte-480.webp",
+      "plat-tourte-800.webp",
+      "plat-tourte-1200.webp"
+    ],
+    "poids": {
+      "plat-tourte-480.webp": 27056,
+      "plat-tourte-800.webp": 54876,
+      "plat-tourte-1200.webp": 94028
+    },
+    "media": "c.media({ nom: 'plat-tourte', alt: \"Part de tourte et sa sauce crémeuse, rondelle de citron\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "plat-quiche": {
+    "nom": "plat-quiche",
+    "source": "recu/auberge-steinlebach-10.jpg",
+    "role": "galerie",
+    "alt": "Part de quiche et salade composée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fa8f320b25849b21",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 34%",
+    "sujet": {
+      "x": 24,
+      "y": 14.7,
+      "l": 52.9,
+      "h": 36.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 170,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-quiche-480.webp",
+      "plat-quiche-800.webp"
+    ],
+    "poids": {
+      "plat-quiche-480.webp": 32988,
+      "plat-quiche-800.webp": 69154
+    },
+    "media": "c.media({ nom: 'plat-quiche', alt: \"Part de quiche et salade composée\", cadrage: '50% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "plat-asperges": {
+    "nom": "plat-asperges",
+    "source": "recu/auberge-steinlebach-13.jpg",
+    "role": "galerie",
+    "alt": "Asperges blanches, jambon cru et trois sauces",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "371591db0f8c35e4",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "48% 40%",
+    "sujet": {
+      "x": 30.9,
+      "y": 9.9,
+      "l": 35.3,
+      "h": 58.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-asperges-480.webp",
+      "plat-asperges-800.webp"
+    ],
+    "poids": {
+      "plat-asperges-480.webp": 18690,
+      "plat-asperges-800.webp": 35656
+    },
+    "media": "c.media({ nom: 'plat-asperges', alt: \"Asperges blanches, jambon cru et trois sauces\", cadrage: '48% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "plat-truite": {
+    "nom": "plat-truite",
+    "source": "recu/auberge-steinlebach-15.jpg",
+    "role": "galerie",
+    "alt": "Truite en sauce, gratin et légumes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "63d5072b8655310e",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 10.6,
+      "l": 100,
+      "h": 87.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 250,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-truite-480.webp",
+      "plat-truite-800.webp"
+    ],
+    "poids": {
+      "plat-truite-480.webp": 34172,
+      "plat-truite-800.webp": 69618
+    },
+    "media": "c.media({ nom: 'plat-truite', alt: \"Truite en sauce, gratin et légumes\", cadrage: '50% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "barbecue": {
+    "nom": "barbecue",
+    "source": "recu/auberge-steinlebach-8.jpg",
+    "role": "galerie",
+    "alt": "Brochettes et saucisses sur le grand barbecue, devant les pistes d'été",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f2e80ba969badd5a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "50% 69%",
+    "sujet": {
+      "x": 29.5,
+      "y": 55.9,
+      "l": 38.9,
+      "h": 26.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 64,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        1921,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "barbecue-480.webp",
+      "barbecue-800.webp",
+      "barbecue-1024.webp"
+    ],
+    "poids": {
+      "barbecue-480.webp": 47422,
+      "barbecue-800.webp": 119498,
+      "barbecue-1024.webp": 182862
+    },
+    "media": "c.media({ nom: 'barbecue', alt: \"Brochettes et saucisses sur le grand barbecue, devant les pistes d'été\", cadrage: '50% 69%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "chambre": {
+    "nom": "chambre",
+    "source": "recu/auberge-steinlebach-2.jpg",
+    "role": "galerie",
+    "alt": "Chambre double, couvre-lit à carreaux rouges, fenêtre sur la forêt",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "10e0d7a37bb4805c",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 30.2,
+      "y": 32.4,
+      "l": 39.9,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 229,
+      "top": 0,
+      "width": 1771,
+      "height": 1328,
+      "source": [
+        2000,
+        1328
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-640.webp",
+      "chambre-1024.webp"
+    ],
+    "poids": {
+      "chambre-640.webp": 36216,
+      "chambre-1024.webp": 70970
+    },
+    "media": "c.media({ nom: 'chambre', alt: \"Chambre double, couvre-lit à carreaux rouges, fenêtre sur la forêt\", cadrage: '50% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-2": {
+    "nom": "chambre-2",
+    "source": "recu/auberge-steinlebach-18.jpg",
+    "role": "galerie",
+    "alt": "Chambre à deux lits avec lavabo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b4c725c1bcbfe902",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "56% 50%",
+    "sujet": {
+      "x": 47.1,
+      "y": 41.6,
+      "l": 28.9,
+      "h": 27.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-2-640.webp",
+      "chambre-2-1024.webp"
+    ],
+    "poids": {
+      "chambre-2-640.webp": 28756,
+      "chambre-2-1024.webp": 60934
+    },
+    "media": "c.media({ nom: 'chambre-2', alt: \"Chambre à deux lits avec lavabo\", cadrage: '56% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "dortoir": {
+    "nom": "dortoir",
+    "source": "recu/auberge-steinlebach-17.jpg",
+    "role": "galerie",
+    "alt": "Dortoir sous les combles, lits superposés en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f14a29e5d21bb3e2",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 22.8,
+      "y": 22.4,
+      "l": 35.6,
+      "h": 47.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1771,
+      "height": 1328,
+      "source": [
+        2000,
+        1328
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dortoir-640.webp",
+      "dortoir-1024.webp"
+    ],
+    "poids": {
+      "dortoir-640.webp": 36110,
+      "dortoir-1024.webp": 71712
+    },
+    "media": "c.media({ nom: 'dortoir', alt: \"Dortoir sous les combles, lits superposés en bois\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chevaux": {
+    "nom": "chevaux",
+    "source": "recu/auberge-steinlebach-21.jpg",
+    "role": "galerie",
+    "alt": "Deux chevaux dans l'herbe haute dorée, derrière une clôture",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "35e7b257e74f3d40",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "69% 46%",
+    "sujet": {
+      "x": 57.4,
+      "y": 36.8,
+      "l": 23.5,
+      "h": 17.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 1280,
+      "source": [
+        1280,
+        1280
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chevaux-480.webp",
+      "chevaux-800.webp",
+      "chevaux-1200.webp"
+    ],
+    "poids": {
+      "chevaux-480.webp": 35056,
+      "chevaux-800.webp": 79450,
+      "chevaux-1200.webp": 137622
+    },
+    "media": "c.media({ nom: 'chevaux', alt: \"Deux chevaux dans l'herbe haute dorée, derrière une clôture\", cadrage: '69% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "raquettes-groupe": {
+    "nom": "raquettes-groupe",
+    "source": "recu/raquettes-neige-batons-fournis.jpg",
+    "role": "galerie",
+    "alt": "Groupe en raquettes sous les sapins enneigés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1d08bec40a1b3cc4",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "72% 75%",
+    "sujet": {
+      "x": 67.3,
+      "y": 66,
+      "l": 9.5,
+      "h": 31.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 2,
+      "top": 0,
+      "width": 1278,
+      "height": 852,
+      "source": [
+        1280,
+        852
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "raquettes-groupe-640.webp",
+      "raquettes-groupe-1024.webp"
+    ],
+    "poids": {
+      "raquettes-groupe-640.webp": 74704,
+      "raquettes-groupe-1024.webp": 174782
+    },
+    "media": "c.media({ nom: 'raquettes-groupe', alt: \"Groupe en raquettes sous les sapins enneigés\", cadrage: '72% 75%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "fatbike": {
+    "nom": "fatbike",
+    "source": "recu/vttae-neige.jpg",
+    "role": "galerie",
+    "alt": "Vélo électrique à gros pneus sur un chemin enneigé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2cc37a3f705af388",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "50% 36%",
+    "sujet": {
+      "x": 21,
+      "y": 16.1,
+      "l": 57,
+      "h": 65.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 740,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "fatbike-480.webp",
+      "fatbike-800.webp",
+      "fatbike-1024.webp"
+    ],
+    "poids": {
+      "fatbike-480.webp": 61452,
+      "fatbike-800.webp": 141784,
+      "fatbike-1024.webp": 205308
+    },
+    "media": "c.media({ nom: 'fatbike', alt: \"Vélo électrique à gros pneus sur un chemin enneigé\", cadrage: '50% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "parapente": {
+    "nom": "parapente",
+    "source": "recu/venez-tester-mini-golf.jpg",
+    "role": "galerie",
+    "alt": "Parapente orange au décollage au-dessus des vallées",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8552d4dacd5da25b",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "47% 32%",
+    "sujet": {
+      "x": 15.6,
+      "y": 5.3,
+      "l": 84.4,
+      "h": 35.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 404,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1200 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 720 px après recadrage)"
+    ],
+    "fichiers": [
+      "parapente-480.webp",
+      "parapente-800.webp"
+    ],
+    "poids": {
+      "parapente-480.webp": 38132,
+      "parapente-800.webp": 77570
+    },
+    "media": "c.media({ nom: 'parapente', alt: \"Parapente orange au décollage au-dessus des vallées\", cadrage: '47% 32%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "vtt-ete": {
+    "nom": "vtt-ete",
+    "source": "recu/parcours-s-adressent-tous.jpg",
+    "role": "galerie",
+    "alt": "Vététiste sur un sentier d'été face aux montagnes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c27d98554defedf2",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 25.4,
+      "y": 24.8,
+      "l": 49,
+      "h": 61.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 187,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vtt-ete-480.webp",
+      "vtt-ete-800.webp",
+      "vtt-ete-1024.webp"
+    ],
+    "poids": {
+      "vtt-ete-480.webp": 81030,
+      "vtt-ete-800.webp": 198912,
+      "vtt-ete-1024.webp": 288814
+    },
+    "media": "c.media({ nom: 'vtt-ete', alt: \"Vététiste sur un sentier d'été face aux montagnes\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "buffet": {
+    "nom": "buffet",
+    "source": "recu/team-building.jpg",
+    "role": "galerie",
+    "alt": "Buffet dressé pour un groupe dans une salle de l'auberge",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3c9321969956c2d3",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 25,
+      "y": 31.1,
+      "l": 62.7,
+      "h": 52.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 103,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "buffet-480.webp",
+      "buffet-800.webp",
+      "buffet-1024.webp"
+    ],
+    "poids": {
+      "buffet-480.webp": 37828,
+      "buffet-800.webp": 79850,
+      "buffet-1024.webp": 114308
+    },
+    "media": "c.media({ nom: 'buffet', alt: \"Buffet dressé pour un groupe dans une salle de l'auberge\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/sejours-ouverture": {
+    "nom": "grok/sejours-ouverture",
+    "source": "recu/grok/sejours-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Randonneurs en raquettes à la frontale sur une crête enneigée, à l'heure bleue",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "2cf97c26d3b295f3",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 65%"
+    },
+    "cadrage": "52% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 38.9,
+      "l": 100,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.84,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/sejours-ouverture-640.webp",
+      "grok/sejours-ouverture-1280.webp",
+      "grok/sejours-ouverture-1920.webp",
+      "grok/sejours-ouverture-mobile-640.webp",
+      "grok/sejours-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/sejours-ouverture-640.webp": 34660,
+      "grok/sejours-ouverture-1280.webp": 110130,
+      "grok/sejours-ouverture-1920.webp": 177466,
+      "grok/sejours-ouverture-mobile-640.webp": 109710,
+      "grok/sejours-ouverture-mobile-1080.webp": 229124
+    },
+    "media": "c.media({ nom: 'grok/sejours-ouverture', alt: \"Randonneurs en raquettes à la frontale sur une crête enneigée, à l'heure bleue\", cadrage: '52% 66%', cadrageMobile: '48% 65%', sizes: '100vw', priorite: true })"
+  },
+  "grok/dormir-ouverture": {
+    "nom": "grok/dormir-ouverture",
+    "source": "recu/grok/dormir-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une fenêtre ouverte au lever du jour sur les crêtes enneigées et la mer de nuages",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "40f4f6fc440244a3",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "55% 50%"
+    },
+    "cadrage": "58% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/dormir-ouverture-640.webp",
+      "grok/dormir-ouverture-1280.webp",
+      "grok/dormir-ouverture-1920.webp",
+      "grok/dormir-ouverture-mobile-640.webp",
+      "grok/dormir-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/dormir-ouverture-640.webp": 30350,
+      "grok/dormir-ouverture-1280.webp": 94416,
+      "grok/dormir-ouverture-1920.webp": 158890,
+      "grok/dormir-ouverture-mobile-640.webp": 66840,
+      "grok/dormir-ouverture-mobile-1080.webp": 146014
+    },
+    "media": "c.media({ nom: 'grok/dormir-ouverture', alt: \"Une fenêtre ouverte au lever du jour sur les crêtes enneigées et la mer de nuages\", cadrage: '58% 47%', cadrageMobile: '55% 50%', sizes: '100vw', priorite: true })"
+  },
+  "grok/groupes-ouverture": {
+    "nom": "grok/groupes-ouverture",
+    "source": "recu/grok/groupes-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Un groupe d'amis marche sur un sentier de crête en été, vu de dos",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "697c16351a66b8f2",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 51%"
+    },
+    "cadrage": "49% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/groupes-ouverture-640.webp",
+      "grok/groupes-ouverture-1280.webp",
+      "grok/groupes-ouverture-1920.webp",
+      "grok/groupes-ouverture-mobile-640.webp",
+      "grok/groupes-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/groupes-ouverture-640.webp": 51420,
+      "grok/groupes-ouverture-1280.webp": 166000,
+      "grok/groupes-ouverture-1920.webp": 272544,
+      "grok/groupes-ouverture-mobile-640.webp": 144906,
+      "grok/groupes-ouverture-mobile-1080.webp": 253798
+    },
+    "media": "c.media({ nom: 'grok/groupes-ouverture', alt: \"Un groupe d'amis marche sur un sentier de crête en été, vu de dos\", cadrage: '49% 43%', cadrageMobile: '49% 51%', sizes: '100vw', priorite: true })"
+  },
+  "grok/venir-ouverture": {
+    "nom": "grok/venir-ouverture",
+    "source": "recu/grok/venir-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Un chemin enneigé, traces de skis et de raquettes, entre les piquets de clôture",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1df551cd1dc1b584",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 64%"
+    },
+    "cadrage": "55% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/venir-ouverture-640.webp",
+      "grok/venir-ouverture-1280.webp",
+      "grok/venir-ouverture-1920.webp",
+      "grok/venir-ouverture-mobile-640.webp",
+      "grok/venir-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/venir-ouverture-640.webp": 30860,
+      "grok/venir-ouverture-1280.webp": 94344,
+      "grok/venir-ouverture-1920.webp": 153566,
+      "grok/venir-ouverture-mobile-640.webp": 116988,
+      "grok/venir-ouverture-mobile-1080.webp": 238940
+    },
+    "media": "c.media({ nom: 'grok/venir-ouverture', alt: \"Un chemin enneigé, traces de skis et de raquettes, entre les piquets de clôture\", cadrage: '55% 51%', cadrageMobile: '49% 64%', sizes: '100vw', priorite: true })"
+  },
+  "grok/appel-nuages": {
+    "nom": "grok/appel-nuages",
+    "source": "recu/grok/appel-nuages.jpg",
+    "role": "section-fond",
+    "alt": "Une mer de nuages au lever du soleil sous les crêtes des Vosges",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "23af94145c5fc8c1",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 65%"
+    },
+    "cadrage": "57% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 22.2,
+      "l": 100,
+      "h": 77.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/appel-nuages-640.webp",
+      "grok/appel-nuages-1280.webp",
+      "grok/appel-nuages-1920.webp",
+      "grok/appel-nuages-mobile-640.webp",
+      "grok/appel-nuages-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/appel-nuages-640.webp": 33204,
+      "grok/appel-nuages-1280.webp": 103724,
+      "grok/appel-nuages-1920.webp": 166288,
+      "grok/appel-nuages-mobile-640.webp": 93668,
+      "grok/appel-nuages-mobile-1080.webp": 192806
+    },
+    "media": "c.media({ nom: 'grok/appel-nuages', alt: \"Une mer de nuages au lever du soleil sous les crêtes des Vosges\", cadrage: '57% 66%', cadrageMobile: '46% 65%', sizes: '100vw' })"
+  },
+  "grok/brume-404": {
+    "nom": "grok/brume-404",
+    "source": "recu/grok/brume-404.jpg",
+    "role": "404",
+    "alt": "Un panneau de randonnée vide qui disparaît dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2f6218a9040d0ff3",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "55% 87%"
+    },
+    "cadrage": "40% 55%",
+    "sujet": {
+      "x": 3.1,
+      "y": 33.3,
+      "l": 96.9,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/brume-404-640.webp",
+      "grok/brume-404-1280.webp",
+      "grok/brume-404-1920.webp",
+      "grok/brume-404-mobile-640.webp",
+      "grok/brume-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/brume-404-640.webp": 27872,
+      "grok/brume-404-1280.webp": 88222,
+      "grok/brume-404-1920.webp": 143404,
+      "grok/brume-404-mobile-640.webp": 70544,
+      "grok/brume-404-mobile-1080.webp": 145316
+    },
+    "media": "c.media({ nom: 'grok/brume-404', alt: \"Un panneau de randonnée vide qui disparaît dans la brume\", cadrage: '40% 55%', cadrageMobile: '55% 87%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "grok/raclette": {
+    "nom": "grok/raclette",
+    "source": "recu/grok/raclette.jpg",
+    "role": "galerie",
+    "alt": "Fromage à raclette qui fond, pommes de terre sur la planche",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "06f5f61074c880cb",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 106,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/raclette-480.webp",
+      "grok/raclette-800.webp",
+      "grok/raclette-1024.webp"
+    ],
+    "poids": {
+      "grok/raclette-480.webp": 52772,
+      "grok/raclette-800.webp": 112674,
+      "grok/raclette-1024.webp": 156148
+    },
+    "media": "c.media({ nom: 'grok/raclette', alt: \"Fromage à raclette qui fond, pommes de terre sur la planche\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/raquettes": {
+    "nom": "grok/raquettes",
+    "source": "recu/grok/raquettes.jpg",
+    "role": "galerie",
+    "alt": "Raquettes et bâtons plantés dans la neige à l'heure bleue",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "775022c1f1595436",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "52% 51%",
+    "sujet": {
+      "x": 4.5,
+      "y": 17.6,
+      "l": 90.9,
+      "h": 75
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/raquettes-480.webp",
+      "grok/raquettes-800.webp",
+      "grok/raquettes-1024.webp"
+    ],
+    "poids": {
+      "grok/raquettes-480.webp": 67128,
+      "grok/raquettes-800.webp": 147120,
+      "grok/raquettes-1024.webp": 203840
+    },
+    "media": "c.media({ nom: 'grok/raquettes', alt: \"Raquettes et bâtons plantés dans la neige à l'heure bleue\", cadrage: '52% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  }
+}

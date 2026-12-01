@@ -1,0 +1,25 @@
+… fichiers
+  fait en 0 s
+… mesures
+  19/77
+  41/77
+  60/77
+  fait en 118 s
+… mesures:balayage
+  fait en 36 s
+… films
+  fait en 153 s
+… parcours:intro
+  fait en 66 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 136 s
+… parcours:hauteur
+  fait en 50 s
+… parcours:projet
+  fait en 0 s
+
+Échecs : 12 · À regarder : 13 · Non lancé : 1 (dont 1 requis : audit INCOMPLET)
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --seulement=fichiers,mesures,films,parcours
+Rapport : /home/claude/auberge-steinlebach-maquette/_audit/rapport/rapport.md (passe 20261130-190331-standard-partiel)

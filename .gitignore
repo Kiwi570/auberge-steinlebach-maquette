@@ -1,0 +1,4 @@
+.vercel
+node_modules
+.DS_Store
+_suivi/node_modules

@@ -1,0 +1,94 @@
+{
+  "dates": [
+    {
+      "id": "nouvel-an", "type": "Séjours", "debut": "2026-12-29", "fin": "2027-01-01",
+      "titre": "Séjour Nouvel An au Markstein",
+      "quand": "Du mardi 29 décembre 2026 au vendredi 1er janvier 2027, 4 jours",
+      "prix": "490 €", "unite": "le séjour en chambre",
+      "texte": "Finir l'année en pleine nature, encadré par un guide de montagne diplômé, puis changer d'année ensemble autour d'une soirée copieuse et animée.",
+      "inclus": ["Balades en raquettes encadrées par un accompagnateur en montagne", "Repas du soir et soirée du Nouvel An", "Hébergement en chambre", "Matériel compris si besoin"],
+      "niveau": "Niveau 2 sur 5 · à pied s'il manque de neige",
+      "image": "coucher", "imageAlt": "Coucher de soleil doré sur la neige des crêtes"
+    },
+    {
+      "id": "reveillon", "type": "Soirées", "debut": "2026-12-31", "fin": "",
+      "titre": "Réveillon du Nouvel An",
+      "quand": "Jeudi 31 décembre 2026",
+      "prix": "190 €", "unite": "par personne",
+      "texte": "La dernière soirée de l'année à l'auberge, de l'apéritif au petit-déjeuner du premier matin.",
+      "inclus": ["Apéritif et repas", "Animation et soirée dansante", "Nuit à l'auberge", "Petit-déjeuner"],
+      "niveau": "",
+      "image": "", "imageAlt": ""
+    },
+    {
+      "id": "raquettes-janvier", "type": "Week-ends", "debut": "2027-01-23T16:45", "fin": "2027-01-24T12:00",
+      "titre": "Week-end montagne : balades en raquettes",
+      "quand": "Samedi 23 janvier 2027, 16 h 45, au dimanche 24, 12 h",
+      "prix": "115 €", "unite": "le week-end",
+      "texte": "Une sortie en raquettes à la nuit tombée dans les paysages blancs, puis le repas, la nuit et le retour accompagné à la station.",
+      "inclus": ["Sortie nocturne encadrée par un accompagnateur en montagne", "Repas du soir, nuit et petit-déjeuner", "Raquettes et bâtons fournis", "Retour station accompagné"],
+      "niveau": "Niveau débutant · dès 10 ans · à pied s'il manque de neige",
+      "image": "grok/raquettes", "imageAlt": "Raquettes et bâtons plantés dans la neige à l'heure bleue"
+    },
+    {
+      "id": "raquettes-fevrier", "type": "Week-ends", "debut": "2027-02-06T16:45", "fin": "2027-02-07T12:00",
+      "titre": "Week-end montagne : balades en raquettes",
+      "quand": "Samedi 6 février 2027, 16 h 45, au dimanche 7, 12 h",
+      "prix": "115 €", "unite": "le week-end",
+      "texte": "Le même week-end, en plein cœur de l'hiver : sortie nocturne, repas, nuit et retour accompagné.",
+      "inclus": ["Sortie nocturne encadrée par un accompagnateur en montagne", "Repas du soir, nuit et petit-déjeuner", "Raquettes et bâtons fournis", "Retour station accompagné"],
+      "niveau": "Niveau débutant · dès 10 ans · à pied s'il manque de neige",
+      "image": "", "imageAlt": ""
+    },
+    {
+      "id": "raquettes-mars", "type": "Week-ends", "debut": "2027-03-06T16:45", "fin": "2027-03-07T12:00",
+      "titre": "Week-end montagne : balades en raquettes",
+      "quand": "Samedi 6 mars 2027, 16 h 45, au dimanche 7, 12 h",
+      "prix": "115 €", "unite": "le week-end",
+      "texte": "Le dernier week-end raquettes de la saison, quand les jours rallongent sur les chaumes.",
+      "inclus": ["Sortie nocturne encadrée par un accompagnateur en montagne", "Repas du soir, nuit et petit-déjeuner", "Raquettes et bâtons fournis", "Retour station accompagné"],
+      "niveau": "Niveau débutant · dès 10 ans · à pied s'il manque de neige",
+      "image": "", "imageAlt": ""
+    },
+    {
+      "id": "brame", "type": "Soirées", "debut": "2026-09-26", "fin": "",
+      "titre": "Soirée brame du cerf",
+      "quand": "Samedi 26 septembre 2026",
+      "prix": "81 €", "unite": "par personne",
+      "texte": "Repas du soir, la vie du cerf racontée en salle par un guide nature avec un diaporama, écoute libre dehors à la nuit, nuit à l'auberge et petit-déjeuner.",
+      "inclus": [],
+      "niveau": "",
+      "image": "", "imageAlt": ""
+    }
+  ],
+  "surDemande": [
+    {
+      "id": "mini-sejour", "titre": "Mini-séjour raquettes et raclette", "prix": "124 €", "unite": "le week-end",
+      "quand": "Tout l'hiver, sur réservation, de 17 h 30 au lendemain 12 h",
+      "groupe": "Groupes de 10 à 15 personnes · niveau débutant",
+      "texte": "Une session en raquettes à la nuit, la raclette à volonté, la nuit, le petit-déjeuner et le retour accompagné à la station.",
+      "reservation": "auberge", "image": "grok/raclette", "imageAlt": "Fromage à raclette qui fond, pommes de terre sur la planche"
+    },
+    {
+      "id": "nocturne-raclette", "titre": "Sortie nocturne raquettes et raclette", "prix": "67 €", "unite": "par personne",
+      "quand": "Tout l'hiver, en semaine, de 17 h à 22 h, sur réservation",
+      "groupe": "Groupes de 10 à 15 personnes · dès 10 ans",
+      "texte": "Avec un accompagnateur en montagne diplômé d'État, raquettes et bâtons fournis, puis la raclette à volonté à l'auberge.",
+      "reservation": "auberge", "image": "", "imageAlt": ""
+    },
+    {
+      "id": "ski-raquette", "titre": "Sortie nocturne ski-raquette", "prix": "49 €", "unite": "par personne",
+      "quand": "Tout l'hiver, sur réservation",
+      "groupe": "Groupes de 6 à 9 personnes · dès 10 ans",
+      "texte": "Monter comme en raquettes, glisser à la descente si l'on veut, avec un moniteur ESF et le matériel, puis la raclette à volonté.",
+      "reservation": "esf", "image": "", "imageAlt": ""
+    },
+    {
+      "id": "orientation", "titre": "Stage d'orientation", "prix": "110 €", "unite": "par personne, repas et hébergement compris",
+      "quand": "Sur demande, samedi de 14 h à 17 h et dimanche de 9 h 30 à 12 h 30",
+      "groupe": "Groupes de plus de 8 personnes",
+      "texte": "Apprendre à s'orienter, lire une carte, utiliser une boussole, préparer un itinéraire et découvrir le GPS. Déjeuner du dimanche possible, en supplément.",
+      "reservation": "auberge", "image": "", "imageAlt": ""
+    }
+  ]
+}

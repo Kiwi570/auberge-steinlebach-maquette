@@ -1,0 +1,475 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Demander un séjour",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Pratique",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de présentation : formulaires et réservations simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Ferme-auberge · Markstein · 1 150 m",
+    "anneau": "Ferme-auberge · Markstein · 1 150 m ·",
+    "logoAlt": "Auberge du Steinlebach, accueil",
+    "reserverTable": "Réserver une table",
+    "telephoneTable": "Table : 03 89 82 61 87",
+    "ouvertRegle": "Ouvert été comme hiver, tous les jours sur réservation. Fermé le dimanche soir, hors groupes.",
+    "fermeture": "Fermeture annuelle : réouverture le {date}.",
+    "hebergementEmail": "Hébergement : demande par e-mail",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "soutien": "Avec le soutien du Conseil départemental du Haut-Rhin",
+    "partenaires": "Partenaires",
+    "suivre": "Suivre l'auberge",
+    "facebook": "Facebook",
+    "tripadvisor": "Avis sur Tripadvisor",
+    "nouvelOnglet": "(nouvel onglet)",
+    "voirEte": "Voir l'auberge en été",
+    "voirHiver": "Voir l'auberge en hiver",
+    "hiver": "Hiver",
+    "ete": "Été",
+    "saisonGroupe": "Saison affichée",
+    "planIndicatif": "Plan indicatif, sans échelle",
+    "adresseTitre": "Adresse",
+    "contactTitre": "Contact"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Auberge du Steinlebach : ferme-auberge au Markstein, à 1 150 m",
+      "description": "Ferme-auberge de montagne sur la route des Crêtes, près du Markstein : cuisine de saison, chambres et dortoirs jusqu'à 64 personnes, séjours raquettes, groupes et fêtes.",
+      "nav": "Accueil",
+      "partageAlt": "L'Auberge du Steinlebach sous la neige, au pied des pistes du Markstein",
+      "accroche": "La ferme-auberge du Markstein, à 1 150 m"
+    },
+    "la-table": {
+      "titre": "La table : cuisine de saison à l'Auberge du Steinlebach",
+      "description": "La cuisine de Sandra : produits frais et de saison, repas marcaire pour les groupes, produits des fermes voisines, trois salles jusqu'à 108 personnes.",
+      "nav": "La table",
+      "partageAlt": "Assiettes de l'Auberge du Steinlebach",
+      "accroche": "La cuisine de saison de Sandra"
+    },
+    "dormir": {
+      "titre": "Dormir : chambres et dortoirs à 1 150 m, Auberge du Steinlebach",
+      "description": "Jusqu'à 64 personnes en chambres et dortoirs de 3 à 10 lits, gîte équestre labellisé, classes et périscolaires agréés.",
+      "nav": "Dormir",
+      "partageAlt": "Une fenêtre ouverte au lever du jour sur les crêtes",
+      "accroche": "Chambres et dortoirs à 1 150 m"
+    },
+    "sejours": {
+      "titre": "Séjours et sorties : Nouvel An, week-ends raquettes, Auberge du Steinlebach",
+      "description": "Séjour Nouvel An, réveillon, week-ends raquettes, sorties nocturnes et raclette, stage d'orientation : dates et prix.",
+      "nav": "Séjours et sorties",
+      "partageAlt": "Randonneurs en raquettes à la frontale sur une crête enneigée",
+      "accroche": "Séjours raquettes, Nouvel An et sorties du soir"
+    },
+    "groupes": {
+      "titre": "Groupes et fêtes : privatiser l'Auberge du Steinlebach",
+      "description": "Anniversaires, mariages, entreprises, classes et groupes en bus : l'auberge privatisée dès 35 personnes, trois salles, hébergement et activités.",
+      "nav": "Groupes et fêtes",
+      "partageAlt": "Un groupe d'amis marche sur un sentier de crête",
+      "accroche": "Dès 35 personnes, l'auberge est à vous"
+    },
+    "venir": {
+      "titre": "Venir et réserver : accès été et hiver, Auberge du Steinlebach",
+      "description": "L'été par un chemin privé, l'hiver à pied, à ski ou en raquettes depuis la station du Markstein. Demande de séjour et réservation de table.",
+      "nav": "Venir et réserver",
+      "partageAlt": "Un chemin enneigé vers les crêtes du Markstein",
+      "accroche": "À pied, à ski ou en raquettes l'hiver"
+    },
+    "404": {
+      "titre": "Page introuvable : Auberge du Steinlebach",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Un panneau dans la brume",
+      "accroche": "Perdu dans la brume"
+    }
+  },
+  "accueil": {
+    "ouv": {
+      "surtitre": "Ferme-auberge · route des Crêtes · Markstein",
+      "titre1": "L'auberge",
+      "titre2": "au-dessus des",
+      "titreMot": "nuages",
+      "texteHiver": "Une table de saison et 64 couchages à 1 150 m. L'hiver, on y monte à pied, à ski ou en raquettes depuis la station.",
+      "texteEte": "Une table de saison et 64 couchages à 1 150 m, au bout d'un chemin privé, loin des voitures.",
+      "action": "Demander un séjour",
+      "info": "Ouvert été comme hiver, sur réservation",
+      "altHiver": "L'auberge sous la neige, au pied des pistes du Markstein, par grand ciel bleu",
+      "altEte": "L'auberge vue d'en haut, posée dans les chaumes vertes entre les forêts"
+    },
+    "lieu": {
+      "surtitre": "L'auberge",
+      "titre": "Posée dans les chaumes, à 1 150 m",
+      "texte": "Un peu en retrait et en contrebas de la station du Markstein, sur la route des Crêtes. Le troupeau de la ferme voisine fournit chaque jour des produits frais, des parcs accueillent chaque année les ânes et les chevaux, et le GR 5 passe à moins d'un kilomètre.",
+      "texte2": "On y vient pour le calme, la marche, la neige et la table. Au lever du jour, depuis le Grand Ballon tout proche, le regard porte sur l'Alsace, la Suisse et l'Allemagne.",
+      "altChalet": "La façade de l'auberge : bardeaux de bois, balcon rouge et volets verts",
+      "c1": "m d'altitude",
+      "c2": "couchages en chambres et dortoirs",
+      "c3": "couverts en trois salles",
+      "c4": "label gîte équestre",
+      "altCoucher": "Coucher de soleil doré sur la neige des crêtes"
+    },
+    "table": {
+      "surtitre": "La table",
+      "titre": "La cuisine de",
+      "titreMot": "Sandra",
+      "texte": "Des produits frais et de saison, de la région. La carte change avec la production du jour : on vous la dit au téléphone ou à table.",
+      "marcaire": "Pour les groupes, sur réservation : le repas marcaire, le menu des fermes-auberges des Hautes-Vosges.",
+      "voisins": "Chez les voisins, selon les arrivages :",
+      "allergenes": "Informations sur les allergènes disponibles sur demande.",
+      "lien": "Découvrir la table"
+    },
+    "sejours": {
+      "surtitre": "Séjours et sorties",
+      "titre": "L'hiver là-haut, en",
+      "titreMot": "séjour",
+      "texte": "Des dates fixes avec un accompagnateur en montagne, et des sorties à la nuit pour les groupes, tout l'hiver.",
+      "lien": "Toutes les dates et les prix",
+      "reserver": "Réserver",
+      "prochaine": "Prochain départ",
+      "dans": "dans",
+      "jours": "jours",
+      "quandDefaut": "le 29 décembre",
+      "dansJours": "dans {n} jours",
+      "demain": "demain",
+      "aujourdhui": "aujourd'hui"
+    },
+    "dormir": {
+      "surtitre": "Dormir",
+      "titre": "Une nuit à",
+      "titreMot": "1 150 m",
+      "texte": "Jusqu'à 64 personnes, en chambres et en dortoirs. Les tarifs vous sont donnés avec la réponse à votre demande.",
+      "f1": "Chambres avec lavabo et armoire",
+      "f2": "Dortoirs de 3 à 10 lits",
+      "f3": "Douches et toilettes sur le palier",
+      "f4": "Animaux acceptés, deux personnes au minimum",
+      "lien": "Voir les chambres"
+    },
+    "groupes": {
+      "surtitre": "Groupes et fêtes",
+      "titre": "Toute l'auberge pour",
+      "titreMot": "vous",
+      "c1": "personnes suffisent pour privatiser l'auberge",
+      "c2": "couverts en trois salles, bus bienvenus",
+      "c3": "couchages pour prolonger la fête",
+      "occasions": "Anniversaires · mariages · baptêmes · communions · séminaires · classes et périscolaires",
+      "lien": "Organiser un groupe"
+    },
+    "autour": {
+      "surtitre": "Autour de l'auberge",
+      "titre": "Le Markstein en",
+      "region": "Activités autour de l'auberge",
+      "glisser": "Faites glisser pour voir la suite"
+    },
+    "venir": {
+      "surtitre": "Venir",
+      "titre": "On monte comment ?",
+      "hiver": "L'hiver, l'auberge se rejoint à pied, en raquettes ou à ski depuis la station, ou par les pistes de fond. On laisse la voiture au parking déneigé de la station, et la route y monte par Kruth ou Guebwiller.",
+      "ete": "L'été, un chemin goudronné et privé mène jusqu'à l'auberge, sans circulation.",
+      "bagages": "Bagages portés l'hiver : 45 € le trajet, sur réservation.",
+      "lien": "Tout l'accès et la réservation"
+    }
+  },
+  "plan": {
+    "station": "Station du Markstein",
+    "parking": "Parking déneigé",
+    "auberge": "Auberge du Steinlebach",
+    "altitude": "1 150 m",
+    "gr5": "GR 5",
+    "crêtes": "Route des Crêtes",
+    "kruth": "vers Kruth",
+    "guebwiller": "vers Guebwiller",
+    "ballon": "Grand Ballon",
+    "chemin": "à pied, à ski ou en raquettes",
+    "titre": "Plan de l'accès à l'auberge depuis la station du Markstein"
+  },
+  "appel": {
+    "titreMot": "nuages",
+    "texte": "La table se réserve par téléphone, l'hébergement par une demande écrite : réponse sous 48 heures.",
+    "sejour": "Demander un séjour",
+    "alt": "Une mer de nuages au lever du soleil sous les crêtes des Vosges",
+    "titre1": "Une table ou un lit,",
+    "titre2": "au-dessus des"
+  },
+  "table": {
+    "ouv": {
+      "surtitre": "La table de l'auberge",
+      "titre1": "La cuisine",
+      "titre2": "de",
+      "titreMot": "Sandra",
+      "texte": "Produits frais et de saison, carte qui suit la production du jour, et pour les groupes le repas marcaire, sur réservation.",
+      "info": "Réservation de table par téléphone"
+    },
+    "cuisine": {
+      "titre": "Ce qu'il y a dans l'assiette",
+      "texte": "Sandra cuisine surtout des produits frais et de saison, de la région. La carte évolue, et les plats dépendent de la production du jour : elle se découvre à table ou au téléphone.",
+      "texte2": "Les régimes alimentaires se signalent à l'avance, au moment de réserver.",
+      "allergenes": "Informations sur les allergènes disponibles sur demande."
+    },
+    "assiettes": {
+      "titre": "Quelques assiettes de la maison",
+      "texte": "Photos de l'auberge. La carte change : demandez celle du jour.",
+      "region": "Assiettes de l'auberge",
+      "glisser": "Faites glisser pour voir les assiettes"
+    },
+    "marcaire": {
+      "titre": "Le repas",
+      "titreMot": "marcaire",
+      "texte": "Le marcaire, c'est le vacher des hautes chaumes. Son repas est le menu traditionnel des fermes-auberges des Hautes-Vosges. À l'auberge, il se prépare pour les groupes, sur réservation.",
+      "action": "Le demander pour un groupe",
+      "alt": "Grand plateau de charcuteries, saucisses et pommes de terre pour un groupe"
+    },
+    "voisins": {
+      "titre": "Les fromages des voisins",
+      "texte": "L'auberge vend les produits de ses voisins, selon les arrivages. Un important troupeau de la ferme d'à côté fournit chaque jour des produits frais.",
+      "munster": "Munster",
+      "munsterTexte": "Le fromage des hautes vallées vosgiennes.",
+      "bargkass": "Bargkass",
+      "bargkassTexte": "Le « fromage de montagne », à pâte pressée.",
+      "gendarme": "Gendarme",
+      "gendarmeTexte": "La saucisse sèche et fumée de l'Est.",
+      "plus": "Et d'autres produits, selon ce qui arrive."
+    },
+    "salles": {
+      "titre": "Trois salles, jusqu'à",
+      "titreMot": "108",
+      "titreFin": "couverts",
+      "texte": "Les groupes en bus sont bienvenus : le grand parking permet aux bus de faire demi-tour. Une salle privée accueille les anniversaires, baptêmes, communions et repas de famille, avec un menu à définir ensemble.",
+      "barbecue": "L'été, le grand barbecue devant les pistes",
+      "action": "Organiser un repas de groupe"
+    }
+  },
+  "dormir": {
+    "ouv": {
+      "surtitre": "Dormir à l'auberge",
+      "titre1": "Se réveiller",
+      "titre2": "au-dessus des",
+      "titreMot": "nuages",
+      "texte": "Jusqu'à 64 personnes en chambres et en dortoirs, deux personnes au minimum.",
+      "info": "Tarifs donnés avec la réponse à votre demande",
+      "alt": "Une fenêtre ouverte au lever du jour sur les crêtes enneigées et la mer de nuages"
+    },
+    "chambres": {
+      "titre": "Les chambres",
+      "texte": "Chaque chambre a son lavabo et son armoire. Douches et toilettes sont sur le palier du premier étage. Prévoyez vos affaires de toilette.",
+      "alt1": "Chambre double, couvre-lit à carreaux rouges, fenêtre sur la forêt",
+      "alt2": "Chambre à deux lits avec lavabo"
+    },
+    "dortoirs": {
+      "titre": "Les dortoirs",
+      "texte": "De 3 à 10 lits, pour les familles, les bandes d'amis et les groupes. Prévoyez un sac de couchage et vos affaires de toilette.",
+      "alt": "Dortoir sous les combles, lits superposés en bois"
+    },
+    "apporter": {
+      "titre": "Dans le sac",
+      "a1": "Affaires de toilette",
+      "a2": "Sac de couchage pour les dortoirs",
+      "a3": "Chaussures de marche, et l'hiver de quoi monter dans la neige",
+      "a4": "Le régime alimentaire, à signaler avant de venir"
+    },
+    "equestre": {
+      "titre": "Gîte",
+      "titreMot": "équestre",
+      "texte": "L'auberge accueille régulièrement des cavaliers et leurs montures. Des parcs clôturés et électrifiés sont installés chaque année, pour une ou plusieurs nuits. Le label « Gîte équestre » du CRTE Alsace a été obtenu en 2015.",
+      "alt": "Deux chevaux dans l'herbe haute dorée, derrière une clôture"
+    },
+    "classes": {
+      "titre": "Classes et périscolaires",
+      "jeunesse": "Agrément Jeunesse et sports",
+      "jeunesseTexte": "Des périscolaires de toute la France viennent chaque année, été comme hiver : sport, nature et saisons pour les projets pédagogiques.",
+      "education": "Agrément Éducation nationale",
+      "educationTexte": "Des classes d'une nuit à une semaine, avec une salle de classe à disposition si besoin."
+    },
+    "conditions": {
+      "titre": "Comment réserver",
+      "c1": "Demande par écrit, avec les dates et le nombre de personnes ; réponse sous 48 heures, pensez à vos courriers indésirables.",
+      "c2": "Acompte de 50 % par virement pour confirmer ; le montant ou le mode peut varier selon les dates.",
+      "c3": "Solde sur place, par carte bancaire ou en espèces.",
+      "c4": "Les demandes non prévues ne sont pas garanties le jour même.",
+      "action": "Demander un séjour"
+    }
+  },
+  "sejours": {
+    "ouv": {
+      "surtitre": "Séjours et sorties",
+      "titre1": "Prochain départ",
+      "texte": "Des séjours et des week-ends à dates fixes avec un accompagnateur en montagne, et des sorties du soir pour les groupes, tout l'hiver.",
+      "info": "Réservation : 03 89 82 61 87 ou par demande écrite",
+      "alt": "Randonneurs en raquettes à la frontale sur une crête enneigée, à l'heure bleue",
+      "action": "Voir les dates"
+    },
+    "agenda": {
+      "titre": "Les dates",
+      "intro": "Les dates passées se rangent d'elles-mêmes à la fin.",
+      "region": "Types de dates",
+      "inclus": "Compris",
+      "reserver": "Réserver cette date",
+      "vide": "Aucune date de ce type pour le moment."
+    },
+    "demande": {
+      "titre": "Tout l'hiver, sur",
+      "titreMot": "réservation",
+      "texte": "Pour un groupe, à la date qui vous arrange.",
+      "reserver": "Demander une date",
+      "esf": "Réservation auprès de l'ESF Markstein : 06 68 44 39 33, esfmarkstein@orange.fr"
+    },
+    "partenaires": {
+      "titre": "Avec les gens de la montagne",
+      "texte": "Les sorties sont encadrées par les accompagnateurs en montagne de Côté Vosges et les moniteurs de l'ESF Markstein."
+    }
+  },
+  "groupes": {
+    "ouv": {
+      "surtitre": "Groupes et fêtes",
+      "titreAvant": "Dès",
+      "titreChiffre": "35",
+      "titreApres": "personnes, l'auberge est à vous",
+      "texte": "Anniversaires, mariages, entreprises, classes et groupes en bus : une soirée organisée d'avance, avec de la souplesse pour les changements de dernière minute.",
+      "info": "Devis selon vos envies et les options choisies",
+      "action": "Demander un devis",
+      "alt": "Un groupe d'amis marche sur un sentier de crête, vu de dos"
+    },
+    "fetes": {
+      "titre": "Pour vos",
+      "titreMot": "fêtes",
+      "texte": "Une soirée complètement organisée, du repas au petit-déjeuner du lendemain.",
+      "l1": "L'établissement privatisé dès 35 personnes",
+      "l2": "L'hébergement des invités",
+      "l3": "Des activités à organiser",
+      "l4": "Une piste de danse, sono professionnelle et jeux de lumière",
+      "l5": "Repas complet : buffet, menu, barbecue…",
+      "l6": "Le brunch du lendemain",
+      "alt": "Buffet dressé pour un groupe dans une salle de l'auberge"
+    },
+    "entreprises": {
+      "titre": "Pour les",
+      "titreMot": "équipes",
+      "texte": "Événements professionnels ou associatifs, été comme hiver.",
+      "l1": "Une salle de travail privatisée, avec vidéoprojecteur",
+      "l2": "L'hébergement des collaborateurs",
+      "l3": "Rallye GPS, olympiades et team building",
+      "l4": "Raquettes et igloo l'hiver, avec Côté Vosges",
+      "l5": "Repas : buffet, menu, barbecue ou brunch",
+      "alt": "Groupe en raquettes sous les sapins enneigés"
+    },
+    "chiffres": {
+      "c1": "personnes pour privatiser",
+      "c2": "couverts en trois salles",
+      "c3": "couchages",
+      "c4": "parking où les bus font demi-tour"
+    },
+    "classes": {
+      "titre": "Classes, périscolaires, cavaliers",
+      "texte": "L'auberge a les agréments Jeunesse et sports et Éducation nationale, une salle de classe si besoin, et des parcs pour les chevaux.",
+      "lien": "Voir l'hébergement"
+    },
+    "devis": {
+      "titre": "Votre",
+      "titreMot": "devis",
+      "texte": "Dites-nous l'occasion, la date et le nombre de personnes : l'auberge vous répond avec un devis personnalisé.",
+      "occasion": "Occasion",
+      "oAnniversaire": "Anniversaire",
+      "oMariage": "Mariage ou fête de famille",
+      "oEntreprise": "Entreprise ou association",
+      "oClasse": "Classe ou périscolaire",
+      "oBus": "Groupe en bus",
+      "oAutre": "Autre",
+      "date": "Date souhaitée",
+      "personnes": "Nombre de personnes",
+      "options": "Ce qu'il vous faut",
+      "optRepas": "Repas",
+      "optNuit": "Hébergement",
+      "optActivite": "Activités",
+      "optSalle": "Salle de travail",
+      "optDanse": "Piste de danse",
+      "nom": "Nom et prénom",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "message": "Votre message",
+      "recap": "Votre demande",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos coordonnées servent seulement à vous répondre. <a href=\"#confidentialite\" data-sans-transition>Politique de confidentialité</a> à compléter.",
+      "privatisation": "À partir de 35 personnes, l'auberge peut être privatisée."
+    }
+  },
+  "venir": {
+    "ouv": {
+      "surtitre": "Venir et réserver",
+      "titre1": "Monter",
+      "titre2": "jusqu'à",
+      "titreMot": "l'auberge",
+      "texteHiver": "En ce moment : l'hiver, on monte à pied, à ski ou en raquettes depuis la station du Markstein.",
+      "texteEte": "En ce moment : l'été, un chemin goudronné et privé mène à l'auberge, sans circulation.",
+      "info": "N 47.93624 · E 7.0305",
+      "action": "Demander un séjour",
+      "alt": "Un chemin enneigé, traces de skis et de raquettes, entre les piquets de clôture"
+    },
+    "acces": {
+      "titre": "L'accès selon la saison",
+      "hiverTitre": "L'hiver",
+      "h1": "Dès novembre, l'auberge se rejoint seulement à pied, en raquettes ou à ski, depuis la station ou par les pistes de fond.",
+      "h2": "La route monte à la station par Kruth ou par Guebwiller ; les autres accès sont fermés l'hiver.",
+      "h3": "Voiture au parking de la station, qui est déneigé. Location et achat de matériel chez Speck-Sport, à 20 m du parking.",
+      "h4": "Transport des bagages : 45 € le trajet, à réserver à l'avance.",
+      "eteTitre": "L'été",
+      "e1": "Un chemin goudronné et privé mène jusqu'à l'auberge, sans circulation.",
+      "e2": "Le GR 5 passe à moins d'un kilomètre, le GR 532 et la traversée du massif des Vosges à VTT aussi.",
+      "e3": "Cavaliers bienvenus, avec des parcs pour les chevaux.",
+      "cartes": "Cartes IGN 3619 OT, 3618 OT et 3719 ET."
+    },
+    "demande": {
+      "titre": "Demander un",
+      "titreMot": "séjour",
+      "texte": "L'hébergement se réserve par écrit. Réponse sous 48 heures : pensez à regarder vos courriers indésirables.",
+      "objet": "Votre demande",
+      "oSejour": "Une nuit ou un séjour",
+      "oDate": "Une date de séjour ou de sortie",
+      "oGroupe": "Un groupe ou une fête",
+      "nom": "Nom",
+      "prenom": "Prénom",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "arrivee": "Arrivée",
+      "depart": "Départ",
+      "personnes": "Nombre de personnes",
+      "personnesAide": "Deux personnes au minimum.",
+      "couchage": "Couchage",
+      "cChambre": "Chambre",
+      "cDortoir": "Dortoir",
+      "cIndifferent": "Peu importe",
+      "regime": "Régime alimentaire à signaler",
+      "message": "Message",
+      "recap": "Récapitulatif",
+      "recapVide": "Choisissez vos dates et le nombre de personnes.",
+      "nuits": "Nuits",
+      "envoyer": "Envoyer la demande",
+      "acompte": "Pour confirmer : acompte de 50 % par virement, solde sur place.",
+      "donnees": "Vos coordonnées servent seulement à répondre à votre demande. En réservant, vous acceptez les conditions générales de vente et la <a href=\"#confidentialite\" data-sans-transition>politique de confidentialité</a> (à compléter)."
+    },
+    "table": {
+      "titre": "Réserver une",
+      "titreMot": "table",
+      "texte": "La restauration se réserve par téléphone, groupes compris.",
+      "regle": "Ouvert été comme hiver, tous les jours sur réservation. Fermé le dimanche soir, hors groupes. Un jour de fermeture dans la semaine."
+    },
+    "coordonnees": {
+      "titre": "Coordonnées",
+      "gps": "GPS",
+      "email": "E-mail (hébergement)",
+      "tel": "Téléphone (table et renseignements)"
+    }
+  },
+  "introuvable": {
+    "titre": "Perdu dans la",
+    "titreMot": "brume",
+    "texte": "Cette page n'existe pas, ou plus. Le chemin de l'auberge, lui, est toujours là.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Un panneau de randonnée vide qui disparaît dans la brume"
+  }
+}
